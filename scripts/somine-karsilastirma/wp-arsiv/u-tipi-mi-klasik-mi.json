@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi, Klasik Şömine mi? Kapsamlı Karşılaştırma",
+  "description": "U tipi modern şömine ile klasik şömine arasında kararsızsanız bu yazı doğru soruları sormanızı sağlar. Tasarım, baca, mekân ve kurulum farkları.",
+  "keyPoints": [
+   "U tipi modern şömine düz ve simetrik bir alev görüntüsü sunarken klasik şömine manto ve sütun gibi mimari öğelerle mekânın odak noktası haline gelir.",
+   "Klasik şömine ağır dekoratif kaplama gerektirdiği için yapı yüküne dayanıklı duvarlara ve geniş bir kullanım alanına ihtiyaç duyar; U tipi modern şömine daha yalın bir kaplama ile dar mekânlara da uyum sağlar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de projeye özgü tasarlar; standart katalog ölçüsü yoktur.",
+   "Her iki tip için de teklif süreci ücretsiz keşifle başlar; Yanar Şömine tasarım, üretim ve kurulumu kendi ekibiyle tamamlar."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile klasik şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine, haznesi U formunda tasarlanmış ve alevlerin üç yönden görülebildiği geniş açıklıklı bir yapıya sahiptir; çerçevesi sade ve geometriktir. Klasik şömine ise manto, sütun ve raf gibi mimari öğeleri bünyesinde barındıran, genellikle mermer ya da taş kaplama ile tamamlanan geleneksel bir formdur. Birinde ön planda alev ve sade yüzey, diğerinde alev ile birlikte mimari hacim vardır."
+   },
+   {
+    "q": "Hangi şömine tipi daha az baca gereksinimi duyar?",
+    "a": "Her iki tip de odun ya da katı yakıt kullanıldığında baca gerektirir; baca olmadan bu iki tipten birini uygulamak mümkün değildir. Baca mevcut değilse veya bacaya erişim zorsa, keşif aşamasında mekânınız değerlendirilerek doğalgazlı ya da elektrikli alternatifler tartışılabilir."
+   },
+   {
+    "q": "Ücretsiz keşif hizmeti nasıl işliyor?",
+    "a": "Yanar Şömine ekibi randevu ile evinize gelerek mekânı yerinde ölçer, baca durumunu inceler ve size uygun modeli önerir. Keşif ücretsizdir ve bu görüşmenin ardından projeye özel teklif hazırlanır; fiyat kataloğu yoktur çünkü her ürün özel ölçüde üretilir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarım, üretim ve uygulamayı kendi bünyesinde yürütmektedir. Sabit fiyat listesi yoktur; her proje ücretsiz keşif ve ölçüm sonrası teklif usulüyle hayata geçirilir."
+   },
+   {
+    "q": "Klasik şömine daha mı pahalıdır?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olarak çalıştığı için her iki tipte de fiyat mekâna, seçilen kaplama malzemesine, hazne boyutuna ve uygulamanın koşullarına göre değişir; genel geçer bir karşılaştırma yapılamaz. Net bilgi için ücretsiz keşif randevusu almanız en sağlıklı yoldur."
+   },
+   {
+    "q": "Yanar Şömine kurulumu başka firmaya devreder mi?",
+    "a": "Hayır. Yanar Şömine tasarım ve üretimin yanı sıra uygulamayı da kendi ekibiyle yerinde gerçekleştirir; montaj ve kurulum süreci ayrı bir uygulayıcıya bırakılmaz. Bu, tasarım bütünlüğünün sahaya da yansımasını sağlar."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "U tipi modern: ithal U tipi asansör kapaklı ve yan açılımlı hazne, odun/katı yakıt",
+     "Klasik: odunlu hazne, odun/katı yakıt"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "U tipi modern: zorunlu",
+     "Klasik: zorunlu"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "U tipi modern: Emprador mermer, Tundra Gri mermer (projeye göre)",
+     "Klasik: Limra taşı, mermer, ahşap küpeşte (projeye göre)"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "U tipi modern: sade geometrik çerçeve, geniş açıklık",
+     "Klasik: manto, sütun, raf — mimari hacim"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "U tipi modern: minimalist ve çağdaş iç mekânlar, dar ve geniş salon",
+     "Klasik: geleneksel, neo-klasik, köşk tipi yapılar; geniş kullanım alanı"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Her iki tipte de Yanar Şömine kendi ekibiyle uygular",
+     "Dış uygulayıcıya devir yapılmaz"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "U tipi modern: sade yüzey, baca temizliği periyodik",
+     "Klasik: oymalı yüzeyler ek toz tutma gerektirebilir, baca temizliği periyodik"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "U tipi modern: ısıtma + çağdaş atmosfer",
+     "Klasik: atmosfer + mimari odak noktası"
+    ]
+   }
+  ],
+  "verdict": "Mekânı minimalist ve çizgileri temiz bir ev ise U tipi modern şömine hem görsel bütünlük hem ısıtma açısından güçlü tercihtir. Klasik bir mimari dile sahip, geniş bir salon ya da köşk tipi yapıda klasik şömine mekânın karakterini tamamlar ve odak noktası işlevi görür. Her iki tip de baca gerektirdiğinden önce baca durumunu netleştirin; ardından mekânın stiline göre karar verin.",
+  "bestForA": "U tipi modern şömine; temiz çizgili, minimalist iç mekânlarda büyük hazne açıklığı ve sade kaplama arayan ev sahipleri için uygundur.",
+  "bestForB": "Klasik şömine; neo-klasik veya geleneksel mimari dile sahip, geniş salonlu ve mimari bir odak noktası isteyen ev sahipleri için uygundur.",
+  "heroA": "YS-141",
+  "heroB": "YS-211",
+  "imageSceneA": "A wide modern living room with a U-type fireplace featuring Emprador marble surround, the fire burning low and steady, warm amber light reflecting off polished concrete floors, minimal furniture, dusk light from floor-to-ceiling windows, no people.",
+  "imageSceneB": "A grand traditional living room with a Limra stone classical fireplace as the focal point, fire glowing warmly, dark wood bookshelves on either side, Persian rug, candlelight ambiance, no people.",
+  "imageAlt": "Solda sade mermer çerçeveli U tipi modern şömine, sağda taş mantolu klasik şömine; ikisi yan yana karşılaştırmalı."
+ },
+ "body": "İkisi arasında doğru seçim mekânın mimari diliyle belirlenir; stil kararını netleştirmeden hazne boyutuna ve kaplama malzemesine bakmanın anlamı yoktur.\n\nBu yazıda U tipi modern şömine ile klasik şömine gerçekten neyin neye benzediğini, hangisinin nerede tutarlı çalıştığını ve karar anında hangi soruları sormanız gerektiğini anlatacağım. Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana her iki tipin de onlarca versiyonunu tasarlayıp uyguladık; burada gördüklerimizi aktarıyorum.\n\n## Tanım ve Temel Fark: İki Tip Aslında Ne Anlama Gelir\n\nU tipi modern şömine; haznesi U biçiminde tasarlanmış, ateşin hem önden hem de yanlardan görülebildiği, büyük açıklıklı bir yapıdır. Çerçevesi geometrik ve yalındır; dekoratif öğeler kasıtlı olarak geri çekilir. Alev ve mekânın kendisi ön plana çıkar. [YS-141](https://www.yanarsomine.com.tr/urun/ys-141/) modelinde gördüğünüz gibi bu tip şöminelerde çerçeve desen ve yön takipli Emprador mermer ile kaplanmış olsa da form baskın değil, yakıt baskındır.\n\nKlasik şömine ise tam tersine mimarinin kendisini ön plana çıkarır. Manto, sütun, raf, küpeşte; bunların hepsi birlikte bir hacim yaratır ve bu hacim odanın doğal odak noktasına dönüşür. [YS-211](https://www.yanarsomine.com.tr/urun/ys-211/) gibi limra taşından üretilen modellerde şömine duvarla bütünleşir, neredeyse yapısal bir eleman gibi durur.\n\nTemel fark şu: U tipi modern şöminede alev tasarımın merkezindedir; klasik şöminede ise tasarım alevle birlikte var olur. Hangisini tercih edeceğiniz büyük ölçüde evinizin mimari diline bağlıdır.\n\n## Hazne Yapısı ve Yakıt: Teknik Farklar Neler\n\nHer iki tip de odun yakar. Baca bağlantısı zorunludur; biri diğerine göre daha az baca gerektirmez. Bu yanılgıyı baştan ortadan kaldıralım.\n\nU tipi modern şöminelerde kullanılan hazne, U formuyla alev yüzeyini genişletir. [YS-147](https://www.yanarsomine.com.tr/urun/ys-147/) ve [YS-139](https://www.yanarsomine.com.tr/urun/ys-139/) modellerinde 100 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal hazne tercih edilmiştir. Bu ölçü ciddi bir ısıtma kapasitesine işaret eder ve salonun iklimini gerçek anlamda etkiler.\n\nKlasik şöminelerdeki hazne yapısı projeye göre belirlenir; standart bir genişlik yoktur. Önemli olan, haznenin manto ve çerçeve ile orantılı tasarlanmasıdır. Yanlış orantılandığında büyük bir manto içinde küçük kalan bir alev, görsel dengeyi bozar.\n\nBacayı keşif öncesinde kontrol edin. Mevcut baca çapı, yüksekliği ve çekişi hazne seçimini doğrudan etkiler. Baca yoksa veya bacaya erişim güçse, bu durum U tipi ya da klasik şömine yerine farklı kategorilere yönlendirebilir. Keşifte bu soruyu açıkça sorun.\n\nHazne genişliği ısıtma kapasitesini doğrudan belirler. 100 cm genişliğindeki U tipi hazne, standart bir salon için yalnızca atmosfer değil gerçek ısıl katkı da sağlar. Klasik şöminelerde hazne genişliği projeye göre kurgulandığından aynı ölçüyü her modele atfetmek doğru olmaz; bu değer keşif aşamasında mekânın ısı ihtiyacına göre belirlenir. Yani yakıt tipi her iki kategoride de aynı olsa bile kapasite projeye özgüdür.\n\nBaca çapı ve yüksekliği de bu noktada devreye girer. Hazne ne kadar büyük seçilirse baca kesitinin de buna oranlanması gerekir; aksi durumda çekiş yetersizliği yaşanır, duman odaya kaçar. Keşifte mevcut bacanızı mutlaka ölçtürün ve hazne seçimini bu ölçüme göre yapın.\n\n## Tasarım ve Kaplama Malzemesi: Görsel Dil Farklı Konuşur\n\nU tipi modern şöminelerde kaplama malzemesi genellikle büyük formatlı ve sade yüzeyli taş veya mermerdir. YS-141'de Emprador mermer, YS-147'de Tundra Gri mermer kullanılmış; her iki seçim de çizgiyi keskin ve temiz tutuyor. Desen varsa dikkat edin: Emprador gibi damarlı mermer yön takipli kullanılmadığında form algısını bozabilir.\n\nKlasik şöminelerde malzeme yelpazesi daha geniştir. Limra taşı, mermer, ahşap küpeşte veya bunların kombinasyonu sık görülür. YS-213'te ahşap küpeşte bu kombinasyonun somut bir örneğidir; taş gövde üstüne ahşap raf eklenmesi şömine yüzeyine ısı ve doku katar. YS-209 ise köşe konumu ve Sanremo detaylarıyla daha mimari bir karakter taşır.\n\nŞunu göz önünde bulundurun: klasik şöminelerin oymalı ya da profilli yüzeyleri daha fazla toz tutar. Bu bakım frekansını doğrudan etkiler. Aynı şekilde ahşap küpeşte içeren modellerde şömine üstüne yerleştirdiğiniz objelerin ısıya dayanıklı olmasına dikkat etmelisiniz.\n\nMalzeme seçimi bütçeyi değil, mekânın uzun vadeli görsel tutarlılığını belirler. Emprador mermer gibi damarlı taşlarda yön takibi yapılmadığında şömine yüzeyi dağınık görünür; bu detay küçük ama sonucu büyüktür. Yanar Şömine uygulama yapan şömine markası olarak bu tür kaplama kararlarını tasarım aşamasında netleştiririz; uygulama sırasında değiştirmek hem maliyeti hem süreyi artırır.\n\nTundra Gri gibi daha nötr tonlu mermerlerin avantajı mobilya ve duvar renklerine uyum esnekliğidir. Zamanla dekor değişse bile nötr bir zemin yeni düzenlemelere direnç göstermez. Bu nedenle uzun vadeli kalmayı planladığınız mekânlarda malzeme kararını sirkülasyona dayanıklı tonlardan yana kullanmak mantıklıdır.\n\n## Mekân ve Ölçü Uyumu: Önce Ölçün, Sonra Karar Verin\n\nMekânı ölçmeden model seçme. Bu iki tip arasındaki en kritik fark boyutsal bağlamda ortaya çıkar.\n\nU tipi modern şömine daha yalın bir silüete sahip olduğu için görece dar salonlarda da tutarlı çalışır. Duvar yüzeyi geometrik ve sade olduğundan şömine mekânla rekabete girmez, tamamlayıcı bir rol üstlenir. Tavan yüksekliği 240-250 cm olan standart dairelerde bile orantısal bir sorun yaşanmaz.\n\nKlasik şömine ise hacim ister. Manto yüksekliği, sütun derinliği ve raf uzantısıyla birlikte şömine duvarın önemli bir bölümünü kaplar. Tavan yüksekliği düşük ya da salon alanı dar olan mekânlarda klasik form boğucu hissettirer, orantı tutmaz. Köşk, villa, yüksek tavanlı dubleks ya da geniş oturma odalarında klasik şömine gerçek potansiyelini gösterir.\n\nYanar Şömine uygulama yapan şömine markası olarak bu oranı tasarım aşamasında netleştiririz. Ölçüler alınmadan hangi şöminenin o mekâna oturacağını kâğıt üstünde bile söylemek güçtür; bu yüzden ücretsiz keşif süreci doğrudan yerinde başlar.\n\nÖlçü uyumsuzluğu en sık yapılan hatadır. Büyük bir manto içinde küçük kalan hazne açıklığı ya da düşük tavanda yüksek profilli bir klasik şömine; her ikisi de kâğıtta güzel görünen ancak sahada rahatsız eden sonuçlar doğurur. Bu yüzden görsele bakarak karar vermek yeterli değildir; mekân verileri olmadan model tartışması verimli olmaz.\n\nÖzellikle köşe konumlandırmayı düşünüyorsanız bu karar erken aşamada verilmelidir. [YS-209](https://www.yanarsomine.com.tr/urun/ys-209/) örneğinde olduğu gibi köşe şömineler duvar açısını, mobilya yerleşimini ve baca çıkış noktasını doğrudan etkiler. Sonradan köşeye taşınan bir tasarım çoğunlukla baca güzergâhını değiştirmek zorunda kalır; bu da ek iş anlamına gelir.\n\n## Kurulum ve Uygulama Süreci: Sahada Ne Olur\n\nİki tip arasındaki uygulama farkları pratikte önemlidir.\n\nU tipi modern şöminelerde hazne ve baca bağlantısı kurulduktan sonra kaplama görece hızlı tamamlanır. Yüzey sade ve geometrik olduğundan işçilik hassasiyeti detay düzeyindedir; kesim hataları büyük yüzeylerde hemen belli olur, bu yüzden taş kesim ve yerleştirme dikkat ister.\n\nKlasik şöminelerde süreç daha fazla katman içerir: gövde yapısı, profil uygulamaları, varsa ahşap küpeşte montajı ve bütünün boya/cila ile bitirilmesi. Mekân boşta olmadığında bu süreç mobilyaların yerinden kaldırılmasını gerektirebilir.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım, üretim ve kurulumu kendi ekibiyle tamamlar; işi ayrı bir uygulayıcıya devreden bir süreç yoktur. Bu, sahadaki kararların tasarım sürecinde alınan kararlarla tutarlı kalmasını sağlar. Bir detay değiştiğinde aynı ekip müdahale eder; başka bir firmayı aramak gerekmez.\n\nKurulum öncesinde zemin ve duvar koruma önlemlerini netleştirin. Her iki tip için de bu soruyu keşif aşamasında sorun.\n\n## Kullanım ve Bakım: Uzun Vadede Fark Yaratır\n\nŞömine yakıldıkça baca temizliği her iki tipte de zorunlu hale gelir. Bu periyodik bakım kalemini atlamamak gerekir; baca kiri ilerleyen dönemde çekiş sorununa, kötü yanmaya ve duman birikimine yol açar.\n\nU tipi modern şöminelerde kaplama yüzeyi düzdür. Silmek yeterlidir; temizliği karmaşık değildir. Asansör kapaklı hazne modellerinde kapak mekanizmasının periyodik kontrolü önerilir.\n\nKlasik şöminelerde ahşap küpeşte içeren modeller için ek bir dikkat gerekir: nem ve ısı değişimlerine bağlı olarak ahşapta hareketlenme olabilir. Bu, olağan bir malzeme davranışıdır; doğru perdahlama ile yönetilir. Oymalı taş veya limra yüzeyler ise gözenekli yapısı nedeniyle daha fazla toz ve is biriktirebilir; seyrek de olsa daha kapsamlı bir temizliğe ihtiyaç duyar.\n\nHer iki tip için de şömine kullanılmadığı dönemlerde hazneyi kapalı tutmak iyi bir alışkanlıktır. Bu hem geri çekişi hem de toz birikimini azaltır.\n\nŞömine kullanım sıklığınız bakım takvimini belirler. Haftada birkaç kez yakan bir kullanıcı ile ara sıra yakan bir kullanıcının baca temizlik ihtiyacı farklıdır. Yoğun kullananlar için sezonda bir baca kontrolü standart kabul edilebilir; seyrek kullananlar bu süreyi uzatabilir ama tamamen atlamamalıdır.\n\nKlasik şöminelerdeki ahşap küpeşte, ısıya yakın konumlandırıldığında zaman içinde renk değişimi gösterebilir. Bu estetik bir değişimdir ve malzemenin doğal tepkisidir; uygun perdahlama ile yavaşlatılabilir. Şömine üstüne yerleştirilen objelerin ağırlığına da dikkat edin; yük dağılımı dengesiz olursa raf veya küpeşte zamanla oturmaya başlayabilir.\n\n## Hangi Ev Tipine Hangisi Daha Uygun\n\nBunu net söyleyelim: ev tipinin mimari dili belirleyicidir, kişisel beğeni ikincil gelir.\n\nModern, minimalist ya da sanayi stili iç mekânlarda U tipi modern şömine tutarlı ve güçlü durur. Temiz çizgiler, az dekoratif öğe, büyük cam veya beton yüzeyler; bu mekânlarda klasik bir şömine form çatışması yaratır. Tersine, neo-klasik, Art Deco ya da geleneksel mimari dile sahip mekânlarda klasik şömine mekânın kimliğini pekiştirir.\n\nKüçük daireler ve standart yükseklikli salonlar için U tipi modern şömine daha esnek bir seçenektir. Yüksek tavanlı geniş salonlar, köşk tipi yapılar ve villaların geniş oturma alanları ise klasik şöminenin mimari ağırlığını taşıyabilir ve bundan faydalanır.\n\nEv yenilemede ya da tadilatta hangi mevcut mobilya ve kaplama renklerini sakladığınızı da göz önünde bulundurun. Yeni şömine bunlarla görsel bir bütün oluşturmalıdır; \"tek başına güzel\" ölçütü yeterli değildir. Yanar Şömine uygulama yapan şömine markası olarak bu uyumu tasarım görüşmesinde mevcut fotoğraf ve ölçüler üzerinden değerlendiririz; keşif randevusuna elinizde varsa mekân fotoğraflarını da getirin.\n\nKullanım alışkanlığını da göz ardı etmeyin. Şömine her akşam mı yakılacak, yoksa özel günlerde mi? Yoğun kullanan bir ev için ısıl kapasite öncelik taşır; bu durumda büyük hazneli U tipi modern şömine işlevsel açıdan öne çıkar. Atmosfer odaklı, seyrek kullanım için ise klasik şöminenin mimari ağırlığı yeterli bir tercih nedenidir.\n\n## Karar: Hangisini Seçmelisiniz\n\nTercih mekânın stilinden bağımsız yapılamaz. İki soruyu yanıtlayarak başlayın:\n\nBirinci soru: Evinizin mimari dili modern mi, geleneksel mi? Cevap modernse U tipi, gelenekselse klasik şömine tutarlı tercih olur.\n\nİkinci soru: Salonunuz kaç metrekare ve tavan yüksekliği ne? Dar ve standart tavanlı mekânlarda klasik şöminenin orantısı genellikle tutmaz.\n\nÜçüncü soruyu da ekleyin: Şömine öncelikle ısıtmak için mi yoksa mekâna karakter katmak için mi isteniyor? Her iki tip de bu iki işlevi üstlenebilir; ama biri ön planda tutulursa hazne seçimi ve kaplama kararları da buna göre şekillenir.\n\nYanar Şömine uygulama yapan şömine markası olarak standart bir katalog sunmuyoruz; her proje bu soruların yanıtlarıyla şekilleniyor. Ücretsiz keşif randevusunda mekânınız yerinde değerlendirilir, ölçüler alınır ve size uygun form önerilir. Bunun ardından projeye özel teklif hazırlanır.\n\nYanar Şömine uygulama yapan şömine markasının [U tipi modern şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) ve [klasik şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/klasik-somine/) kategorilerini inceleyerek görseller üzerinden fikir edinin; ardından (0212) 884 13 49 numaralı hattı arayın. Hafta içi ve Cumartesi 09:00–19:00 arasında ulaşabilirsiniz."
+}

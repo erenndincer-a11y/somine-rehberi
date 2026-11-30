@@ -22,7 +22,9 @@ const {
   markdownUrl,
 } = Astro.props;
 const fullTitle = title ? `${title} — ${SITE.name}` : SITE.title;
-const canonical = new URL(Astro.url.pathname, SITE.url).href;
+// build.format "file" pathname'e .html ekler (/iletisim.html, /index.html); canonical temiz URL olmalı (2026-11-30)
+const cleanPath = Astro.url.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+const canonical = new URL(cleanPath, SITE.url).href;
 const ogImage = new URL(image, SITE.url).href;
 
 const baseLd = [

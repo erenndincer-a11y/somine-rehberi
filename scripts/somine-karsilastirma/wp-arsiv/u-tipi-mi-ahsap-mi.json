@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi Ahşap Şömine mi? Hangisini Seçmelisiniz?",
+  "description": "U tipi modern şömine ile ahşap şömine arasındaki farkları keşfedin: hazne, malzeme, mekân uyumu ve kurulum süreci karşılaştırması.",
+  "keyPoints": [
+   "U tipi modern şömine düzlük ve geniş yüzey arayan çağdaş mekânlara hitap ederken, ahşap şömine işleme detayı ve sıcak dokusuyla geleneksel ya da karma tarzlı evlere uyum sağlar.",
+   "İki tip arasındaki temel fark tasarım dilidir: U tipi modern hazneyi mimari bir çerçeveye gömer, ahşap şömine ise el işçiliğiyle bağımsız bir heykel gibi durur.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de projeye özgü üretir; katalogdaki modeller boyut ve malzeme açısından değiştirilebilir.",
+   "Hangi tipi seçerseniz seçin, keşif aşamasından montaja kadar tüm süreci Yanar Şömine ekibi yerinde yürütür; iş başka bir uygulayıcıya devredilmez."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile ahşap şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine, hazneyi üç yönden saran düzgün çizgili bir mimari kütleye entegre eder ve granit, mermer ya da kültür taşı gibi sert yüzeylerle kaplanır. Ahşap şömine ise el oyması veya işlenmiş taş çerçevesiyle bağımsız bir mobilya etkisi yaratır; sıcaklık ve doku ön plandadır."
+   },
+   {
+    "q": "Bacam yoksa hangisini seçebilirim?",
+    "a": "Her iki tip de odun ya da katı yakıt haznesiyle çalışıyorsa baca zorunludur. Baca mevcut değilse veya eklenemiyorsa Yanar Şömine'nin doğalgaz ya da elektrikli kategorilerine yönelmek daha doğru bir başlangıç noktasıdır; keşif ziyaretinde bu durum yerinde değerlendirilir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olarak 1986'dan beri İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir; tasarım, üretim ve uygulama aşamalarının tamamı kendi ekibiyle yürütülür, iş başka bir uygulayıcıya devredilmez."
+   },
+   {
+    "q": "Fiyat bilgisi alabilir miyim?",
+    "a": "Her iki tip de projeye özgü üretildiği için sabit bir fiyat listesi yoktur. Ölçü, malzeme ve hazne tercihlerinize göre teklif hazırlanır; bunun için ücretsiz keşif hizmetinden yararlanabilirsiniz."
+   },
+   {
+    "q": "Ücretsiz keşif nasıl işliyor?",
+    "a": "Yanar Şömine ekibi, belirttiğiniz adrese gelerek mekânı yerinde ölçer, baca durumunu değerlendirir ve size uygun model ile malzeme önerisi sunar. Keşif randevusu için (0212) 884 13 49 numaralı hattı 09:00–19:00 saatleri arasında (Pazartesi–Cumartesi) arayabilirsiniz."
+   },
+   {
+    "q": "Ahşap şömine modern bir salona uyar mı?",
+    "a": "Ahşap şömine geleneksel ve karma tarz mekânlarda en güçlü etkiyi yaratır. Ancak sade işlemeli ve nötr tonlu bir limra taşı tercihiyle minimalist bir salona da entegre edilebilir; bu kararı yerinde keşif sırasında birlikte değerlendirmek en güvenli yoldur."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "U Tipi Modern: ithal, asansör kapaklı ve yan açılımlı odun haznesi",
+     "Ahşap: odunlu hazne (limra taşı veya mermer çerçeveli)"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "U Tipi Modern: zorunlu (odun haznesi kullanılıyorsa)",
+     "Ahşap: zorunlu (odun haznesi kullanılıyorsa)"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "U Tipi Modern: granit, mermer, traverten, kültür taşı, lime stone",
+     "Ahşap: limra taşı, uşak mermeri (el oymalı)"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "U Tipi Modern: geniş düz yüzey + entegre TV ünitesi veya odunluk detayı mümkün",
+     "Ahşap: el işlemeli çerçeve, bağımsız mobilya etkisi"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "U Tipi Modern: çağdaş/minimal salon, açık plan yaşam alanı",
+     "Ahşap: geleneksel, rustik veya karma tarz salon ve kütüphane"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "U Tipi Modern: Yanar Şömine ekibi yerinde uygular",
+     "Ahşap: Yanar Şömine ekibi yerinde uygular"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "U Tipi Modern: sert yüzeyler temizliği kolaylaştırır, baca periyodik bakım gerektirir",
+     "Ahşap: oyma detaylar düzenli toz alımı gerektirir, baca periyodik bakım gerektirir"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "U Tipi Modern: ısıtma + mimari odak noktası",
+     "Ahşap: atmosfer + dekoratif heykel etkisi"
+    ]
+   }
+  ],
+  "verdict": "Düz çizgili, geniş yüzeyli ve mimari bir bütünlük arıyorsanız U tipi modern şömine daha doğru tercih. Sıcak doku, el işçiliği ve bağımsız çerçeve etkisi öncelikliyse ahşap şömine öne çıkar. İki tercih de projeye özgü üretildiğinden nihai karar mekânın ölçüsüne, baca durumuna ve tasarım diline göre şekillenir; ücretsiz keşif bu kararı netleştirmenin en kısa yoludur.",
+  "bestForA": "U tipi modern şömine, açık planlı ve çağdaş tasarımlı yaşam alanlarında mimari bir odak noktası oluşturmak isteyen ev sahipleri için uygundur.",
+  "bestForB": "Ahşap şömine, geleneksel, rustik veya karma tarz dekoru olan ve şömineyi bağımsız bir el sanatı eseri gibi konumlandırmak isteyen ev sahipleri için uygundur.",
+  "heroA": "YS-152",
+  "heroB": "YS-220",
+  "imageSceneA": "A wide contemporary living room with warm ambient lighting; a U-shaped modern fireplace clad in Sultan Grey marble integrated into a floor-to-ceiling wall unit, flames burning steadily inside the wide insert, no people present.",
+  "imageSceneB": "A warm traditional sitting room with soft golden light; a hand-carved limra stone fireplace standing as an independent sculptural frame against a neutral wall, wood fire burning inside, no people present.",
+  "imageAlt": "Sol tarafta Sultan Grey mermer kaplı U tipi modern şömine, sağ tarafta el oymalı limra taşı ahşap şömine — iki tasarım dili yan yana."
+ },
+ "body": "İkisi arasındaki temel ayrım fiyat ya da kalite değil, tasarım dilidir: U tipi modern şömine mekânın mimarisine işlenirken, ahşap şömine bağımsız bir el sanatı eseri gibi durur.\n\n## Tanım ve Temel Fark: İki Ayrı Tasarım Felsefesi\n\nU tipi modern şömine, adını haznenin duvar içine gömülme biçiminden alır. Hazne üç yönden — üst, sağ ve sol — sabit bir kütleyle çevrilir; bu kütle çoğunlukla granit, mermer veya kültür taşı gibi sert yüzeylerle kaplanır. Sonuçta ortaya, duvarla bütünleşen ve gözü yatay çizgilere yönlendiren bir mimari blok çıkar. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) modelinde bu anlayışı somut biçimde görebilirsin: sağ tabla TV ünitesi için uzatılmış, alt kısma çekmece detayı eklenmiş, tüm çerçeve desen ve yön takipli Sultan Grey mermerle kaplanmış.\n\nAhşap şömine ise farklı bir yerden konuşur. Burada kasıt, ahşap malzeme kullanımı değil; el oyması ya da işlenmiş taş çerçevesiyle mobilya etkisi yaratan, bağımsız duran şömine tipidir. [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/) modeli limra taşından el oymasıyla üretilmiş, alt kısmında odunluk bölümü olan bir örnek. Bu tip şöminelerde çerçeve tek başına bir obje gibi okunur; mekânın geri kalanı onun etrafında şekillenir.\n\nKararını vermeden önce şunu sor: Şöminenin duvarla bütünleşmesini mi, yoksa ayrışmasını mı istiyorsun? Bu sorunun cevabı tipi büyük ölçüde belirler.\n\nU tipi modern şöminede yüzey sürekliliği kritik bir tasarım aracıdır. Çerçevenin tamamında aynı taşın kullanılması, desen ve yön takibinin korunması mekâna bütünlük hissi verir. YS-152'deki Sultan Grey mermerin hem çerçevede hem tablada aynı yönde devam etmesi bu yaklaşımın bilinçli bir ürünü. Ahşap şöminede ise yüzey sürekliliği değil, işleme özgünlüğü ön planda: oyma motifler her örnekte biraz farklı çıkar, bu da her şömineyi tekil bir parçaya dönüştürür.\n\n## Hazne ve Yakıt: Kapak Mekanizmasından Baca Bağlantısına\n\nHer iki tip de odun yakıtlı hazneyle çalışır; dolayısıyla her ikisi için de baca zorunludur. Bunu baştan netleştir: Mevcut bir bacası olmayan bir daireye bu kategorilerden birini yerleştirmeyi planlıyorsan, önce baca yapılabilirliğini değerlendirmen gerekir.\n\n[U tipi modern şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) kategorisinde yer alan modellerde 100 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal hazne kullanılıyor. Bu mekanizma, kapağın dikey olarak yukarı kalkmasını sağlar; kullanım sırasında kor veya alev yüzüne sıçramaması için iyi bir çözüm. Geniş hazne ölçüsü büyük odun kütükleri yakabilmeni ve ısı yayılımını artırmanı da mümkün kılar.\n\nAhşap şömine kategorisinde hazne boyutu ve mekanizması projeye göre şekillenir. Ürün bilgilerinde \"odunlu şömine\" ifadesi net biçimde geçiyor; bu, standart bir odun yakıtlı hazne olduğunu gösteriyor. Özel bir mekanizma (asansör kapak, yan açılım gibi) istiyorsan bunu keşif aşamasında belirtmen yeterli.\n\nBacayı önce kontrol et, sonra model konuşmaya başla. Baca çapı, yüksekliği ve çekiş kapasitesi seçeceğin haznenin boyutunu doğrudan etkiler.\n\nAsansör kapaklı ve yan açılımlı hazne mekanizması, U tipi modern şöminelerde kullanım kolaylığını artıran bir detaydır. Kapak dikey eksende yukarı kalkar; bu sayede kor veya alev temas riski azalır ve geniş bir ağız açıklığına ulaşılır. Ahşap şöminelerde hazne mekanizmasının türü projeye ve tercihe göre belirlenir; bunu keşif aşamasında açıkça belirtmen gerekir. Hangi tipi seçersen seç, haznedeki kor temizliğini düzenli yap; biriken kül çekişi doğrudan etkiler.\n\n## Tasarım ve Malzeme: Yüzey Dili Mekânı Belirler\n\nU tipi modern şömine, malzeme çeşitliliği açısından geniş bir alan sunar. Kataloğa baktığında üç farklı yorumu hemen fark edersin: [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) Sultan Grey mermer, [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) siyah Star Galaxy Granit ve lime stone ile kültür taşı kombinasyonu, [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) ise tamamen traverten mermer. Yani aynı tip içinde soğuk-koyu-sert bir his de alabilirsin, ılık-açık-doğal bir his de. Malzeme seçimi tasarım dilini bu kadar belirleyici biçimde etkiliyor.\n\n[Ahşap şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/ahsap-somine/) kategorisinde ise malzeme çoğunlukla limra taşı veya mermerdir; ancak ürünleri ayırt eden asıl unsur işleme biçimidir. [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/) ve [YS-218](https://www.yanarsomine.com.tr/urun/ys-218/) el oyması limra taşından üretilmiş; [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/) ise Uşak mermerinden el oyması çerçevesiyle yapılmış. Bu işleme, her modeli tekil bir parçaya dönüştürür; yüzeyde hiçbir zaman tam anlamıyla aynı görünüm çıkmaz.\n\nMekânın duvarları, zemini ve mobilya stiliyle uyum yakalamak istiyorsan malzemeye bu gözle bak. U tipi modern şöminede yüzeyin bütünlüğü ve renk tutarlılığı öne çıkar; ahşap şöminede ise el emeğinin yarattığı özgün doku.\n\nMalzeme seçimini yalnızca estetik bir tercih olarak görme; bakım gereksinimini de birlikte düşün. Traverten ve limra taşı gözenekli yapıları nedeniyle yüzey koruma gerektirirken, granit ve siyah Star Galaxy gibi yoğun taşlar günlük kullanımda daha az hassastır. YS-150'deki siyah Star Galaxy Granit ve lime stone kombinasyonu buna iyi bir örnek: iki farklı doku ve yoğunlukta malzeme bir arada kullanılmış. Bu tür kombinasyonlarda derz genişliği ve bağlantı noktaları da tasarımın parçası hâline gelir; uygulama sırasında bu detaylara dikkat edilmesi sonucu doğrudan etkiler.\n\n## Mekân ve Ölçü Uyumu: Duvarını ve Planını Tanı\n\nU tipi modern şömine, geniş ve düzgün bir duvar yüzeyi istediği için açık planlı salon ve yaşam alanlarında avantajlıdır. Bu tip şöminede yatay genişlik önemlidir; hem hazne hem de çevre kaplama epeyce yer kaplar. Şömine üzerine TV yerleştirmek ya da yan kolona dolap entegre etmek istiyorsan bu tip doğrudan buna izin verir — YS-152'nin sağ tablasının TV ünitesi için uzatılması tam olarak bu yaklaşımın ürünü.\n\nAhşap şömine ise daha bağımsız bir kütledir. Köşeye yerleştirilebilir (YS-218 bu formatın bir örneği), daha küçük odalarda da var olabilir. Çerçevesi oranladığında, duvarın tamamını kaplama beklentisi yoktur; sadece şömineye ayrılmış belirli bir alanı doldurur.\n\nMekânı ölçmeden model seçme. Duvarın genişliği, tavan yüksekliği, bacanın konumu ve odanın genel planı — bunların hepsi hangi tipin uygun olduğunu etkiler. Özellikle köşe konumlamayı düşünüyorsan ya da odada TV ile şömineyi aynı duvarda birleştirmek istiyorsan bunu keşif aşamasında masaya yatır.\n\nTV ile şömineyi aynı duvarda birleştirmek isteyenler için U tipi modern şömine belirgin bir avantaj sunar. YS-152'de sağ tablayı uzatarak TV ünitesi elde etmek ya da YS-153'te alt tablaya odunluk yerleştirmek bu entegrasyonun somut biçimleri. Ahşap şöminede ise böyle bir entegrasyon tasarım diline aykırı düşer; bu tip, çevresinde boşluk bırakılarak öne çıkarılan bir obje olarak düşünülmelidir. Mekânında şömineyi merkeze almak ama diğer mobilyalarla rekabet ettirmemek istiyorsan bu ayrım belirleyici olur.\n\n## Kurulum ve Uygulama Süreci: Sahayı Kimin Yönettiği Önemlidir\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım ve üretimle sınırlı kalmaz; uygulama yani montaj ve kurulum aşamasını da kendi ekibiyle yerinde gerçekleştirir. İş başka bir uygulayıcıya devredilmez. Bu, pratikte önemli bir fark yaratır: Tasarım aşamasında alınan kararlar saha ekibine eksiksiz aktarılır, yoruma açık bir aktarım zinciri oluşmaz.\n\nU tipi modern şömine uygulaması, yapının mimarisine derin biçimde entegre olduğu için daha uzun bir kurulum süreci gerektirebilir. Çevre kaplama, üniteler, baca bağlantısı ve yüzey işlemleri aynı ekip tarafından koordineli yürütülür. Bu kapsamlı entegrasyon, işi doğru yapıldığında sağlam ve uzun ömürlü bir sonuç verir.\n\nAhşap şömine kurulumu görece daha bağımsız bir iş olsa da baca bağlantısı ve zemin hazırlığı yine de titizlik ister. El oyması bir çerçevenin nakliyesi ve yerleştirilmesi, düz yüzeyli bir parçaya kıyasla daha fazla dikkat gerektirir; kırılma veya çizik riski açısından montaj ekibinin deneyimi burada belirleyici rol oynar.\n\nHer iki tipte de uygulamayı üstlenen ekip aynı: Yanar Şömine'nin kendi sahası. Randevu için 09:00–19:00 saatleri arasında (Pazartesi–Cumartesi) (0212) 884 13 49 numaralı hattı arayabilirsin.\n\n## Kullanım ve Bakım: Günlük Pratikte Ne Fark Eder?\n\nU tipi modern şöminede yüzey çoğunlukla granit, mermer veya traverten gibi sert ve yoğun malzemelerden oluştuğu için temizlemesi görece kolaydır. Bu yüzeyler nem ve ısıya dayanıklıdır; düzenli bir kuru veya hafif nemli bez geçirmek çoğu durumda yeterlidir. Ancak açık renkli mermerde kor ve duman izleri daha belirgin olabilir; bunu göz önünde bulundur.\n\nAhşap şöminede el oyması detaylar, girintili ve çıkıntılı yüzeyler anlamına gelir. Bu alanlarda toz birikimi daha hızlı olur; yumuşak bir fırça ya da ince uçlu bir süpürge eki düzenli kullanımda işe yarar. Limra taşı gözenekli bir malzemedir, dolayısıyla yüzey koruma konusunda uygulama ekibinden bilgi alman yerinde olur.\n\nHer iki tipte de baca, periyodik bakım gerektiren kritik bir bileşendir. Yılda en az bir kez baca temizliği yaptırmak hem verim hem de güvenlik açısından zorunludur. Bunu ihmal etme; çekiş sorunu yaşadığında ilk bakılacak yer bacadır.\n\nİki tip arasında kullanım sıklığı açısından da küçük farklar ortaya çıkar. U tipi modern şöminede geniş hazne kapasitesi, uzun süreli ve yüksek ısı üretimi sağlar; büyük oturma odaları ya da açık planlı alanlar için bu avantajlı bir özelliktir. Ahşap şömineyi ise daha çok atmosfer ve ortam ısısı için kullananlar tercih eder; ısı yayılımı hazneden hazneden projeye göre değişir. Kullanım amacını baştan belirle: Birincil ısıtma kaynağı mı, yoksa mekânı tamamlayan bir odak noktası mı istiyorsun? Bu sorunun cevabı hazne seçimini de etkiler.\n\n## Hangi Ev Tipine Hangisi Daha Uygun?\n\nYanar Şömine uygulama yapan şömine markasının ürettiği her iki tip, farklı ev karakterlerine hitap eder. Şunu netleştirmek gerekir: Bu iki tip birbirinin rakibi değil, farklı ihtiyaçların cevabıdır.\n\nU tipi modern şömine şu durumlarda doğal bir seçim olarak öne çıkar: Mekân geniş ve açık planlıysa, duvarlar düzgün ve geniş bir yüzeye sahipse, tasarım dili minimalist ya da çağdaşsa ve şömineyle birlikte TV veya depolama ünitesi entegre etmek istiyorsan. Aynı zamanda mekâna bütünleşik bir mimari eleman kazandırmak, şömineyi \"yerden bitme\" bir bileşen gibi göstermek isteyenler için de doğru tercih.\n\nAhşap şömine ise farklı bir profile seslenir: Mekânda doku ve el emeği ön plandaysa, geleneksel, rustik veya karma tarz mobilyalar varsa ve şömine odanın odak noktası olarak bağımsız biçimde okunacaksa bu tip güçlü bir seçim. Köşe konumlamaya uygun modelleriyle (YS-218) küçük ve köşeli alanlarda da hayat bulabilir.\n\nYanar Şömine uygulama yapan şömine markasında her iki tipte de boyut, malzeme ve hazne detayları projeye göre şekillenir; katalog yalnızca olası bir başlangıç noktasıdır.\n\nYanar Şömine uygulama yapan şömine markasının 13 ürün kategorisi içinde bu iki tip en sık karşılaştırılan çift olsa da birini seçmek diğerini tamamen devre dışı bırakmak demek değildir. Bazı projeler iki tipin karma yorumuna da izin verir; örneğin U tipi bir kurgu içinde el oyması bir iç çerçeve detayı ya da ahşap şömine formatında bir gövde üzerinde modern bir hazne. Bu tür özel kombinasyonlar keşif aşamasında şekillenir ve Yanar Şömine uygulama yapan şömine markasının her projeyi özgün ele alması bu esnekliği mümkün kılar. Standart bir katalog ürünü değil, mekânına özgü bir tasarım aldığını hatırla.\n\n## Karar: Mekânın Sana Ne Söylediğini Dinle\n\nKarar genellikle net bir tasarım tercihi üzerinden verilmez; mekânın ölçüsü, bacası ve kullanım biçimi zamanla kararı kendiliğinden işaret eder.\n\nDuvarın geniş ve düzgünse, çağdaş bir dil arıyorsan, üst seviye bir ithal hazneyle maksimum ısı ve kullanım konforu istiyorsan U tipi modern şömine başlangıç noktandır. [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) gibi tamamen traverten kaplı, alt odunluklu bir model bu kategorinin hem işlevsel hem minimal bir özeti.\n\nEğer şöminenin mekânda kendi başına var olmasını istiyorsan, el oyması bir çerçevenin oturma odasına kattığı sıcaklık ve özgünlüğe değer veriyorsan, [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/) gibi Uşak mermerinden el oyması bir model sana daha doğru gelecek.\n\nİkisi arasında kararsızsanız keşif randevusu al. Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana yürütülen ücretsiz keşif hizmetinde mekân yerinde değerlendirilir, ölçü alınır ve iki tip arasındaki fark soyut olmaktan çıkar. Yanar Şömine uygulama yapan şömine markasının ekibi sahada gördüklerinden yola çıkarak sana en doğru öneriyi yapar; sen de kataloğa bakarken yanıtlayamadığın soruları o ziyarette kapatırsın.\n\n(0212) 884 13 49 · Pazartesi–Cumartesi, 09:00–19:00 · [yanarsomine.com.tr](https://www.yanarsomine.com.tr)\n\nSon olarak şunu söylemek gerekir: Her iki tip de doğru mekânda ve doğru uygulamayla uzun yıllar sorunsuz çalışır. Fark yaratan, tipin kendisinden çok seçim sürecindeki titizliktir. Ölçü almadan, baca durumunu değerlendirmeden ve mekânın kullanım biçimini düşünmeden verilen kararlar sonradan revizyona gider. Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana yürütülen keşif pratiğinin temelinde tam da bu titizlik yatar. Ücretsiz keşif hizmetini bir satış görüşmesi olarak değil, karar sürecini somutlaştıran bir saha değerlendirmesi olarak gör."
+}

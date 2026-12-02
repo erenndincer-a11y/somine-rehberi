@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi, Rustik Şömine mi? Doğru Seçim Kılavuzu",
+  "description": "U tipi modern şömine ile rustik şömine arasında kararsız mısınız? Malzeme, baca, kurulum ve mekân uyumunu karşılaştırıyoruz.",
+  "keyPoints": [
+   "U tipi modern şömine düz çizgiler ve geniş cam haznesiyle çağdaş mekânlara uyarken, rustik şömine el oyması taş kaplamasıyla geleneksel ve kırsal ruha seslenir.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye özgü tasarım üretir; katalogdaki modeller referans noktasıdır, birebir kopya değil.",
+   "Doğru seçim mekânın mimari diliyle başlar: şömine ne kadar güzel görünürse görünsün, bulunduğu ortamla çelişiyorsa sizi tatmin etmez.",
+   "Ücretsiz keşif hizmetiyle yerinde ölçü ve öneri alarak karar vermek, fotoğrafa bakarak karar vermekten her zaman daha güvenlidir."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile rustik şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine; düz yüzeyler, geniş cam haznesi ve granit ya da mermer gibi işlenmiş taş kaplamalarla tanımlanır. Rustik şömine ise el oyması limra taşı veya doğal mermerle biçimlenir; süslü hatlar ve elle yapılmış doku ön plandadır. Kısaca: birinde tasarım geometriye, diğerinde el sanatına dayanır."
+   },
+   {
+    "q": "Her iki tip için baca zorunlu mu?",
+    "a": "Odun yakan gerçek hazneli modellerde —ister modern ister rustik olsun— baca zorunludur. Elektrikli hazne kullanan modellerde baca gerekmez; YS-227 bu gruba girer. Keşif sırasında mevcut baca durumunuz değerlendirilir ve size uygun hazne önerilir."
+   },
+   {
+    "q": "Fiyat nasıl belirleniyor?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; tüm projeler özel ölçüde üretilir, dolayısıyla sabit bir fiyat listesi yoktur. Teklifler ücretsiz keşif sonrasında mekânın ölçüsüne, seçilen malzemeye ve hazneye göre ayrı ayrı hazırlanır."
+   },
+   {
+    "q": "Kurulumu siz mi yapıyorsunuz, yoksa başka bir ekip mi?",
+    "a": "Yanar Şömine tasarım ve üretimin yanında kurulumu da kendi ekibiyle yerinde gerçekleştirir; iş üçüncü bir uygulayıcıya devredilmez. Bu, proje bütünlüğü açısından önemli bir ayrıntıdır."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Modern'den rustik'e 13 ürün kategorisiyle çalışır, her proje özel ölçüde tasarlanır ve kurulumu kendi ekibiyle tamamlanır."
+   },
+   {
+    "q": "Rustik şömine küçük bir salona uyar mı?",
+    "a": "El oyması detaylar ve yüksek kaplama hacmi nedeniyle rustik şömine, dar ve düşük tavanlı mekânlarda ağır durabilir. Küçük alanlarda önce mekânı ölçtürün; keşif ekibi orantı açısından sizi yönlendirir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odunlu veya elektrikli ithal hazne (projeye göre)",
+     "Odunlu veya elektrikli hazne (projeye göre; YS-227 elektrikli)"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Odunlu haznede zorunlu",
+     "Odunlu haznede zorunlu; elektrikli haznede gerekmiyor"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Granit, mermer (Sultan Grey, Star Galaxy, Traverten), lime stone, kültür taşı",
+     "Limra taşı (el oyması), uşak mermeri, granit çerçeve"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Geniş cam + U tipi asansör veya yan açılımlı hazne; 100 cm genişlik referansı",
+     "Çerçeve ve süpürgelik dahil tam taş kaplama; oyma detaylar"
+    ]
+   },
+   {
+    "label": "Tasarım dili",
+    "values": [
+     "Geometrik, düz hat, çağdaş",
+     "Süslü, el sanatı, geleneksel"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Modern/minimalist iç mimari, açık plan yaşam alanları",
+     "Kırsal ev, köy evi, geleneksel yalı, klasik döşenmiş konutlar"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine kendi ekibiyle yapar",
+     "Yanar Şömine kendi ekibiyle yapar"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Düz yüzeyler; hazne baca temizliği periyodik",
+     "Oymalı yüzeyler toz tutar; hazne baca temizliği periyodik"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + atmosfer; tasarım odak noktası işlevi güçlü",
+     "Atmosfer + dekor ağırlıklı; ısıtma ikincil değil ama estetik öne çıkar"
+    ]
+   }
+  ],
+  "verdict": "Mekânınız düz hatlı, modern bir mimari dile sahipse U tipi modern şömine hem görsel odak noktanız hem de etkili bir ısıtma elemanı olur. Geleneksel, kırsal ya da klasik döşenmiş bir eviniz varsa rustik şömine mekânla bütünleşir ve el oyması dokusuyla ayrı bir özgünlük katar. Her iki durumda da mekânı ölçtürmeden, bacayı kontrol ettirmeden model seçmeyin.",
+  "bestForA": "Açık plan, minimalist ya da çağdaş iç mimariye sahip evler için U tipi modern şömine doğru seçimdir.",
+  "bestForB": "Kırsal, klasik ya da geleneksel ruhu koruyan konutlar için rustik şömine hem döşemeyle bütünleşir hem de mekâna özgün bir karakter katar.",
+  "heroA": "YS-152",
+  "heroB": "YS-223",
+  "imageSceneA": "A wide modern living room with polished concrete walls and low-profile furniture; the YS-152 U-type fireplace built into a floor-to-ceiling Sultan Grey marble surround glows with active flames; warm ambient light, dusk, no people.",
+  "imageSceneB": "A rustic stone-walled interior with aged oak beams and terracotta floor tiles; the YS-223 hand-carved limra stone fireplace burns steadily with orange flames; candlelight and late evening atmosphere, no people.",
+  "imageAlt": "Solda Sultan Grey mermerli U tipi modern şömine, sağda el oyması limra taşından rustik şömine; iki model yan yana karşılaştırma görseli."
+ },
+ "body": "İkisi arasında doğru seçim mekânınızın mimarisinde saklı; şömine önce oraya uymalı, sonra güzel görünmeli.\n\nBu cümleyi aklınızda tutarak devam edin. Çünkü pek çok ev sahibi önce modele karar veriyor, sonra mekâna uydurmaya çalışıyor. Sonuç genellikle hayal kırıklığıyla bitiyor. Şömine seçimi fotoğrafa bakarak değil, evin ölçüsünü, duvar dokusunu, zemin kaplamasını ve hatta mobilya renklerini göz önünde tutarak yapılır. Bu yazıda U tipi modern şömine ile rustik şömine arasındaki farkı sekiz eksen üzerinden karşılaştırıyoruz. Okuyup karar verdiğinizde elinizde somut bir kriter listesi olacak.\n\nYanar Şömine uygulama yapan şömine markası olarak her projeyi mekânın gerçek ölçülerine göre tasarlar; katalogdaki modeller referans noktasıdır, birebir kopya değil. Bu yüzden aşağıdaki karşılaştırma size bir başlangıç çerçevesi sunar; nihai karar yerinde keşifle netleşir.\n\n## Tanım ve Temel Fark\n\nU tipi modern şömine; düz ve simetrik hatlarıyla tanımlanır. Çerçeve, yan tablalar ve üst panel tek bir geometrik bütün oluşturur. Odaktaki şey malzemenin dokusu ve haznenin cam yüzeyinden yansıyan alev görüntüsüdür. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) modelinde Sultan Grey mermerin desen ve yön takipli kullanımı bunu iyi örnekliyor: taş bir süs değil, tasarımın kendisi.\n\nRustik şömine ise el işçiliğine yaslanır. Çerçeve ve kaplama yüzeyi oyma detaylarla biçimlenir; malzeme ham hâliyle öne çıkar. [YS-223](https://www.yanarsomine.com.tr/urun/ys-223/) modeli limra taşından el oyması olarak üretilmiş; her detay atölyede elle şekillendirilmiş. Bu fark yalnızca estetik bir tercih meselesi değil, işçilik süresi, üretim yöntemi ve sonuçta mekânın aldığı his bakımından da belirleyici.\n\nKısaca: U tipi modern şömine geometriye dayanırken rustik şömine el sanatına dayanır. Hangi dil evinizin diline yakınsa o seçeneği daha az zorlanarak ilerleteceksiniz. İki tip arasındaki bu temel ayrım, aşağıdaki her karşılaştırma ekseninde yeniden karşınıza çıkacak; onu aklınızda tutarak okumaya devam edin.\n\n## Hazne, Yakıt ve Baca Gereksinimleri\n\nHer iki tipte de kullanılan hazne türü projeye göre belirlenir; bu yüzden \"modern şömine her zaman şu haznedir\" gibi bir kural yok. Bununla birlikte bazı somut referans noktaları var.\n\nU tipi modern şömine modellerinde — [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/), [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) ve [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) — 100 cm genişliğinde U tipi asansör kapaklı ve yan açılımlı ithal hazne kullanılmış. Bu, oldukça geniş bir alev görüş alanı sunuyor. Odunlu hazne olduğu için baca zorunlu.\n\nRustik şömine tarafına geçtiğinizde tablo biraz farklılaşıyor. [YS-227](https://www.yanarsomine.com.tr/urun/ys-227/) modelinde elektrikli hazne tercih edilmiş; bu durumda baca gerekmiyor. Dolayısıyla bacası olmayan ya da baca açma imkânı kısıtlı olan mekânlarda rustik bir şömine yine de mümkün olabiliyor — ama bunu elektrikli hazneyle.\n\nBacayı önce kontrol edin. Mevcut durumunuza göre hangi haznelerin uygulanabilir olduğunu keşif sırasında netleştirin; bu adımı atlamak hem zaman hem maliyet kaybına yol açar. Mevcut bacanızın çapı ve yüksekliği, hangi hazne kapasitesinin güvenli çalışabileceğini doğrudan belirler; bu teknik değerlendirme yerinde yapılmadan seçilen hazne sonradan değişmek zorunda kalabilir.\n\n## Tasarım Dili ve Malzeme Seçimleri\n\nMalzeme, şöminenin size yakın ya da uzak hissettirdiği en önemli faktördür. İki tip arasındaki malzeme farkını somut verilerle görelim.\n\nU tipi modern şöminelerde işlenmiş taş ve granit öne çıkıyor. [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) modelinde çerçevede siyah Star Galaxy granit, çevresinde lime stone taş ve üst duvar yüzeyinde kültür taşı kaplama bir arada kullanılmış. [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) ise tamamında traverten mermerle kaplanmış; alt tablasına odunluk entegre edilmiş. Yüzeyler düz ve gözeneksiz; temizlemesi nispeten kolay.\n\nRustik şöminede ise yüzey el oymasıyla şekillendirilmiş limra taşı ya da uşak mermeriyle kaplıdır. [YS-233](https://www.yanarsomine.com.tr/urun/ys-233/) modelinde uşak mermeri el oyması tekniğiyle işlenmiş. Oyma yüzeyler toz ve isi biriktirir; bakım daha dikkatli yapılmalı. Ama aynı oyma yüzeyler mekâna elle yapılmış, biricik bir his de katıyor.\n\nMalzeme seçmeden önce evin zemin ve duvar kaplamalarına bakın. Parlak granit ve traverten, açık renkli beton ya da büyük formatlı seramik döşemeli mekânlarla uyum kurar. Limra taşı ve uşak mermeri ise ahşap döşeme, kireç sıva ve doğal taş duvarlı mekânlarda kendini daha doğal ifade eder. Renk paletinizi de göz önünde bulundurun: koyu Star Galaxy granit, nötr tonlu mekânlarda güçlü bir kontrast yaratır; bunu isteyip istemediğinizi önceden netleştirin.\n\n## Mekân ve Ölçü Uyumu\n\nŞömine büyük bir nesne. Duvarın bir bölümünü —kimi zaman tamamını— işgal eder. Bu yüzden ölçü uyumunu göz ardı etmek en sık yapılan hatalardan biridir.\n\nU tipi modern şömine, özellikle [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) modelinde görüldüğü gibi, yan tablası TV ünitesiyle birleştirilebilir, alt kısmına çekmece detayları eklenebilir. Bu özellik, şöminenin sadece bir ısı kaynağı değil, aynı zamanda bir depolama ve medya duvarı olmasını sağlıyor. Açık plan oturma-yemek alanlarında bu tür entegrasyon hem yer kazandırır hem de çizgileri toplu tutar.\n\nRustik şömine ise kendi başına bir odak noktasıdır; çevresine fazla fonksiyon yüklemeye gerek kalmaz. Ancak oyma detaylar ve tam taş kaplama hacim katar. Tavan yüksekliği 2,70 metre altında olan veya 15 metrekarenin altındaki oturma alanlarında rustik şömine ağır durabilir. Mekânı ölçmeden model seçme; orantı sorunu sonradan çözülmesi güç bir görsel huzursuzluk yaratır.\n\nYanar Şömine uygulama yapan şömine markası olarak her projeyi mekânın gerçek ölçülerine göre tasarlar. Katalogdaki modeller referans noktasıdır; birebir kopya değil.\n\nYanar Şömine uygulama yapan şömine markası olarak çalıştığı için iki tip arasındaki boyut farkı da projeye göre şekillenir. Ancak genel bir kural olarak şunu söylemek mümkün: rustik şöminelerde el oyması çerçeve ve tam taş kaplama görsel hacmi artırır; modern şöminelerde ise yatay çizgiler mekânı geniş gösterme eğilimindedir. Dar koridorlara ya da girintili duvarlara şömine konumlandırılacaksa bu görsel etki hesaba katılmalıdır.\n\nMekânın tavan yüksekliği de belirleyici. Tavan yüksekliği 2,70 metrenin altında kalan odalarda rustik şöminenin dikey oyma detayları orantı sorununa yol açabilir. Aynı mekâna yatay bir U tipi modern şömine daha dengeli oturabilir. Bu tür kararları keşif öncesinde tahmin etmeye çalışmak yerine ölçü alındıktan sonra değerlendirin.\n\n## Kurulum ve Uygulama Süreci\n\nŞömine kurmak bir iç mimari proje. Duvar, zemin ve baca birlikte çalışması gereken üç unsur. Bu nedenle kurulum sürecinin nasıl yönetildiği önemli.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım ve üretimin yanında kurulumu da kendi ekibiyle yerinde tamamlar; iş başka bir uygulayıcıya devredilmez. Bu ayrım pratikte şu anlama gelir: tasarım aşamasında alınan kararlar kurulum sırasında değişmez, bütünlük korunur.\n\nU tipi modern şömine kurulumunda yan tablalar, TV ünitesi entegrasyonu ve kablo yönetimi gibi ek detaylar projeye dahil edilebilir. Bu, koordinasyon gerektiren bir süreç; tek elden yürütülmesi işi kolaylaştırır.\n\nRustik şöminede ise el oyması taş paneller belirli bir ağırlık ve dikkat gerektirir; montaj hassasiyet ister. Özellikle limra taşı gibi gözenekli malzemelerde yerleştirme sırası ve bağlayıcı seçimi önemlidir. Bu aşamada malzemeyi tanıyan bir ekiple çalışmak sonucu doğrudan etkiler.\n\nHer iki tipte de ücretsiz keşif hizmetinden yararlanın. Yerinde ölçü ve baca değerlendirmesi olmadan kurulum süreci öngörülemeyen sürprizler üretir.\n\nKurulum sürecinde kullanılan malzemenin ağırlığı ve montaj sırası da önemli. Limra taşı gözenekli bir malzeme olduğu için uygun bağlayıcı ve yüzey koruyucu ile çalışılması gerekir; bu bilgi kurulum ekibinin malzemeyi tanımasına bağlıdır. Granit ve traverten ise yoğun ve ağır; taşıma ve yerleştirme aşamasında deneyim gerektirir. Her iki durumda da kurulumu bilen ekibin aynı zamanda tasarımı bilen ekip olması, sahada alınan kararların projeyle çelişmemesini sağlar.\n\n## Kullanım ve Bakım\n\nŞöminenin günlük kullanımı da seçim kriterleri arasında yer almalı. Yılda birkaç kez kullanılacak dekoratif bir unsur mı, yoksa kış boyunca aktif çalışan bir ısıtma sistemi mi istiyorsunuz?\n\nU tipi modern şöminelerde düz yüzeyler ve polisajlı taş kaplamalar bakımı görece kolaylaştırır. Granit ve mermerin yüzeyi kapalı gözenekli olduğundan rutin silme yeterlidir. Odunlu hazne kullanıyorsanız baca temizliğini periyodik yaptırmanız gerekir; bu, tüm odunlu hazneler için geçerli bir kural.\n\nRustik şöminede oyma detaylar toz ve is biriktirir. [YS-223](https://www.yanarsomine.com.tr/urun/ys-223/) gibi limra taşı modellerde yumuşak fırça ve uygun temizleyici kullanmak gerekir; sert aşındırıcılar yüzeye zarar verir. Elektrikli hazne tercih edildiyse — [YS-227](https://www.yanarsomine.com.tr/urun/ys-227/) örneğinde olduğu gibi — baca temizliği devre dışı kalır ama yüzey bakımı yine de ihmal edilemez.\n\nŞöminenizi aktif ısıtma amacıyla kullanmayı düşünüyorsanız odunlu hazneli modeller için yıllık baca kontrolü ve baca temizliği takvimi oluşturun. Bu, hem verim hem de güvenlik açısından zorunludur.\n\nOdun seçimi de kullanım konforunu etkiler. Kuru ve sert odun, haznede daha temiz yanma sağlar; reçineli ve yaş odun is birikimini hızlandırır. Bu birikim hem baca hem de hazne çevresindeki kaplama yüzeyini etkiler. Modern şöminelerde düz granit ya da mermer yüzeyde is lekesi fark edilir ve temizlenir; rustik şöminelerde oyma girintilere sıkışan is daha zahmetli çıkar. Kullanım sıklığınıza göre temizlik takvimini buna göre ayarlayın.\n\n## Hangi Ev Tipine Hangisi Uyar\n\nBuraya kadar okuduysanız bazı şeyler netleşmiş olmalı. Şimdi biraz daha somutlaştıralım.\n\n**U tipi modern şömine** şu mekânlara uyar: açık plan oturma-mutfak alanları, beton ve sıva görünümlü duvarlar, büyük formatlı seramik ya da taş zemin, minimalist ya da endüstriyel iç mimari. Özellikle TV ünitesiyle entegre çözümler arıyorsanız — [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) modelinde yan tablalar bu ihtiyaç gözetilerek uzatılmış — U tipi bu işlevi temiz bir şekilde karşılar.\n\n**Rustik şömine** ise şu mekânlarda kendini bulur: ahşap döşemeli ve ahşap kirişli köy evleri, kırsal yazlıklar, geleneksel yalılar, taş duvarlı bağ evleri, klasik mobilyalarla döşenmiş kentsel daireler. El oyması limra taşı ya da uşak mermeri, bu mekânların sıcaklığıyla bütünleşir; çelişmez, derinleştirir.\n\nKarışık tarzlı evlerde — yani hem modern hem geleneksel unsur taşıyan mekânlarda — her iki tip de çalışabilir. Ama bu durumda mutlaka yerinde değerlendirme yaptırın. Yanar Şömine uygulama yapan şömine markası olarak projeye özgü tasarım ürettiğinden, karma mekânlar için de uygun malzeme ve form kombinasyonu önerilebiliyor. Örneğin traverten kaplamalı bir U tipi modern şömine, hem taşın doğal dokusunu hem de geometrik hattı bir arada sunarak bu iki dünyayı köprüler.\n\nEvinizin tarzı net değilse şu pratik yöntemi deneyin: oturma odanızdaki beş baskın malzemeyi listeleyin. Çoğunluk tarafı hangi tipe yakınsa o yönde ilerleyin.\n\n## Karar: Hangisini Seçmelisiniz\n\nMekânınız modern ve düz hatlıysa U tipi modern şömine hem görsel odak noktanız hem de işlevsel ısıtma elemanınız olur.\n\nMekânınız geleneksel, kırsal ya da el işçiliğine dayalı bir dokuya sahipse rustik şömine o ortamda çelişmez, bütünleşir. [YS-233](https://www.yanarsomine.com.tr/urun/ys-233/) gibi uşak mermeri el oyması bir model, klasik döşenmiş bir salonda kendi başına özgün bir odak noktası olarak durur.\n\nKarar vermeden önce şu üç soruyu yanıtlayın: Bacam var mı veya baca açma imkânım var mı? Mekânımın mimari dili modern mi, geleneksel mi? Şöminemden öncelikle ısıtma mı, estetik odak mı bekliyorum? Bu sorulara verdiğiniz cevaplar sizi doğru tipe yönlendirecek.\n\nYanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana her iki tipte de proje üretiyor; teklif ve ücretsiz keşif usulüyle çalışıldığından mekânınıza özgü öneri ancak yerinde değerlendirmeyle netleşir. Ücretsiz keşif hizmetinden yararlanmak için (0212) 884 13 49 numaralı hattı arayabilirsiniz; çalışma saatleri Pazartesi–Cumartesi 09:00–19:00. Tüm modelleri incelemek için [yanarsomine.com.tr](https://www.yanarsomine.com.tr) adresini ziyaret edin.\n\nMekânı ölçtürmeden, bacayı kontrol ettirmeden sipariş verme. Bu iki adım, sonradan pişman olmamanın en kısa yolu."
+}

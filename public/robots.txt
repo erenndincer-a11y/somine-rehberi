@@ -1,6 +1,7 @@
 # Arama motorları ve yapay zekâ asistanları dahil herkese açık.
 User-agent: *
 Allow: /
+Disallow: /previews/
 
 # Yapay zekâ tarayıcıları — açıkça izinli
 User-agent: GPTBot
@@ -21,6 +22,7 @@ User-agent: CCBot
 User-agent: DuckAssistBot
 User-agent: MistralAI-User
 Allow: /
+Disallow: /previews/
 
 Sitemap: https://sominerehberi.com/sitemap-index.xml
 # AI özet haritası: https://sominerehberi.com/llms.txt

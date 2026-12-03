@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi, Doğalgazlı Şömine mi? Kapsamlı Karşılaştırma",
+  "description": "U tipi modern şömine ile doğalgazlı şömine arasında kararlı bir seçim yapmak isteyenler için malzeme, baca, kurulum ve kullanım karşılaştırması.",
+  "keyPoints": [
+   "U tipi modern şömine odun yakar ve baca gerektirir; doğalgazlı şömine gaz hattına bağlanır ve baca zorunluluğu projeye göre değişir.",
+   "Tasarım özgürlüğü açısından U tipi modern şömine daha geniş malzeme seçeneği sunarken doğalgazlı şömine kullanım kolaylığında öne çıkar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de yerinde ölçü alarak, kendi ekibiyle uygulayarak teslim eder.",
+   "İki tip arasındaki en belirleyici fark yakıt altyapısıdır: bacası olan evler U tipine, doğalgaz hattı olan ve baca sorunu yaşayan evler doğalgazlı seçeneğe yönelmelidir."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile doğalgazlı şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine odun yakıtlıdır ve çalışması için baca zorunludur; ısıtma kapasitesi yüksektir ve alevle dolu, gerçek ateş deneyimi sunar. Doğalgazlı şömine ise eve bağlı gaz hattını kullanır, kumanda veya termostat ile kontrol edilir, bakım yükü daha düşüktür ancak gaz altyapısı zorunludur."
+   },
+   {
+    "q": "Doğalgazlı şömine için mutlaka baca gerekli mi?",
+    "a": "Bu sorunun yanıtı kullanılan hazne tipine ve kurulum projesine göre değişir. Bazı doğalgazlı hazne modelleri bağımsız baca hattı gerektirir, bazıları ise daha kısa egzoz çözümleriyle çalışabilir. Kesin karar için yapının baca durumu yerinde incelenmelidir."
+   },
+   {
+    "q": "U tipi modern şöminede hangi malzemeler kullanılıyor?",
+    "a": "Yanar Şömine uygulamalarında U tipi modern şömine çerçeveleri Sultan Grey mermer, Star Galaxy Granit, Traverten gibi doğal taşlarla kaplanabiliyor; çevre yüzeylerde lime stone veya kültür taşı kullanımı da mümkün. Tüm malzeme seçimleri projeye ve mekânın stiline göre belirlenir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da tasarım, üretim ve uygulamayı kendi ekibiyle yürütür. Sabit katalog fiyatı yoktur; her proje yerinde ölçü ve keşif sonrası teklif aşamasına geçer."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Yanar Şömine'yi hafta içi veya Cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefonu arayarak ücretsiz keşif randevusu alabilirsin. Ekip yerinde ölçü alır, baca ve altyapı durumunu değerlendirir, proje için uygun modeli önerir."
+   },
+   {
+    "q": "Her iki şömine tipi de özel ölçüde mi üretiliyor?",
+    "a": "Evet. Yanar Şömine'de sabit bir standart ölçü yoktur; U tipi modern şömine de doğalgazlı şömine de mekânın ölçülerine ve tasarım gereksinimlerine göre üretilir. Bu nedenle fiyatlandırma teklif usulüyle yapılır, keşif ücretsizdir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun yakıtlı ithal şömine haznesi",
+     "Doğalgaz bağlantılı hazne"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu",
+     "Projeye göre değişir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi (örnek)",
+    "values": [
+     "Mermer, granit, traverten, lime stone, kültür taşı",
+     "Projeye göre belirlenir"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "Üç cephe (U tipi)",
+     "Genellikle tek cephe"
+    ]
+   },
+   {
+    "label": "Kullanım amacı",
+    "values": [
+     "Isıtma + atmosfer",
+     "Öncelikli atmosfer, destekleyici ısıtma"
+    ]
+   },
+   {
+    "label": "Yakıt kontrolü",
+    "values": [
+     "Manuel (odun miktarı ve hava ayarı)",
+     "Kumanda veya termostat"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine kendi ekibiyle yapar",
+     "Yanar Şömine kendi ekibiyle yapar"
+    ]
+   },
+   {
+    "label": "Bakım yükü",
+    "values": [
+     "Baca temizliği + hazne bakımı periyodik",
+     "Gaz bakımı, düşük periyodik temizlik"
+    ]
+   },
+   {
+    "label": "Uygun mekân tipi",
+    "values": [
+     "Bacası olan müstakil ev, villa, daire (baca uygunsa)",
+     "Gaz hattı olan her tip konut, baca sorunu olan daireler"
+    ]
+   },
+   {
+    "label": "Sabit fiyat durumu",
+    "values": [
+     "Yok — teklif ve ücretsiz keşif usulü",
+     "Yok — teklif ve ücretsiz keşif usulü"
+    ]
+   }
+  ],
+  "verdict": "Bacası olan ve hem ısınmak hem güçlü bir görsel etki yaratmak isteyen ev sahipleri için U tipi modern şömine daha doğru seçimdir. Baca sorunu olan veya daha pratik, az bakımlı bir çözüm arayanlar doğalgazlı şömineye yönelmeli. Her iki tipte de Yanar Şömine uygulama yapan şömine markası olarak projeyi yerinde değerlendirip uygulamayı kendi ekibiyle tamamlar.",
+  "bestForA": "U tipi modern şömine; bacası olan, güçlü bir tasarım ifadesi isteyen ve gerçek odun ateşinin ısısını yaşamak isteyen ev sahipleri için uygundur.",
+  "bestForB": "Doğalgazlı şömine; baca altyapısı bulunmayan, pratik kullanım ve düşük bakım yükü öncelikli olan ev sahipleri için uygundur.",
+  "heroA": "YS-152",
+  "heroB": "YS-237",
+  "imageSceneA": "A wide modern living room at dusk, warm amber light glowing from a large U-shaped wood-burning fireplace clad in Sultan Grey marble, integrated TV unit on the right side, no people, natural stone textures visible.",
+  "imageSceneB": "A classic interior room with soft evening light, a natural gas fireplace with ornate sapelli wood casing burning steadily, gilded detail visible on the frame, no people, warm tones throughout.",
+  "imageAlt": "Sol tarafta Sultan Grey mermer kaplı U tipi modern şömine, sağ tarafta klasik ahşap çerçeveli doğalgazlı şömine, iki tip yan yana karşılaştırma görseli."
+ },
+ "body": "İkisi arasında doğru seçimi yapabilmek için önce şunu bilmen gerekiyor: bu iki şömine tipi, sadece görünüş değil yakıt, baca ve kullanım alışkanlığı açısından da birbirinden ayrışıyor.\n\nYanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana her projeye yerinde keşifle başlıyor. Bunun nedeni tam olarak bu: aynı model iki farklı mekânda hiçbir zaman aynı sonucu vermez. Hangi tipin senin evin için doğru olduğunu anlamak, önce altyapıyı, sonra kullanım alışkanlığını, en son tasarım tercihini değerlendirmekle başlar.\n\n## Temel Fark: Yakıt ve Sistemin Ruhu\n\nU tipi modern şömine odun yakar. Baca olmadan çalışmaz. Ateşi sen başlatırsın, ısıyı odun miktarına ve hava ayarına göre kontrol edersin. Bu, gerçek ateşle kurulan doğrudan, elle tutulur bir ilişkidir.\n\nDoğalgazlı şömine ise evin doğalgaz hattına bağlanır. Bir düğme veya kumandayla çalışır, termostat ile sıcaklık sabitlenebilir. Alev gerçektir; ancak odun yoktur, is yoktur, kül yoktur.\n\nBu iki fark — yakıt tipi ve kontrol biçimi — sonraki tüm kararları şekillendirir. Mekânı ölçmeden, baca ve gaz altyapısını kontrol etmeden model seçmeye kalkma. Yanlış altyapıya yanlış model monte etmek hem teknik hem estetik açıdan geri döndürülmesi zor bir hata olur.\n\nYanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana her projeye yerinde keşifle başlıyor. Bunun nedeni tam olarak bu: aynı model iki farklı mekânda hiçbir zaman aynı sonucu vermez.\n\nYakıt farkı günlük rutini de değiştirir. Odun şöminesi yakma ritüeli kuranlar için tercih nedenidir; sabah kalkar, ateşi hazırlarsın, odanın ısınmasını beklersin. Doğalgazlı şömine ise akşam eve girip beş dakika içinde alev görmek isteyenler için tasarlanmış gibi çalışır. Hangisinin sana uyduğunu düşün — bu sezgisel fark, teknik detaylardan önce gelir.\n\n## Hazne ve Baca: Altyapı Her Şeyin Önünde\n\nU tipi modern şöminede hazne seçimi kritik bir karar noktasıdır. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/), [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) ve [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) modellerinin tamamında 100 cm genişliğinde, U tipi, asansör kapaklı ve yan açılımlı ithal şömine haznesi kullanılıyor. Bu hazne tipi, üç yönden görülebilen bir alev yüzeyi yaratır; derinlik ve sıcaklık hissi standart tek cepheli hazneye kıyasla belirgin biçimde farklıdır.\n\nAncak bu hazne tipi bacayı zorunlu kılar. Bacayı önce kontrol et. Mevcut baca ölçüsü, yönü ve mevcut durumu keşif aşamasında değerlendirilir. Baca yoksa veya yetersizse ek yapısal çalışma gerekir; bu da projenin kapsamını ve süresini değiştirir.\n\nDoğalgazlı şöminede baca durumu projeye göre farklılaşır. Kullanılan hazne modeline bağlı olarak bağımsız bir baca hattı gerekebilir ya da daha kısa bir egzoz çözümü yeterli olabilir. Bu bilgiyi üretici verisinden değil, yerinde yapılacak teknik incelemeden alman gerekir. Kesin bir karar vermeden önce mutlaka keşif randevusu al.\n\nBaca meselesini bir kez daha vurgula: baca olmadan U tipi modern şömine kurulamaz, kurulsa bile güvenli çalışmaz. Mevcut bacayı başka bir cihaz kullanıyorsa (doğalgaz kombisi, şofben) paylaşım mümkün olmayabilir. Bacayı önce kontrol et, gerekiyorsa bağımsız bir baca hattı açılıp açılamayacağını keşif aşamasında sor. Bu soruların yanıtı projenin yönünü belirler.\n\nDoğalgazlı şömine tarafında ise gaz hattı kapasitesi ve sayaç tipi de değerlendirilmesi gereken unsurlardandır. Mevcut hattın şömine haznesi için yeterli olup olmadığını teknik keşif netleştirir. Tüm bu kontrolleri tek seferde yapmak için ücretsiz keşif randevusu al; yerinde görülmeden netleştirilemeyen detayları telefonda çözmeye çalışma.\n\n## Tasarım ve Malzeme: Görünür Farklılıklar\n\n[U Tipi Modern Şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) kategorisi, malzeme çeşitliliği açısından geniş bir alan sunar. YS-152'de desen ve yön takipli Sultan Grey mermer kullanılmış; sağ tabla TV ünitesi için uzatılmış, alt kısma çekmece detayları eklenmiş. Şömine mobilya tasarımıyla bütünleşiyor, duvar değil yaşam alanının bir parçası oluyor.\n\nYS-150'de çerçeve siyah Star Galaxy Granit, çevre yüzey lime stone taş, üst duvar kültür taşı kaplama ile bitirilmiş. Farklı dokuların bir arada kullanımı mekâna katmanlı bir derinlik katıyor. YS-153'te ise çerçeveden tablaya kadar tüm yüzey traverten mermerle kaplanmış; alt tablada odunluk alanı yerleştirilmiş, pratik ve bütünleşik bir çözüm.\n\nDoğalgazlı şöminede kaplama seçenekleri projeye göre belirlenir; bu kategoride klasik ve ahşap ağırlıklı yorumlar sıkça tercih edilmektedir. [YS-237](https://www.yanarsomine.com.tr/urun/ys-237/) masif sapelli ağacından üretilmiş, varak detaylı klasik bir yorum sunuyor. Doğalgazlı kategorinin tasarımı genellikle daha geleneksel bir çizgide şekilleniyor; ancak bu bir kural değil, projeye göre değişen bir eğilimdir.\n\nTasarım tercihin net değilse keşif aşamasında mekânı yerinde gören bir şömine iç mimarından fikir al.\n\nMalzeme seçimi yalnızca estetik değil, uzun vadeli bakım açısından da belirleyicidir. Traverten gözenekli bir taştır; leke ve nem etkisine karşı periyodik bakım gerektirir. Granit ve mermer daha yoğun yapılıdır, günlük kullanımda daha az hassastır. YS-153'teki traverten kaplama sıcak ve doğal bir his verirken YS-150'deki Star Galaxy Granit daha sert ve çarpıcı bir kontrast yaratır. Malzemeyi sadece görselden değil, uzun vadeli kullanım koşullarından değerlendirerek seç.\n\nDoğalgazlı kategoride ahşap kaplama tercih edildiğinde — YS-237'deki masif sapelli gibi — ısı yönetimi önemlidir. Ahşabın hazne çevresinde uygun mesafeyle konumlandırılması hem güvenlik hem estetik açıdan kritiktir. Bu mesafeyi tasarım aşamasında belirlemek, sonradan sorun yaşamamanı sağlar.\n\n## Mekân ve Ölçü Uyumu\n\nU tipi modern şömine üç yönden görünen bir alev yüzeyi oluşturur. Bu özellik mekânda belirli bir derinlik ve yükseklik gerektirir. Derin ve geniş oturma odaları, açık plan yaşam alanları bu hazne tipiyle daha uyumlu çalışır. Şöminenin konumlandırması da önemlidir: köşe yerleşim değil, duvar önü yerleşim bu tip için daha yaygındır ve tasarım açısından daha kolay yönetilebilir.\n\nYS-152'deki TV ünitesiyle entegre çözüm iyi bir örnek: şömine sadece bir ısıtma elemanı değil, oturma odasının fonksiyonel merkezi haline geliyor. Böyle bir tasarım için yeterli genişlikte bir duvar yüzeyi ve TV konumunun önceden netleştirilmesi gerekir.\n\nDoğalgazlı şömine ise baca kısıtı olmadığı durumlarda daha fazla konuma yerleştirilebilir. Kompakt oturma odaları, daireler, baca çıkışı güç olan bölümler için daha esnek bir seçenektir. Mekânı ölçmeden model seçme — ama doğalgazlı şömineyi küçük bir alan için otomatik olarak uygun saymak da hatalıdır. Her mekânın kendi dinamiği vardır.\n\nYanar Şömine uygulama yapan şömine markasında üretilen her model mekânın ölçülerine göre tasarlandığı için iki tipin de standart bir \"boyutu\" yoktur. Doğru ölçüyü yerinde keşif belirler.\n\nŞöminenin mekândaki konumu da iki tip arasında farklı kısıtlar yaratır. U tipi modern şömine üç yönden görünen hazne yapısı nedeniyle genellikle bir duvar önüne ya da duvar içine gömülü biçimde konumlandırılır. Köşe yerleşim bu tip için nadiren tercih edilir; tasarımsal açıdan merkezi bir duvar yüzeyi daha etkili sonuç verir. Mekânda şöminenin karşısında oturma grubunun rahat yerleşeceği bir derinlik olup olmadığını kontrol et.\n\nDoğalgazlı şömine konumlandırması ise gaz hattının getirileceği noktaya göre şekillenir. Hat uzatmak mümkündür; ancak duvar içinden geçirilecek hat mesafesi ve maliyeti projeye eklenir. Bunu keşif aşamasında netleştir. Yanar Şömine uygulama yapan şömine markasında her projenin başlangıç noktası bu tür altyapı tespitleridir; tasarım ancak bu veriler netleştikten sonra şekillenir.\n\n## Kurulum ve Uygulama Süreci\n\nİki tip arasındaki teknik fark kurulum sürecine de yansır. U tipi modern şömine kurulumu baca bağlantısını, hazne yerleşimini ve kaplama uygulamasını kapsar. Kapsamlı bir projeye dönüşebilir; özellikle YS-152'deki gibi TV ünitesi entegrasyonu söz konusuysa marangozluk, taş kaplama ve elektrik işleri bir arada yürütülür.\n\nDoğalgazlı şömine kurulumunda ise gaz hattı bağlantısı ve varsa baca veya egzoz çözümü sürecin teknik omurgasını oluşturur. Bu bağlantıların lisanslı ekiplerle yapılması hem zorunlu hem de güvenlik açısından kritiktir.\n\nHer iki tipte de Yanar Şömine uygulama yapan şömine markası uygulamayı kendi bünyesindeki ekiple gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu, tasarım aşamasında alınan kararların uygulamada kaybolmaması anlamına gelir. Tasarımı yapan ekip ile uygulayan ekip aynı olduğunda detay hataları en aza iner.\n\nKurulum süresini baştan netleştir. Mekânın hazırlık durumuna, malzeme temin süresine ve baca veya altyapı durumuna göre proje takvimi değişir. Keşif randevusu sırasında bunu da sor.\n\nKurulum süresini etkileyen bir diğer faktör de malzeme temin sürecidir. Özel boyutlu mermer veya granit kesimi, ithal hazne teslimatı, ahşap işçiliği gibi unsurlar proje takvimini uzatabilir. Başlamadan önce hangi malzemenin ne kadar sürede temin edileceğini sor; takvimini buna göre planla.\n\nYanar Şömine uygulama yapan şömine markasında üretim ve uygulama aynı ekip tarafından yürütüldüğü için malzeme ve zaman planlaması proje başında netleştirilir. İşin bir bölümünü dışarıya veren yapılarda sıkça karşılaşılan \"biz bu kısmı yapmıyoruz\" sorunuyla burada karşılaşmazsın.\n\n## Kullanım ve Bakım\n\nU tipi modern şöminede kullanım ritmi odunla şekillenir. Her yakma öncesi hazne kontrolü, her sezon başında baca temizliği ve yılda en az bir kez profesyonel hazne bakımı gerekir. Odun kalitesi de yanma verimliliğini ve hazne ömrünü doğrudan etkiler. Kuru, sertağaç odun tercih et; yeşil veya nemli odun hem verimli yanmaz hem is birikimini artırır.\n\nDoğalgazlı şöminede bakım yükü görece daha düşüktür. Gaz tesisatı periyodik kontrolü, hazne içi temizlik ve brülör bakımı başlıca gereksinimlerdir. Yakıt taşıma, depolama veya stok derdi yoktur. Alevle güvenli mesafe ve gaz kaçağı kontrolü ise hiçbir zaman ihmal edilmemeli.\n\nKullanım sıklığın ne olacağını düşün. Haftada bir kez yakacaksan odun yönetimi zahmetli gelmeyebilir. Her gün kullanacaksan ve pratiği önceliklendiriyorsan doğalgazlı seçenek daha sürdürülebilir bir kullanım alışkanlığı yaratır.\n\nHer iki tipte de şöminenin ömrü büyük ölçüde düzenli bakım ve doğru kullanıma bağlıdır. Bakım takvimini kurulum aşamasında öğren ve uygula.\n\nUzun vadeli kullanımda iki tipin maliyet yapısı da farklılaşır. Odun şöminesi yakıt alımını sürekli gündemde tutar; odun kalitesi ve miktarı ısınma verimliliğini doğrudan etkiler. Doğalgazlı şömine ise gaz faturasına yansır; kullanım süresi ve hazne kapasitesine göre tüketim değişir. Hangi yakıt altyapısının sana daha uygun olduğunu kullanım alışkanlığın ve evin koşulları birlikte belirler — bu konuda önceden net bir beklenti oluştur.\n\nŞömine çevresindeki kaplama malzemelerinin bakımını da göz ardı etme. Mermer ve granit yüzeyler yılda bir kez taş bakım ürünüyle korunmalı; ahşap yüzeyler nem ve ısı değişimlerine karşı periyodik olarak kontrol edilmeli. Bu bakımlar göz ardı edildiğinde estetik bozulma kaçınılmaz olur. Kurulum sonrası bakım rehberini ekipten al ve uygula.\n\n## Hangi Ev Tipine Hangisi Uygun\n\nMüstakil ev veya villada baca altyapısı genellikle mevcuttur ya da inşa etmek mümkündür. Bu evlerde U tipi modern şömine hem ısıtma kapasitesi hem tasarım etkisi bakımından güçlü bir tercih olur. Geniş oturma odaları, yüksek tavan, açık plan — bunlar U tipi haznenin gösteriş alanıdır.\n\nApartman dairesinde tablo daha karmaşıktır. Baca durumu binadan binaya değişir. Bazı dairelerde mevcut baca hattı kullanılabilir; bazılarında bu mümkün değildir. Baca yoksa veya kullanılamıyorsa doğalgazlı şömine daha gerçekçi bir çözüm olarak öne çıkar. Daire içinde gaz hattı zaten mevcutsa teknik altyapı açısından ciddi bir engel de yoktur.\n\nYazlık konutlarda kullanım sıklığı ve mekân özelliği belirleyicidir. Mevsimlik kullanım söz konusuysa doğalgazlı şöminede gaz vanasını kapatmak yeterlidir; U tipi şömine sezon başında bakım gerektirir. Ancak yazlıkların baca altyapısı genellikle daha elverişlidir.\n\nHer iki tip için de şunu tekrarla: mekân ölçüsü, baca ve gaz altyapısı yerinde değerlendirilmeden karar verme.\n\nKarma kullanımlı mekânlar — hem yaşam hem çalışma alanı olarak kullanılan açık plan alanlar — için şömine konumlandırması ayrıca düşünülmeli. U tipi modern şömine bu tür alanlarda görsel bir odak noktası oluşturur ve alanı tanımlamaya yardımcı olur. Doğalgazlı şömine ise daha kompakt bir yerleşimle köşe ya da niş çözümlerine uyum sağlar. Mekânın nasıl kullanıldığını ve hangi noktanın odak olmasını istediğini baştan belirle.\n\nYeni inşaat projelerde her iki tip için altyapı inşaat aşamasında planlanabilir; bu durum sonradan yapılacak uygulamaya kıyasla hem teknik hem maliyet açısından avantaj sağlar. Eğer inşaat veya renovasyon sürecindeysen şömine kararını mümkün olan en erken aşamada ver.\n\n## Karar: Hangisini Seçmelisin\n\nİki tip arasında net bir \"üstünlük\" ilişkisi yok; doğru seçim mekânın altyapısına, kullanım alışkanlığına ve tasarım önceliğine göre şekilleniyor.\n\nBacası olan, gerçek ateşin ısısını ve görsel ağırlığını yaşam alanına taşımak isteyen, tasarımda doğal taş ve geniş yüzey işçiliğine önem veren ev sahipleri [U Tipi Modern Şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) kategorisine yönelmeli. YS-152'deki TV ünitesi entegrasyonu veya YS-153'teki odunluk detayı gibi işlevsel bileşenler şömineyi yaşam alanının merkezine taşır.\n\nBaca sorunu yaşayan, pratik ve az bakımlı bir çözüm isteyen, doğalgaz hattı mevcut olan ve gün içinde sık kullanımı planlayan ev sahipleri ise [Doğalgazlı Şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/dogalgazli-somine-somineler/) kategorisini değerlendirmeli. YS-237'deki masif sapelli ahşap kaplama gibi seçenekler klasik bir atmosfer yaratır; kumanda kolaylığı günlük kullanımı sürdürülebilir kılar.\n\nYanar Şömine uygulama yapan şömine markası olarak iki seçenek arasında kararsız kalan her ev sahibine ücretsiz keşif hizmetini sunuyor. Yerinde ölçü alınır, baca ve altyapı değerlendirilir, projeye uygun model önerilir. Karar vermeden önce bir telefon yeterli. Yanar Şömine'yi hafta içi veya Cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numarasından ara, ücretsiz keşif randevusu al. Modellerle tanışmak istiyorsan yanarsomine.com.tr adresindeki kataloğu inceleyerek başlayabilirsin."
+}

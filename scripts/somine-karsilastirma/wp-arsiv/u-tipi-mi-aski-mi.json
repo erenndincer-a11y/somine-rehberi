@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi, Askı Şömine mi? Hangisi Sizin Evinize Uygun?",
+  "description": "U tipi modern şömine ile askı şömine arasındaki farkları keşfedin: hazne, baca, tasarım ve mekân uyumu rehberi.",
+  "keyPoints": [
+   "U tipi modern şömine zemine oturur ve duvarla bütünleşirken, askı şömine havada asılı durarak mekânda serbest bir odak noktası oluşturur.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de projeye özgü tasarlar; sabit katalog fiyatı yoktur, teklif ve ücretsiz keşif usulüyle çalışılır.",
+   "Her iki tip de odun ya da ithal hazne seçimine göre baca gerektirdiğinden, kurulumdan önce bina baca durumunu mutlaka kontrol edin.",
+   "Karar vermeden önce mekânı ölçün: tavan yüksekliği, duvar boşluğu ve baca konumu hangi tipin fiziksel olarak mümkün olduğunu belirler."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile askı şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine zemine oturur, yan kanatları ve üst tablasıyla duvarla tam bütünleşik bir kütle oluşturur; hazne ortada yer alır ve çevre malzemesi (mermer, granit, kültür taşı gibi) tasarımın baskın unsurudur. Askı şömine ise tavandan ya da duvardan bağımsız olarak havada asılı konumlandırılır; hazne görünür olup etrafında malzeme kütlesi yoktur, bu sayede mekânda neredeyse 'yüzen' bir görsel etki yaratır."
+   },
+   {
+    "q": "Her iki tip için baca zorunlu mu?",
+    "a": "Odun yakıtlı her iki tipte de baca zorunludur. Askı şömine tasarımında baca borusu genellikle görünür ve tasarımın bir parçası olarak değerlendirilir; bu nedenle boru konumu ve malzemesi önceden planlanmalıdır. U tipi modern şöminede baca çoğunlukla yapı içine entegre edilir. Ücretsiz keşif sırasında baca durumu ve güzergâhı yerinde değerlendirilir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarım ve üretimin yanı sıra kurulumu da kendi ekibiyle gerçekleştirmektedir. Sabit katalog fiyatı bulunmaz; her proje için ücretsiz keşif ve özel teklif hazırlanır."
+   },
+   {
+    "q": "Askı şömine küçük mekânlarda kullanılabilir mi?",
+    "a": "Askı şömine görsel olarak fazla yer kaplamaz; alt tablası ve yan kanatları olmadığı için zemin alanında kayıp yaratmaz. Ancak baca borusu görünür olduğundan tavan yüksekliği ve boru güzergâhı yeterli olmalıdır. Mekânı ölçmeden ve keşif yaptırmadan model seçmeyin."
+   },
+   {
+    "q": "U tipi modern şöminede TV ünitesiyle birlikte tasarım yapılabilir mi?",
+    "a": "Evet. YS-152 modelinde olduğu gibi şöminenin sağ ya da sol tablası TV ünitesi işlevi görecek biçimde uzatılabilir, alt kısma çekmece veya dolap detayları eklenebilir. Bu tasarım anlayışı, şöminenin oturma odasındaki mobilya düzeninin merkezine yerleşmesini sağlar."
+   },
+   {
+    "q": "Yanar Şömine ile nasıl iletişime geçebilirim?",
+    "a": "Yanar Şömine'ye (0212) 884 13 49 numaralı telefondan Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşabilir, ücretsiz keşif randevusu alabilirsiniz. Online katalog için yanarsomine.com.tr adresini ziyaret edebilirsiniz."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "U Tipi Modern: ithal odun haznesi (asansör kapaklı, yan açılımlı)",
+     "Askı: projeye göre belirlenir, keşifte netleştirilir"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "U Tipi Modern: zorunlu, yapı içine entegre",
+     "Askı: zorunlu, boru genellikle görünür ve tasarım unsuru"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "U Tipi Modern: mermer, granit, traverten, kültür taşı, lime stone",
+     "Askı: hazne görünür; çevre kaplama minimal ya da yok"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "U Tipi Modern: hazne + yan kanatlar + üst tabla",
+     "Askı: hazne ve boru; serbest duran yapı"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "U Tipi Modern: geniş salon, açık plan, TV duvarıyla entegrasyon",
+     "Askı: yüksek tavanlı salon, stüdyo daire, minimalist iç mekân"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Her iki tipte de Yanar Şömine kendi ekibiyle uygular, iş devredilmez",
+     "Ücretsiz keşif sonrası proje bazında kurulum planlanır"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "U Tipi Modern: taş/mermer yüzey bakımı + hazne temizliği",
+     "Askı: hazne ve görünür boru temizliği"
+    ]
+   },
+   {
+    "label": "Isıtma mı, atmosfer mi?",
+    "values": [
+     "U Tipi Modern: her ikisi; büyük hazneyle (100 cm) ısıtma kapasitesi yüksek",
+     "Askı: ağırlıklı olarak atmosfer; ısıtma kapasitesi projeye bağlı"
+    ]
+   }
+  ],
+  "verdict": "Şöminenin mekânla bütünleşik, malzeme ağırlıklı ve ısıtma odaklı bir çözüm olmasını isteyenler U tipi modern şömine tarafına geçmeli. Mekânda serbest duran, minimal ve görsel olarak bağımsız bir odak noktası arayanlar ise askı şöminenin doğal adayı. Her iki seçenekte de baca durumu belirleyicidir; karar vermeden önce Yanar Şömine'nin ücretsiz keşif hizmetinden yararlanın.",
+  "bestForA": "Geniş salonda TV duvarını ve depolama ihtiyacını şömine tasarımıyla birleştirmek isteyen, ısıtma kapasitesini ön planda tutan ev sahibine uygundur.",
+  "bestForB": "Yüksek tavanlı, mobilyadan arındırılmış minimalist bir iç mekânda şöminenin bağımsız bir heykel gibi durmasını isteyen ev sahibine uygundur.",
+  "heroA": "YS-152",
+  "heroB": "YS-248",
+  "imageSceneA": "A wide living room at dusk with warm ambient lighting; a U-shaped modern fireplace clad in Sultan Grey marble integrated into the TV wall, flames visible inside the 100 cm wide lift-door firebox, no people, soft warm glow on the stone surface.",
+  "imageSceneB": "A minimalist high-ceilinged living room with concrete walls and polished floor; a suspended fireplace hanging from the ceiling with a visible steel flue pipe, active flames inside the open firebox casting warm light across the room, no people.",
+  "imageAlt": "Sol tarafta duvara entegre mermer kaplı U tipi modern şömine, sağ tarafta tavandan sarkan askı şömine; her ikisinde de alev yanıyor."
+ },
+ "body": "İkisi arasında doğru seçim mekânınızın yapısına, baca durumuna ve tasarım önceliğinize göre değişir.\n\nU tipi modern şömine ile askı şömine aynı ihtiyaca —oturma alanına sıcaklık ve odak noktası kazandırmak— farklı tasarım dilleriyle yanıt verir. Birinde malzeme kütlesi ve duvarla bütünleşme ön plandadır; diğerinde hazne mekânda serbest yüzer, minimal kalır. Bu iki yaklaşım arasında seçim yapmak için önce her birinin ne anlama geldiğini somut biçimde anlamak gerekir.\n\n## Tanım ve Temel Fark: İki Tipin Mimari Mantığı\n\nU tipi modern şömine, adındaki geometriden gelir: hazne ortada yer alır, iki yanında simetrik ya da asimetrik kanatlar uzanır, üstte yatay bir tabla kapanır. Bu yapı şöminenin duvarla ya da TV ünitesiyle bütünleşik bir kütle oluşturmasını sağlar. Malzeme —mermer, granit, traverten, kültür taşı— tasarımın baskın tonu haline gelir. Hazne bu kütlenin içine yerleşir; yangın ön plandadır ama çevreleyen form en az onun kadar konuşur.\n\nAskı şömine ise tam tersine çevreleyen bir form barındırmaz. Hazne tavandan ya da duvardan bağımsız olarak yukarıda konumlandırılır, zemine temas etmez, yan kütlesi yoktur. Baca borusu görünür ve çoğunlukla tasarımın bir parçası haline gelir. Sonuç olarak şömine mekânda bir heykel gibi durur: hafif, bağımsız, serbest.\n\nBu iki yapının tasarım mantığı birbirinin tersidir. U tipi modern şömine mekâna işlenir; askı şömine mekânın içine yerleştirilir. Bu farkı anlamak, diğer tüm karşılaştırma başlıklarının temelini oluşturur.\n\nU tipi modern şöminede tasarımın sınırlarını belirleyen şey yalnızca estetik tercih değildir; yapının duvarla kurduğu fiziksel ilişki de tasarımı doğrudan şekillendirir. Kanatlar duvara yaslanır, tabla duvarın bir parçasına dönüşür. Bu yüzden U tipi modern şömine projeye başlarken duvar yüzeyi ve çevre mobilya düzeni birlikte değerlendirilmelidir. Şömine sonradan eklenen bir unsur değil, duvarın kendisi haline gelir.\n\n## Hazne ve Yakıt: Ne Yakar, Nasıl Çalışır\n\nU tipi modern şöminelerde kullandığımız hazneler, Yanar Şömine uygulama yapan şömine markasının projelerinde standart olarak ithal ve odun yakıtlıdır. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/), [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) ve [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) modellerinin tamamında 100 cm genişliğinde U tipi asansör kapaklı ve yan açılımlı ithal hazne kullanılmıştır. Bu ölçek hem ısıtma kapasitesi hem de görsel etki açısından belirleyicidir: 100 cm genişliğindeki bir hazne büyük bir salonu ısıtabilir, aynı zamanda alev cephesini geniş ve sürükleyici hale getirir.\n\nAskı şöminelerde hazne tipi ve yakıt seçimi projeye göre belirlenir; keşif aşamasında netleştirilir. Görünür hazne yapısı ve serbest asılı konum, haznedeki alevi her açıdan izlemeye olanak tanır. Bu özellik askı şömineyi atmosfer öncelikli mekânlar için güçlü bir seçenek yapar.\n\nHer iki tipte de odun yakıtlı hazne kullanıldığında baca zorunludur. Fark şurada ortaya çıkar: U tipi modern şöminede baca yapı içine gizlenirken, askı şöminede baca borusu görünür kalır ve tasarımsal bir unsur olarak değerlendirilmesi gerekir. Modeli seçmeden önce binanın baca durumunu ve güzergâhını kontrol edin. Bu değerlendirme ücretsiz keşif sırasında yerinde yapılır.\n\nHazne genişliğinin ısıtma kapasitesine doğrudan etkisi vardır. 100 cm genişliğindeki bir hazne hem büyük odun kütüklerini barındırabilir hem de alev yüzeyini geniş tutar. Bu ölçekte bir hazneyle yaklaşık 40–60 metrekarelik bir alan rahatça ısıtılabilir; ancak kesin kapasite binanın yalıtım durumuna ve mekânın geometrisine göre değişir. Hazne seçimini salt görsel bir karar olarak değil, ısıtma ihtiyacınızla birlikte değerlendirin. Keşif sırasında bu ihtiyaç yerinde tartışılır ve hazne önerileri buna göre şekillenir.\n\n## Tasarım ve Malzeme: Görünüm Önceliğinizi Belirleyin\n\nU tipi modern şöminede tasarım özgürlüğü büyük ölçüde kaplama malzemesinin seçiminde yatar. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) modelinde desen ve yön takipli Sultan Grey mermer kullanılmış; sağ tabla TV ünitesi işlevi görecek biçimde uzatılmış, alt kısma çekmece detayları eklenmiştir. [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) modelinde çerçevede siyah Star Galaxy Granit, çevresinde lime stone taş, üst duvarda kültür taşı kaplama bir arada kullanılmış; farklı malzemelerin katmanlı bir kompozisyon oluşturması sağlanmıştır. [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/)'te ise tüm yüzey traverten mermerle kaplanmış, alt tablaya odunluk entegre edilmiştir.\n\nBu malzeme çeşitliliği, U tipi modern şöminenin mevcut iç mekânın karakterine uyum sağlamasını kolaylaştırır. Klasik bir konutta travertenle ısınabilir; sert ve çağdaş bir tasarımda granitle sertleşebilir.\n\nAskı şöminede ise malzeme kütlesi minimumda tutulur. Tasarımın odağı haznenin kendisi ve baca borusunun formudur. Renk ve malzeme kararı yapı gövdesinden değil, hazne ve boru seçiminden gelir. Bu durum, minimalist ya da endüstriyel iç mekânlarla güçlü bir uyum sağlar.\n\nMalzeme seçimi yalnızca görsel bir karar değildir; uzun vadeli bakım ve dayanım da bu seçimle şekillenir. Star Galaxy Granit gibi koyu tonlu taşlar çizilmeye ve lekeye karşı daha dirençliyken Sultan Grey gibi açık gri mermerler ışığı yansıtır ve mekâna genişlik hissi katar. Traverten ise gözenekli yapısı nedeniyle daha organik ve sıcak bir his verir; ancak yoğun kullanımda yüzey bakımına daha fazla özen ister. Yanar Şömine uygulama yapan şömine markasında malzeme seçimi her projede ayrı değerlendirilir; mevcut iç mekânın renk paleti ve kullanılan diğer yüzey malzemeleri rehber alınır.\n\n## Mekân ve Ölçü Uyumu: Mekânı Ölçmeden Model Seçme\n\nU tipi modern şömine zemin alanı ve duvar boşluğu kullanır. Yan kanatlar, üst tabla ve bütünleşik TV ya da depolama birimleri nedeniyle duvar boyunca yatay alan gerektirir. Geniş salonlarda, açık plan mutfak-yaşam alanlarında ve duvarın tamamını değerlendirmek istenen projelerde bu tip güçlüdür. Küçük odalarda ya da duvar genişliği kısıtlıysa kütlesel yapı mekânı daraltabilir.\n\nAskı şömine zemin alanı kullanmaz; bu özellik onu dar ya da sınırlı mobilya alanına sahip mekânlar için avantajlı yapar. Ancak tavana bağlantı ve baca borusu için dikey alan gerektirir. Tavan yüksekliği bu yüzden kritiktir: alçak tavanlı mekânlarda askı şömine hem orantısız görünür hem de güvenli baca güzergâhı bulmak güçleşir. Yüksek tavanlı salonlar, stüdyo daireler ve çift katlı açık hacimler askı şömine için en uygun zemindir.\n\nYanar Şömine uygulama yapan şömine markası olarak tüm ürünlerimiz projeye özgü boyutlandırılır. Hiçbir ürün sabit ölçüde üretilmez. Bu nedenle mekânınızın ölçüsünü, tavan yüksekliğini ve baca konumunu bilmeden fiyat ya da model sormak sizi yanıltır. Önce ölçüm yapın ya da keşif randevusu alın.\n\nÖlçü yalnızca şöminenin ne kadar yer kaplayacağını değil, mekânın nasıl hissettireceğini de belirler. Dar bir duvara orantısız büyük bir U tipi modern şömine yerleştirmek mekânı daraltır; geniş bir duvara küçük bir askı şömine yerleştirmek ise şöminenin kaybolmasına yol açar. Orantı, işlev kadar önemlidir. Keşif sırasında duvar genişliği, tavan yüksekliği ve mevcut mobilya yerleşimi bir arada değerlendirilerek önerilen hazne ve şömine gövdesi boyutlandırılır. Mekânın fotoğrafını çekip ölçülerini not edin; keşife gelirken bu bilgileri hazır bulundurun.\n\n## Kurulum ve Uygulama Süreci: İşi Kim Yapar\n\nYanar Şömine uygulama yapan şömine markasının en kritik fark yarattığı alanlardan biri uygulama sürecidir. Tasarım ve üretim Büyükçekmece/Kumburgaz'daki atölyede yapıldıktan sonra kurulum aşamasına geçilir. Bu aşamada iş bir başka uygulayıcıya devredilmez; Yanar Şömine kendi montaj ekibiyle yerinde çalışır. Bu durum hem proje bütünlüğünü korur hem de tasarım kararlarının uygulamaya eksiksiz yansımasını sağlar.\n\nU tipi modern şömine kurulumunda hazne yerleşimi, duvar bütünleşimi ve yüzey kaplaması aynı anda yürütülen bir süreçtir. Çerçeve ve kaplama taşlarının köşe işçiliği, desen takibi ve hazne konumlandırması deneyim gerektirir. Özellikle mermer ya da granit gibi kırılgan ve ağır malzemelerde yerinde kesim ve montaj hassasiyeti belirleyicidir.\n\nAskı şöminede ise yapısal bağlantı noktası —tavana ya da duvara ankraj— kritik bir mühendislik kararıdır. Haznesi görünür ve asılı olan bu yapıda taşıyıcı noktanın doğru belirlenmesi hem güvenlik hem de uzun vadeli kararlılık açısından zorunludur. Baca borusunun güzergâhı ve boru malzemesi de uygulama aşamasında netleştirilir.\n\nHer iki tipte de süreç ücretsiz keşifle başlar. Keşif sırasında baca durumu, duvar yapısı ve mekân ölçüleri değerlendirilir, ardından proje bazında teklif hazırlanır.\n\n## Kullanım ve Bakım: Uzun Vadeli Gerçekler\n\nU tipi modern şöminede bakım iki ayrı yüzeyi kapsar: hazne ve kaplama. Hazne içindeki kül ve is temizliği, ocak sezonunda düzenli aralıklarla yapılmalıdır. Dışarıdaki mermer, granit ya da traverten yüzeyler ise kullanılan taşın özelliğine göre dönemsel bakım gerektirir. Yoğun renkli granit leke tutmaya karşı daha dayanıklıyken açık renkli mermer ve traverten yüzeyler daha dikkatli kullanım ister.\n\nAskı şöminede kaplama yüzeyi olmadığından dış yüzey bakımı oldukça sınırlıdır. Hazne temizliği ve görünür boru yüzeyinin bakımı yeterlidir. Boru üzerinde biriken is uzun vadede borunun hem görünümünü hem de çekiş performansını etkiler; bu yüzden boru temizliğini ihmal etmeyin.\n\nHer iki tipte de yakıt kalitesi önemlidir. Kuru ve iyi kurumuş odun hem daha az is bırakır hem de hazneyi daha verimli kullanmanızı sağlar. Yaş odun hem hazne içini hem de baca borusunu erken kirletir, bakım sıklığını artırır.\n\nSezon başı ve sezon sonu bakımı her iki tip için de ihmal edilmemesi gereken bir rutin oluşturur. Sezon başında baca çekişini kontrol edin; çekiş yetersizse şöminenin verimli yanmaması ve dumanın içeri dolması riski doğar. Sezon sonunda ise hazne içindeki kül tamamen boşaltılmalı, baca içi kontrol edilmelidir. Bu kontroller için uzman desteği almanız hem güvenlik hem de şöminenin uzun ömürlü çalışması açısından yerindedir.\n\n## Hangi Ev Tipine Hangisi: Somut Senaryolar\n\nŞömine seçimi soyut tercih meselesi değildir; evin fiziksel koşulları çoğu zaman kararı kendisi verir.\n\nGeniş bir oturma odasında TV duvarını işlevsel ve estetik olarak düzenlemek istiyorsanız, hem şömine hem depolama hem de görsel odak noktasını tek bir kütlede birleştirmek istiyorsanız U tipi modern şömine doğal seçimdir. YS-152 modelinde gördüğümüz gibi sağ tabla TV ünitesine dönüşebilir, alt kısma çekmece eklenebilir. Bu çözüm mobilya sayısını azaltırken mekânı organize eder.\n\nÖte yandan tasarımı mobilyadan arındırılmış, yüksek tavanlı ve sade bir salon söz konusuysa askı şömine mekâna ayrı bir karakter katar. [YS-248](https://www.yanarsomine.com.tr/urun/ys-248/) gibi modeller, zemine değmeyen ve çevresiyle minimum temas kuran yapılarıyla bu tür mekânlarda güçlü bir görsel etki yaratır.\n\nYanar Şömine uygulama yapan şömine markası olarak her iki senaryoyu da sıklıkla uyguluyoruz. Küçük dairede bile doğru baca ve mekân analizi yapıldığında askı şömine mümkün olabilir; büyük ama alçak tavanlı bir salonda U tipi modern şömine çok daha sağlıklı çalışır. Mekânı ve binayı yerinde görmeden kesin bir öneri vermek doğru olmaz.\n\nYeni yapı projelerinde şömine tasarımını inşaat aşamasında planlamak her iki tip için de büyük kolaylık sağlar. U tipi modern şöminede baca güzergâhı ve duvar boşluğu yapı aşamasında ayrılabilir; askı şöminede ise tavan ankraj noktaları ve boru güzergâhı daha erken belirlenir. Mevcut binalarda ise duvar ve tavan yapısı incelenmeden karar vermek güçtür. Bu yüzden hem yeni yapı hem mevcut bina projelerinde keşif süreci aynı titizlikle yürütülür. Yanar Şömine uygulama yapan şömine markası olarak her iki senaryoda da bina koşullarına göre en uygun teknik çözümü sunarız.\n\n## Karar: Hangisi Sizin Evinize Uygun\n\nİki tip arasındaki seçimi şu sorularla daraltabilirsiniz.\n\nÖnce baca durumunu kontrol edin. Bacasız bina ya da baca güzergâhı kısıtlıysa her iki tip için de önce bu sorun çözülmeli. Ardından tavan yüksekliğine bakın: 2,70 metrenin altında bir tavanda askı şömine hem orantısız görünür hem de baca borusu için yeterli alan kalmaz.\n\nDuvar genişliği ve mobilya düzeniniz U tipi modern şömine için belirleyicidir. Şöminenin TV duvarıyla ya da dolap sistemiyle entegre olmasını istiyorsanız bu tipte projelendirin. Şöminenin bağımsız ve hafif durmasını, mekânın odak noktası olmasını ama zemin alanı yememesini istiyorsanız askı şömine tarafına geçin.\n\nYanar Şömine uygulama yapan şömine markası olarak her projeye ücretsiz keşifle başlıyoruz çünkü doğru kararı vermek için mekânı görmek şart. 1986'dan bu yana her iki tipin de onlarca farklı yorumunu ürettik; mekân koşulları ne olursa olsun, keşif sonrası size en uygun çözümü öneririz.\n\nRandevu için (0212) 884 13 49 numaralı hattı arayabilir ya da yanarsomine.com.tr üzerinden [U tipi modern şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) ve [askı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/aski-somine/) kategorilerini inceleyebilirsiniz. Çalışma saatleri Pazartesi–Cumartesi 09:00–19:00."
+}

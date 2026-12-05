@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi, Elektrikli Şömine mi? Hangisi Sizin İçin Doğru Seçim?",
+  "description": "U tipi modern şömine ile elektrikli şömine arasında kararsızsanız bu karşılaştırma tam size göre. Yanar Şömine deneyimiyle rehber.",
+  "keyPoints": [
+   "U tipi modern şömine gerçek ateş ve kalıcı yapı sunarken, elektrikli şömine baca gerektirmeden her mekâna uyum sağlar.",
+   "İki tip arasındaki temel fark yakıt ve baca zorunluluğu değil; evinizdeki yaşam biçimi ve mekânın taşıma kapasitesidir.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de projeye özgü tasarlar ve kendi ekibiyle uygular.",
+   "Karar vermeden önce mekânınızı ölçtürün; doğru tip ancak yerinde değerlendirmeyle netleşir."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile elektrikli şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine gerçek odun ya da ithal hazneyle yanar, baca zorunludur ve kalıcı bir yapı inşası gerektirir. Elektrikli şömine ise baca ve duman gerektirmez; mevcut elektrik hattına bağlanır, taşınabilir ya da sabit kurulabilir. Isı kapasitesi ve atmosfer deneyimi açısından da iki tip birbirinden belirgin biçimde ayrışır."
+   },
+   {
+    "q": "U tipi modern şömine için mutlaka baca mı gerekir?",
+    "a": "Evet. U tipi modern şömine odun yakar; yanma gazlarının dışarı atılması için yeterli kesitte ve yükseklikte bir baca şarttır. Baca yoksa ya mevcut yapıya baca eklenmeli ya da alternatif bir şömine tipi değerlendirilmelidir. Keşif sırasında bina durumuna göre en uygun baca çözümü yerinde belirlenir."
+   },
+   {
+    "q": "Elektrikli şömine gerçek bir şömine gibi ısıtır mı?",
+    "a": "Elektrikli şömine, ürettiği ısıyı doğrudan odaya verir; büyük hacimli mekânları ısıtmakta sınırlı kalabilir. Esas işlevi atmosfer ve görsel etki yaratmaktır. Ek ısıtma ihtiyacınız varsa bu durumu keşif aşamasında belirtmek, doğru hazne ve ek sistem seçimi için önemlidir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır. 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet gösteren marka, tasarım ve üretimin yanı sıra kurulum uygulamasını da kendi ekibiyle yerinde gerçekleştirir; işi başka bir uygulayıcıya devretmez. Sabit fiyat listesi yoktur; her proje keşif ve teklif usulüyle yürütülür."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Yanar Şömine'nin ücretsiz keşif hizmetinden yararlanmak için (0212) 884 13 49 numaralı hattı Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayabilir ya da yanarsomine.com.tr üzerinden iletişime geçebilirsiniz. Ekip yerinde ölçü alır, mekânın durumunu değerlendirir ve size özel öneri sunar."
+   },
+   {
+    "q": "Her iki tip için de özel ölçü tasarım mümkün mü?",
+    "a": "Evet. Yanar Şömine uygulama yapan şömine markası olarak hem U tipi modern şömineleri hem elektrikli şömineleri standart ölçülerle değil, projeye ve mekâna özgü tasarımlarla üretir. Çerçeve malzemesi, hazne genişliği, kaplama tercihi ve ek fonksiyonlar (TV ünitesi, odunluk, yan oturak gibi) tasarım sürecinde belirlenir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun yakan ithal şömine haznesi (asansör kapaklı, yan açılımlı)",
+     "Elektrikli hazne (baca ve duman yok)"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu",
+     "Gerekmiyor"
+    ]
+   },
+   {
+    "label": "Tipik hazne genişliği",
+    "values": [
+     "100 cm (ürün bilgisine göre)",
+     "Projeye göre değişir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi örnekleri",
+    "values": [
+     "Sultan Grey mermer, Star Galaxy Granit, Traverten, Lime Stone, kültür taşı",
+     "Projeye göre; mermer, doğal taş ve benzeri malzemeler uygulanabilir"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "U formu — üç yönden görünüm",
+     "Cephe tasarımı projeye göre belirlenir"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Bacası olan ya da baca eklenebilecek kapalı yaşam alanları",
+     "Baca yapılamayan daireler, kış bahçeleri, ikincil yaşam alanları"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Kalıcı yapı; Yanar Şömine ekibi yerinde uygular",
+     "Sabit ya da yarı sabit; Yanar Şömine ekibi yerinde uygular"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Düzenli baca temizliği ve hazne bakımı gerekir",
+     "Mekanik parça bakımı; baca temizliği gerekmez"
+    ]
+   },
+   {
+    "label": "Temel işlev",
+    "values": [
+     "Isıtma + atmosfer",
+     "Atmosfer + sınırlı ek ısı"
+    ]
+   }
+  ],
+  "verdict": "Bacası olan ya da baca eklemeye uygun bir eviniz varsa ve kalıcı, gerçek ateşin verdiği deneyimi istiyorsanız U tipi modern şömine doğru seçimdir. Baca yapılamıyorsa, kira ile oturuyorsanız ya da ikinci bir alanda atmosfer şöminesi istiyorsanız elektrikli şömine daha işlevsel çözüm sunar. Her iki durumda da karar, mekânın yerinde ölçülüp değerlendirilmesinden sonra netleşmelidir.",
+  "bestForA": "Bacalı ya da baca eklenebilir bir evde yaşayan, gerçek ateş ve kalıcı tasarım isteyen ev sahipleri için U tipi modern şömine idealdir.",
+  "bestForB": "Baca seçeneği olmayan daire ya da kış bahçesi gibi alanlarda atmosfer şöminesi isteyen ev sahipleri için elektrikli şömine uygundur.",
+  "heroA": "YS-152",
+  "heroB": "YS-255",
+  "imageSceneA": "A spacious modern living room at dusk with a U-shaped stone-framed fireplace burning steadily, warm amber flames reflecting off Sultan Grey marble cladding, dark hardwood floor, low-profile furniture in neutral tones, indirect ceiling lighting, no people.",
+  "imageSceneB": "A cozy corner nook styled as a winter garden with an electric fireplace glowing softly, travertine marble surround, natural stone accents, rattan furniture nearby, diffused afternoon light through large windows, no people.",
+  "imageAlt": "Solda Sultan Grey mermer çerçeveli U tipi modern şömine, sağda traverten kaplı elektrikli şömine; iki model yan yana karşılaştırmalı."
+ },
+ "body": "İkisi arasında doğru seçimi belirleyen tek şey estetik tercih değil; evinizin yapısı, bacasının olup olmaması ve şömineden beklediğiniz işlevdir.\n\n## Temel Fark: Neden Bu İki Tip Birbirine Rakip Görünür?\n\nU tipi modern şömine ve elektrikli şömine, ilk bakışta benzer bir amaca hizmet ediyor gibi durur: salona odak noktası kazandırmak, mevsim geçişlerinde ortamı ısıtmak ya da sadece ateşin görsel huzurunu yaşatmak. Ancak bu iki tipin çalışma mantığı ve eve getirdiği gereksinimler birbirinden köklü biçimde ayrılır.\n\nU tipi modern şömine, gerçek odun yakan bir haznedir. Alev, duman ve ısı üretir; bu enerjinin güvenle tahliye edilmesi için bacaya ihtiyaç duyar. Ev yapısına kalıcı olarak entegre edilir, söküp taşınamaz. Elektrikli şömine ise baca, duman ve yanma gerektirmez. Standart bir elektrik hattına bağlanır; ürettiği görsel alev efekti ve sınırlı ısı tamamen elektrikle sağlanır.\n\nBu fark, tercih meselesinden önce bir \"mekân eleme\" meselesidir. Önce evinizin bacaya uygun olup olmadığını sorgulayın. Bu sorunun cevabı, karşılaştırmanın büyük bölümünü zaten kapatar.\n\n## Hazne ve Yakıt: Gerçek Ateş mi, Elektrik mi?\n\nU tipi modern şöminelerde kullanılan hazne, ithal ve asansör kapaklı yapıdadır. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/), [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) ve [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) modellerinin tamamında 100 cm genişliğinde U tipi asansör kapaklı ve yan açılımlı ithal şömine haznesine yer verilmiştir. Bu genişlik, alevlerin geniş bir panoramada görünmesini sağlar; ısı kapasitesi de buna paralel olarak yüksektir.\n\nElektrikli şöminelerde ise yanma yoktur. Hazne, ışık ve yansıma teknolojisiyle alev simülasyonu üretir. Üretilen ısı doğrudan odaya verilir; baca gereksinimi tamamen ortadan kalkar. Bu yapı, özellikle baca eklenemeyecek binalarda ya da geçici/yarı kalıcı mekânlarda ciddi bir avantaja dönüşür.\n\nGerçek ateşin verdiği his, kıvılcım sesi ve odun kokusu; elektrikli şöminede yoktur. Bu farkı küçümseme ya da abartma. Bazı kullanıcılar için bu detay belirleyici, bazıları içinse tamamen önemsizdir. Önce kendinize hangi kampın içinde olduğunuzu sorun.\n\n## Baca: Varlığı Olmadan Olmaz, Yokluğu Her Şeyi Değiştirir\n\nU tipi modern şömine kuracaksanız baca zorunludur. Mevcut baca varsa kesitinin yeterliliğini kontrol ettirin; yoksa yeni bir baca hattı açılması gerekir. Baca olmadan gerçek ateşli bir şömine kurmak ne teknik ne de güvenlik açısından mümkündür.\n\nBacayı önce kontrol edin. Binada baca nerede, hangi katta, kesiti ne kadar, dışarıya bağlantısı sağlıklı mı? Bu sorulara net cevap almadan model seçimine geçmeyin. Birçok projede hayal edilen şömine tipi, baca durumu netleştikten sonra değişmek zorunda kalmıştır.\n\nElektrikli şöminede bu süreç tamamen devre dışı kalır. Mevcut elektrik altyapısı yeterliyse kurulum bu kısıtlamadan bağımsız ilerler. Kira ile oturduğunuz bir daire, baca yapılamayan bir kat ya da kış bahçesi; elektrikli şömineyi bu mekânlarda mantıklı kılan tam da budur. Ancak şunu da belirtin: elektrik altyapısı, haznelerin ısıtma kapasitesine göre değerlendirilmeli; keşif sırasında bu durum ekiple konuşulmalıdır.\n\n## Tasarım ve Malzeme: Her İkisi de Özel Üretimdir\n\nYanar Şömine uygulama yapan şömine markası olarak her iki tipi de sabit bir katalog boyutunda üretmez. Her proje, mekânın ölçülerine ve tasarım tercihlerine göre sıfırdan şekillenir.\n\nU tipi modern şöminelerde malzeme çeşitliliği geniştir. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) modelinde desen ve yön takipli Sultan Grey mermer kullanılmış; sağ tabla TV ünitesi için uzatılmış, alt kısma çekmece detayı eklenmiştir. [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) modelinde çerçevede siyah Star Galaxy Granit, etrafında lime stone taş, üzerinde kültür taşı kaplama bir arada kullanılmıştır. [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) ise tamamen traverten mermerle kaplanmış; alt tablasına odunluk yerleşimi yapılmıştır. Bu örnekler, U tipi şömineyi sade bir ısıtıcı değil, duvarın ve odanın mimari odak noktası hâline getiren yapısal bir element olarak ortaya koyar.\n\nElektrikli şömineler de tasarım açısından aynı özgürlüğü taşır. Çerçeve ve kaplama tercihleri projeye göre belirlenir; mekânın mimari diliyle uyumlu bir çerçeve tasarımı mümkündür. Özellikle kış bahçesi gibi alanlar için üretilen modellerde, dar mekâna özgü kompakt çözümler de değerlendirilebilir.\n\nMekânı ölçmeden ve tasarım yönelimini netleştirmeden model seçme. Malzeme ve form kararları, yerinde alınan ölçülerle çok daha sağlıklı şekillenir.\n\nYanar Şömine uygulama yapan şömine markası olarak çalıştığı için malzeme tercihleri standart bir listeden seçilmez; her proje için ayrıca belirlenir. Mermer yönü, granit doku, taş kaplamanın derz detayı ve çerçeve profil kalınlığı gibi kararlar tasarım sürecinde mekânın renk paletiyle birlikte ele alınır. Bu nedenle iki farklı projede aynı model kodu kullanılsa bile sonuçta ortaya çıkan şömine görsel olarak birbirinden belirgin biçimde ayrışabilir.\n\n## Mekân ve Ölçü Uyumu: Hangi Alan Neyi Kaldırır?\n\nU tipi modern şömine, fiziksel derinliği ve yüksekliği olan bir yapıdır. Duvar önüne ya da duvarın içine entegre edilir; sahip olduğu U formu üç yönden görünüm sunar ve salona hacimsel bir ağırlık katar. Yüksek tavanlı ve geniş salonlar bu yapıyı rahatça taşır; oran dengesi en doğal biçimde bu mekânlarda kurulur.\n\nKüçük ya da dar bir alana U tipi şömine yerleştirmeye çalışmak orantı sorunlarına yol açar. Mekânı ölçtürmeden önce \"salon büyük görünüyor\" gibi subjektif değerlendirmelere dayanarak karar verme. Net metrekare ve duvar boyutları, tasarımın sağlıklı kurgulanmasını doğrudan etkiler.\n\nElektrikli şömine bu açıdan daha esnektir. Daha kompakt boyutlarda üretilebilir; kış bahçesi, çalışma odası, küçük oturma alanı gibi mekânlarda da uygulanabilir. Baca kısıtlaması olmadığından yerleşim planında daha fazla serbestlik tanır. Özellikle köşe yerleşimi düşünülen alanlarda ya da L veya U şeklinde oturma düzeni kurulan odalarda elektrikli şömine, duvar aksını zorlamadan konumlandırılabilir.\n\nHer iki tipte de asıl belirleyici nokta şudur: şömineyi nereye yerleştireceğiniz, o noktanın odadaki görsel aksı ve kullanıcı yoğunluğu. Şömineye oturma grubunun hangi açıdan baktığını, gün içinde hangi saatlerde o alanın kullanıldığını ve doğal ışığın nereden geldiğini not edin. Bu değerlendirmeyi yerinde keşifle yapın; çizim üzerinde kurguladığınız düzen, sahada her zaman doğrulanmayabilir.\n\n## Kurulum ve Uygulama Süreci: İşin Sahada Nasıl İlerlediği\n\nYanar Şömine uygulama yapan şömine markasının çalışma biçiminde kurulum, tasarım sürecinin doğal bir devamıdır. Marka, tasarladığı ve ürettiği şömineleri kendi ekibiyle yerinde uygular; işi başka bir uygulayıcıya devretmez. Bu durum, hem iki tip için hem de önemli bir güvencedir: tasarımı bilen ekip, uygulamayı da yürütür.\n\nU tipi modern şömine kurulumu daha kapsamlı bir inşaat süreci gerektirir. Baca bağlantısı, hazne yerleşimi, kaplama uygulaması ve çerçeve montajı ayrı aşamalardır. Mevcut duvarın taşıma kapasitesi, kaplama malzemesinin ağırlığı ve haznenin montaj detayları sahada değerlendirilir.\n\nElektrikli şömine kurulumu görece daha hızlıdır. Baca açılması gerekmediği için yapıya müdahale sınırlı kalır; elektrik hattına bağlantı ve kaplama uygulaması temel adımlardır. Ancak \"daha hızlı\" ifadesini \"daha basit\" olarak yorumlamayın. Özel ölçü ve kaplama malzeme işçiliği bu tipte de özen gerektirir.\n\nHer iki tip için de süreç ücretsiz keşifle başlar. Ekip yerinde ölçü alır, mekânın durumunu değerlendirir ve size özgü bir öneri geliştirir. (0212) 884 13 49 numarasını Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayarak bu süreci başlatabilirsiniz.\n\n## Kullanım ve Bakım: Uzun Vadede Ne Beklemelisiniz?\n\nU tipi modern şömineler düzenli bakım gerektirir. Odun yakıldıkça baca içinde is ve kurum birikir; bu nedenle her sezon başında baca temizliği yaptırılması önerilir. Hazne parçaları ve conta gibi aşınabilir elemanların periyodik kontrolü de ihmal edilmemesi gereken bir rutin oluşturur. Odun kalitesi ve yanma verimliliği de haznenin ömrünü doğrudan etkiler. Kuru ve yıllanmış odun tercih edin; yetersiz kuruma görmüş odun hem az ısı üretir hem de baca kirliliğini artırır.\n\nElektrikli şöminede baca temizliği gerekmediğinden bakım listesi daha kısadır. Elektronik ve mekanik parçaların belirli aralıklarla kontrol ettirilmesi yeterlidir. Uzun süreli kullanım dışında kalan mekânlarda nem ve elektrik güvenliği açısından basit önlemler almak yeterli olacaktır.\n\nHer iki tipte de kaliteli bir ilk uygulama, uzun vadeli bakım maliyetini önemli ölçüde düşürür. Kurulum kalitesi ve malzeme seçimi, bakım sıklığınızı doğrudan belirler.\n\nYanar Şömine uygulama yapan şömine markasının kendi ekibiyle gerçekleştirdiği uygulama, bakım sürecini de kolaylaştırır. Kurulumu yapan ekip, haznenin monte edildiği detayları ve kaplama bağlantılarını doğrudan bildiğinden ilerleyen yıllarda ortaya çıkabilecek teknik sorularda referans noktası oluşturur. Kurulum sonrasında karşılaştığınız bir durumu başka bir uygulayıcıya açıklamak zorunda kalmazsınız.\n\nU tipi modern şöminelerde kullanılan ithal haznenin asansör kapağı ve yan açılım mekanizması da zaman içinde kontrol gerektiren noktalardandır. Bu hareketli parçaların yılda bir kez gözden geçirilmesi, uzun vadeli performansı korur. Odun stoklamasını da ihmal etmeyin: sezonu gelmeden kuru ve yıllanmış odun temin edin; nemli ya da yetersiz kurutulmuş odun kullanımı hazne ömrünü kısaltır.\n\n## Hangi Ev Tipine Hangisi Daha Uygun?\n\nSomut durumlar üzerinden düşünün.\n\nMüstakil ya da dubleks bir eviniz varsa, mevcut ya da ek açılabilecek bir bacanız bulunuyorsa ve salonunuzda kalıcı bir mimari odak noktası istiyorsanız U tipi modern şömine güçlü bir seçimdir. [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/) gibi TV ünitesiyle bütünleşik bir tasarım, hem işlevsel hem görsel açıdan salonu dönüştürür. [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) ise odunluğuyla birlikte hem geleneksel hem modern bir atmosfer kurar.\n\nÇok katlı bir apartman dairesinde oturuyorsanız, baca ekleme olanağınız yoksa ya da kiracıysanız elektrikli şömine mantıklı seçenektir. Kış bahçenize ya da ikincil bir oturma alanınıza atmosfer kazandırmak istiyorsanız yine elektrikli şömine daha kolay entegre edilir. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) gibi köşe konumlandırmalı, traverten ve doğal taş kaplı modeller dar ya da köşeli alanlarda da etkin çözümler sunar.\n\nİkisi arasında gri bir alan da vardır: bacası olan ama nadiren kullandığı için baca durumu belirsizleşmiş evler. Bu durumda önce baca kontrolü yaptırın; ardından karar verin.\n\nBir diğer pratik kriter, evin kullanım sıklığıdır. Hafta sonu ya da sezonluk olarak kullanılan yazlık ya da ikincil konutlarda U tipi modern şömine de tercih edilebilir; ancak uzun süre kullanılmadan bırakılan bir baca, her açılıştan önce kontrol gerektirir. Sürekli ikamet edilen evlerde bu rutin daha kolay yönetilir.\n\nKiracı olarak oturduğunuz bir mekânda ise kalıcı yapı gerektiren U tipi şömineden kaçının. Yanar Şömine uygulama yapan şömine markasının elektrikli şömine çözümleri bu durum için de geçerli bir alternatif sunar; uygulama, yapıya kalıcı müdahale gerektirmeksizin tamamlanabilir.\n\n## Karar: Hangisini Seçmelisiniz?\n\nTercih meselesi değil, koşul meselesidir.\n\nEvinizde çalışan bir baca varsa ya da baca açılmasına teknik engel yoksa U tipi modern şömine gerçek ateşin verdiği deneyimi, yüksek ısı kapasitesini ve kalıcı mimari ağırlığı beraberinde getirir. Özellikle büyük salonlar ve uzun süre evde vakit geçiren kullanıcılar için bu tercih kendini haklı kılar.\n\nBaca yoksa ve mekânın yapısı buna elvermiyorsa elektrikli şömine; atmosfer, tasarım bütünlüğü ve uygulama kolaylığı açısından işlevsel bir alternatif sunar. Küçük alanlar, kış bahçeleri ve çok katlı konut projeleri için en gerçekçi çözümdür.\n\nYanar Şömine uygulama yapan şömine markası, 1986'dan bu yana her iki tipin de projeye özgü tasarım ve uygulamasını kendi ekibiyle gerçekleştirir. Hangi tipte olursa olsun, süreç ücretsiz keşifle başlar; ölçü alınır, mekân değerlendirilir ve size özel teklif hazırlanır. Sabit fiyat listesi yoktur; her proje kendine özgüdür.\n\nKarar vermeden önce mekânınızı ölçtürün. Baca durumunu, duvar konumunu ve kullanım alışkanlıklarınızı ekiple konuşun. Sahada netleşmeyen bir karar, masa başında asla netleşmez.\n\nYanar Şömine [ürün kategorilerine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) göz atın ya da (0212) 884 13 49 numarasını arayarak ücretsiz keşif randevusu alın.\n\nSon olarak şunu belirtin: iki tip arasındaki karşılaştırma yalnızca teknik özelliklerle bitmez. Şömineyi hangi ritimde kullanacağınız, odun temin etmeye ve baca bakımına zaman ayırıp ayıramayacağınız, mekânda ne tür bir görsel bütünlük aradığınız da seçimi şekillendirir. Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana yürütülen keşif görüşmelerinde bu sorular her zaman masaya yatırılır; teknik karar kadar kullanım alışkanlığı da tasarımı belirler."
+}

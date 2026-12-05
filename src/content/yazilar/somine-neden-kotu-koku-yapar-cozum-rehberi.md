@@ -37,7 +37,9 @@ draft: false
 
 Bu rehber, o zamanlamayı merkeze alarak teşhis sürecini adım adım yürütür. Hangi aşamada koku aldığınızı belirleyin, o bölümü okuyun, ardından ne yapacağınıza karar verin. Yazıdaki ürün örnekleri Yanar Şömine uygulama yapan şömine markasının kataloğundan seçilmiştir.
 
-## İlk Tutuşturmada Duman ve Koku Odaya Doluyorsa
+## Belirtiye Göre Çözüm
+
+### İlk Tutuşturmada Duman ve Koku Odaya Doluyorsa
 
 Çakmağı çakıp alevler yeni tutunurken koku ve hafif duman odaya yöneliyorsa, sorun büyük olasılıkla baca çekişiyle ilgilidir.
 
@@ -49,7 +51,7 @@ Ne yapabilirsin: Ateş yakmadan önce ince bir kağıdı haznenin içinde birka�
 
 Bacanın konumu ve yüksekliği de bu davranışı doğrudan etkiler. Komşu bir yapının ya da ağacın baca ağzından yüksek olması, belirli rüzgar yönlerinde dış basıncı artırabilir; bu da çekişin başlamasını zorlaştırır. Sorun yalnızca belirli rüzgar yönlerinde ortaya çıkıyorsa bunu not edin — yerinde inceleme sırasında bu bilgi, baca konumu değerlendirmesi için doğrudan kullanılır.
 
-## Şömine Yanarken Koku Keskinleşiyorsa
+### Şömine Yanarken Koku Keskinleşiyorsa
 
 Ateş normal yanıyor, haznede sorun yok görünüyor ama keskin, ısırıcı bir koku odayı dolduruyorsa, ilk bakılacak yer yakıttır.
 
@@ -61,7 +63,7 @@ Ne yapabilirsin: Farklı bir odun partisiyle veya farklı bir yakıt türüyle �
 
 Hava ayarının önemi genellikle göz ardı edilir. Şöminenizi uzun süre kısık hava girişiyle, yani tam yanma gerçekleşmeden düşük alevde tutuyorsanız, bu alışkanlık zamanla baca içinde birikim oluşturur ve kokuyu kronik hale getirir. Ateşin canlı tutulması, hem daha az duman hem de daha az koku üretmesi açısından önemlidir. Yakıt cinsinizi değiştirdiniz, hava ayarını da düzenlediniz ama koku sürüyorsa sorun tek katmanlı değildir; bir sonraki bölüme geçin.
 
-## Söndükten Sonra, Özellikle Ertesi Sabah Koku Sürüyorsa
+### Söndükten Sonra, Özellikle Ertesi Sabah Koku Sürüyorsa
 
 Şömine soğumuş, haznede artık kor bile yok; ama sabah odaya girdiğinizde yanık kokusu havada asılı duruyor. Bu durum en çok kreozot ve kurum birikimini işaret eder.
 
@@ -73,7 +75,7 @@ Ne yapabilirsin: Yakma alışkanlıklarını gözden geçir — özellikle yeter
 
 Kreozot birikiminin hızını belirleyen iki etken yakıt nemi ve yanma sıcaklığıdır. Düşük sıcaklıkta, dumanla boğuşarak yanan bir şömine, bacaya her kullanımda yeni bir katman ekler. Bu katmanlar zamanla sertleşir ve sıradan havalandırmayla uzaklaşmaz. Söndükten sonra koku alıyorsanız ve bu durum mevsimler boyu sürdüyse baca iç yüzeyindeki birikim muhtemelen tek bir temizlik döngüsüyle değil, yakma alışkanlıklarının köklü biçimde değiştirilmesiyle önlenebilir hale gelir.
 
-## Yağmurlu ve Nemli Havalarda Küf Benzeri Koku Geliyorsa
+### Yağmurlu ve Nemli Havalarda Küf Benzeri Koku Geliyorsa
 
 Hava açıkken sorun yok; yağmur başlar başlamaz ya da havanın rutubeti artar artmaz farklı, küf benzeri bir koku beliriyor. Bu örüntü neredeyse her zaman bacada ya da haznede biriken nemle ilişkilidir.
 
@@ -83,7 +85,7 @@ Haznede nemli, koyu renkli veya topaklanmış kül varsa bu doğrudan işarettir
 
 Ne yapabilirsin: Şömine uzun süre kullanılmayacaksa haznedeki külü soğuduktan sonra düzenli olarak temizle. Baca kapağı varsa zaman zaman açık bırak; sirkülasyon olmayan bir baca nem tutar. Yağmurlu havalarda tekrarlayan koku birkaç hafta içinde geçmiyorsa kaynağı yerinde incelettir.
 
-## Doğalgazlı Şömineden Koku Geliyorsa
+### Doğalgazlı Şömineden Koku Geliyorsa
 
 Bu başlığı hızlıca oku ve harekete geç.
 

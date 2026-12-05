@@ -98,7 +98,7 @@ Gaz veya elektrikli hazne seçiyorsan baca meselesi büyük ölçüde değişir;
 
 Çatı katında baca bakımı, standart katlardaki şöminelere kıyasla birkaç ek adım içerir. Kısa güzergah avantajı bakımı kolaylaştırır ama erişim için çatıya çıkman gerekebilir; bu her ev sahibinin yapabileceği bir iş değildir.
 
-**Yıllık kontrol listesi:**
+### Yıllık kontrol listesi
 
 - Baca içi kurum birikimi: Özellikle çam veya yeşil odun kullanan şöminelerde reçine kökenli kurum hızla birikmektedir; yılda bir kez profesyonel temizlik yaptır.
 - Baca başlığı kontrolü: Çatı katlarında rüzgar ve yağmur etkisi daha fazladır; baca başlığında çatlak, korozyon veya yerinden oynama olup olmadığını her sezon başında kontrol et.

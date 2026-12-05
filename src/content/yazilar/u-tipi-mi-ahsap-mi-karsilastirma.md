@@ -169,14 +169,14 @@ Yanar Şömine, her iki kategoride de tasarım ve üretimin yanında kurulumu ke
 
 Şu ana kadar anlattıklarını somut senaryolara indirge:
 
-**U tipi modern şömine seni bekliyor eğer:**
+### U tipi modern şömine seni bekliyor eğer
 - Duvarın büyük ve düz; şöminenin TV ünitesiyle aynı tasarım bütününde olmasını istiyorsun.
 - Baca durumu belirsiz ya da henüz netleşmedi; hazne kararını erteleyebilmek istiyorsun.
 - Şöminenin mekânın odak noktası değil, duvar tasarımının bir parçası olmasını tercih ediyorsun.
 - Site ya da apartman yönetimiyle baca konusunu henüz görüşmedin.
 - Yakıt temin etmek ve stok yönetimi yapmak günlük pratiğinle uyuşmuyor.
 
-**Ahşap şömine seni bekliyor eğer:**
+### Ahşap şömine seni bekliyor eğer
 - Bacaya erişimin var ve odunlu kullanımı tercih ediyorsun.
 - El işçiliğiyle yapılmış, odalarda tek başına duran ve dikkat çeken bir şömine istiyorsun.
 - Mekânın köşesini değerlendirmek ya da duvardan bağımsız bir yerleşim kurmak istiyorsun.

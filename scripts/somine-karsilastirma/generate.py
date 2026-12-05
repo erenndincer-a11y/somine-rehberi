@@ -33,6 +33,13 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+# Başlık hiyerarşisi (H2/H3) — scripts/baslik_duzen.py; yazı dosyaya yazılmadan önce uygulanır
+import importlib.util as _ilu, pathlib as _pl
+_bs = _ilu.spec_from_file_location("baslik_duzen", _pl.Path(__file__).resolve().parent.parent / "baslik_duzen.py")
+_bd = _ilu.module_from_spec(_bs); _bs.loader.exec_module(_bd)
+def _baslik(text): return _bd.duzenle_md(text)[0]
+
+
 HERE = Path(__file__).resolve().parent
 _spec = importlib.util.spec_from_file_location("somine_base", HERE.parent / "somine-rehberi" / "generate.py")
 base = importlib.util.module_from_spec(_spec)
@@ -629,7 +636,7 @@ def write_site_post(cfg, pair, prods, meta, body, cover_img, ai, wp_post):
     note = ("*Bu karşılaştırmadaki şömineler Yanar Şömine ürün kataloğundan seçilmiştir"
             + ("; kapak görseli ürün fotoğraflarından yapay zekâ ile düzenlenmiştir.*" if ai else ".*"))
     POSTS.mkdir(parents=True, exist_ok=True)
-    (POSTS / f"{slug}.md").write_text("\n".join(fm) + body.strip() + tail + "\n" + note + "\n", encoding="utf-8")
+    (POSTS / f"{slug}.md").write_text(_baslik("\n".join(fm) + body.strip() + tail + "\n" + note + "\n"), encoding="utf-8")
     return slug
 
 

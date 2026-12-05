@@ -68,7 +68,9 @@ Küçük salonlarda şömine seçimi büyük salonlardan farklı öncelikler ger
 
 Yanar Şömine uygulama yapan şömine markası olarak bu ölçütlerin tamamını keşif aşamasında yerinde değerlendiriyor. Listedeki seçenekler bu yaklaşımla kuruldu.
 
-## 1. Duvar Nişi Gömme Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Duvar Nişi Gömme Şömine
 
 **Kimin evinde parlar:** Duvarı yeterince kalın ve niş açmaya yapısal olarak uygunsa, bu seçenek küçük salonlar için en az görsel baskı yaratan çözümdür. Şömine duvarın içine gömüldüğünden dışarı hiç taşmaz; salon hacminden tek santimetre çalmadan bir odak noktası oluşturur. İnce çerçeveli, sade hazne görünümüyle modern dekorasyona kolayca uyum sağlar.
 
@@ -78,7 +80,7 @@ Yanar Şömine uygulama yapan şömine markası olarak bu ölçütlerin tamamın
 
 Özelleştirme açısından bu seçenek oldukça esnektir. Niş boyutu, hazne tipi ve çerçeve malzemesi salona ve bütçeye göre ayrı ayrı kurgulanabilir. Yanar Şömine uygulama yapan şömine markasında niş gömme uygulamalar yerinde ölçü alınarak tasarlandığından standart bir ürün kutusu teslim edilmez; niş, duvarın kendisiyle bütünleşik biçimde planlanır.
 
-## 2. Elektrikli Gömme Şömine
+### 2. Elektrikli Gömme Şömine
 
 **Kimin evinde parlar:** Baca çıkışı olmayan ya da yeni baca açmak mümkün olmayan salonlar için en pratik başlangıç noktasıdır. Hazne derinliği kısıtlı tutulabildiği için ünite içine ya da alçıpan bir nişe gömülerek salon hacminden fazla çalmaz. [YS-254](https://www.yanarsomine.com.tr/urun/ys-254/) gibi modeller, kaplama malzemesiyle çevrelendiğinde küçük alanda da şömine hissini güçlü biçimde verebilir. Apartman daireleri ve baca kısıtlı yapılar için bu seçenek çoğu zaman en hızlı uygulanabilir çözümdür.
 
@@ -90,7 +92,7 @@ Yanar Şömine uygulama yapan şömine markasının elektrikli modellerinde hazn
 
 Elektrikli şöminelerin küçük salonlarda bir diğer avantajı kurulum süresinin kısalığıdır. Baca ve altyapı planlaması gerektiren odunlu tiplere göre çok daha hızlı hayata geçirilebilir; bu da kiracılar veya yakın vadede taşınmayı planlayanlar için ayrı bir pratiklik anlamına gelir. [YS-253](https://www.yanarsomine.com.tr/urun/ys-253/) modeli de bu kategoride incelenebilecek, kompakt hazne yaklaşımıyla öne çıkan bir örnektir.
 
-## 3. İnce Profilli Modern Şömine
+### 3. İnce Profilli Modern Şömine
 
 **Kimin evinde parlar:** Dar ama uzun bir salonu olan ve modern çizgi isteyen evler için bu tip en uyumlu seçeneklerden biridir. İnce çerçeveli, sığ hazneli modeller duvara yaslanır, belirgin bir çıkıntı oluşturmaz ve yan alanları serbest bırakır. Mobilya düzenini bozmadan güçlü bir odak noktası kurar.
 
@@ -102,7 +104,7 @@ Elektrikli şöminelerin küçük salonlarda bir diğer avantajı kurulum süres
 
 Kaplama malzemesi seçimi bu tip şöminelerde görsel sonucu doğrudan etkiler. İnce çerçeveli bir model koyu renkli mermerle kaplandığında salonun odak noktası güçlenir; beyaz veya açık taşla kaplandığında ise duvara karışarak mekânı daha geniş gösterir. Küçük salonlarda bu dengeyi kurmak, şöminenin fiziksel ölçüsü kadar önemlidir. Kaplama tercihini modelle birlikte düşün.
 
-## 4. Köşe Şömine
+### 4. Köşe Şömine
 
 **Kimin evinde parlar:** Salonun bir köşesi boş kalıyorsa ve mobilya düzeni buna izin veriyorsa, köşe şömine hem ölü alanı değerlendirir hem de oturma alanını neredeyse hiç kısıtlamaz. Özellikle kare planlı salonlarda ortayı açık bırakarak iki duvar boyunca yerleşim kurma imkânı tanır.
 
@@ -112,7 +114,7 @@ Kaplama malzemesi seçimi bu tip şöminelerde görsel sonucu doğrudan etkiler.
 
 Köşe şöminelerde alt odunluk veya yan oturak gibi ek işlevler eklenebilir; bu da küçük salonlarda şöminenin çevresini ayrı bir kullanım alanına dönüştürme fırsatı yaratır. Ancak her ek işlev ek derinlik ve alan demektir — bu eklemeleri yaparken köşenin gerçekte ne kadar yer sunduğunu sayısal olarak ölç, tahminle gitme.
 
-## 5. Askı Şömine
+### 5. Askı Şömine
 
 **Kimin evinde parlar:** Zemin alanını tamamen serbest bırakmak isteyen, minimal dekorasyona yönelen ve tavan yüksekliği yeterli olan salonlar için güçlü bir seçenek. Şömine zemine temas etmediği için küçük alandaki görsel ağırlığı azalır; altı açık kaldığı için mekân daha geniş algılanır.
 
@@ -124,7 +126,7 @@ Köşe şöminelerde alt odunluk veya yan oturak gibi ek işlevler eklenebilir; 
 
 Askı şöminenin görsel etkisi büyük ölçüde konumlandırmaya bağlıdır. Salonun merkezine yakın bir duvarda asıldığında güçlü bir odak noktası kurar; köşeye veya yan bir duvara yerleştirildiğinde ise daha sakin bir etki yaratır. Küçük salonlarda merkezi konumlandırma cazip görünse de mobilya sirkülasyonunu engelleyip engellemediği ayrıca değerlendirilmelidir. [YS-247](https://www.yanarsomine.com.tr/urun/ys-247/) bu kategoride incelenebilecek bir diğer örnektir.
 
-## 6. Dömi Klasik Kompakt Şömine
+### 6. Dömi Klasik Kompakt Şömine
 
 **Kimin evinde parlar:** Modern çizgiden hoşlanmayan ama hacimli bir klasik şöminenin küçük salona sığmayacağını bilen evler için denge noktasıdır. Klasik çerçeve detayları küçük ölçülere uyarlanarak sade tutulur; süsleme yoğunluğu azaltılır ama stil korunur. Şöminenin salonun karakterini belirlemesini isteyenler için işlevsel bir tercih.
 
@@ -132,7 +134,7 @@ Askı şöminenin görsel etkisi büyük ölçüde konumlandırmaya bağlıdır.
 
 **Seçmeden önce sorulacak soru:** "Klasik stil için fazladan yer ayırmaya hazır mıyım, yoksa önceliğim alan kazanmak mı?"
 
-## 7. Rustik Kompakt Şömine
+### 7. Rustik Kompakt Şömine
 
 **Kimin evinde parlar:** Doğal taş dokusu ve sıcak atmosfer öncelikliyse ve salon buna gerçekten alan ayırabiliyorsa bu seçenek salona belirgin bir kimlik katar. Özel ölçülendirmeyle hacim kısmen küçültülse de rustik şömineler bu listede en fazla fiziksel alan gerektirendir.
 
@@ -150,13 +152,13 @@ Küçük salon şöminesinde tek bir doğru seçenek yoktur. Ama her evin kendi 
 
 Seçeneğe gitmeden önce şu üç soruyu sıraya koy:
 
-**1. Bacam var mı ya da baca açılabilir mi?**
+### 1. Bacam var mı ya da baca açılabilir mi?
 Hayırsa köşe seçeneklerin içinde yalnızca elektrikli modeller kalır. Evet ise odunlu ve gazlı alternatifler tabloya girer. Baca durumu belirsizse bunu keşif öncesinde bile yönetim ya da bina sorumlusuna sorarak netleştirmeye çalış.
 
-**2. Duvarım gömme veya niş uygulamaya uygun mu?**
+### 2. Duvarım gömme veya niş uygulamaya uygun mu?
 Uygunsa duvar nişi gömme şömine veya ince profilli modern şömine önce değerlendir — bunlar küçük salonlarda en az görsel baskı yaratan tiplerin başındadır. Duvar yapısını kendi başına değerlendirmek güçtür; bu sorunun kesin yanıtı yerinde keşifle gelir.
 
-**3. Salonumda köşede ölü alan mı var, yoksa her alan zaten kullanımda mı?**
+### 3. Salonumda köşede ölü alan mı var, yoksa her alan zaten kullanımda mı?
 Kullanılmayan bir köşen varsa köşe şömine mobilya düzenine en az müdahale eden çözüm olabilir. Her alan zaten doluysa zemine ya da duvara daha az yer kaplayan bir seçenek daha mantıklıdır.
 
 Bu üç soruyu yanıtladıktan sonra geriye kalan seçenekler içinde tasarım tercihine ve bütçene göre daraltmaya devam edebilirsin. Mekânı ölçmeden ve baca durumunu sormadan model seçme; bu adımı atlamak hem zaman hem para kaybettirir.

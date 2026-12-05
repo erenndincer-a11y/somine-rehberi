@@ -58,7 +58,9 @@ Listeyi belirleyen dört ölçüt var. Bunları okumadan seçeneklere atlama; s�
 
 Yanar Şömine uygulama yapan şömine markası olduğundan aşağıdaki seçeneklerin hiçbiri "raftan alınmış" standart bir ürün değil. Her biri bir başlangıç noktası; kesin ölçü ve tasarım keşifle şekilleniyor.
 
-## 1. Taş ve Siyah Granit Çerçeveli Klasik-Rustik Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Taş ve Siyah Granit Çerçeveli Klasik-Rustik Şömine
 
 Bu seçenekten başlamanın nedeni esnekliği: hem odunlu hem elektrikli altyapıyla uyarlanabiliyor, hem köy evi hem şehir salonu için çalışıyor.
 
@@ -70,7 +72,7 @@ Limra taşının sıcak dokusu ile siyah granitin sert çizgisi bir arada kullan
 
 **Seçmeden önce sorun:** "Mevcut mobilyalarımın rengi koyu granitin yanında nasıl duruyor?" Bir malzeme örneği isteyin; renk karşılaştırmasını yerinde yapın.
 
-## 2. Limra Taşından El Oyması Rustik Şömine
+### 2. Limra Taşından El Oyması Rustik Şömine
 
 Limra taşı, rustik şöminelerde en yaygın kullanılan doğal taşlardan biri. Yüzeyindeki doğal damarlar ve gözenekli doku her modeli biraz farklı kılıyor; bu da seri üretimin veremeyeceği bir özgünlük sağlıyor.
 
@@ -84,7 +86,7 @@ Yanar Şömine uygulama yapan şömine markasının kataloğunda bu tarza karş�
 
 **Seçmeden önce sorun:** "Duvarda taşıyıcı bir eleman var mı, duvar boşluğu ne kadar?" Bunu mimara ya da keşif ekibine sormadan model seçmeyin.
 
-## 3. Odunlu Taş Rustik Köşe Şömine
+### 3. Odunlu Taş Rustik Köşe Şömine
 
 Gerçek ateşin sesini ve kokusunu isteyenler için bu seçenek tartışmasız en otantik olanı. Köşeye yerleştirildiğinde düz duvar yerine iki yönden görülebildiği için daha küçük bir şömine bile salonun odak noktası haline geliyor.
 
@@ -96,7 +98,7 @@ Dar ya da düzensiz planlı salonlarda köşe yerleşimi, aynı zamanda pratik b
 
 **Seçmeden önce sorun:** "Köşede baca çıkışı var mı ya da çıkarılabilir mi?" Bu sorunun cevabı seçeneğin önünü açar ya da kapatır.
 
-## 4. Traverten Mermerden Rustik Şömine
+### 4. Traverten Mermerden Rustik Şömine
 
 Rustik dokuyu isteyip ağır ve koyu bir görünümden kaçınan evler için traverten iyi bir orta yol. Gözenekli yüzeyi rustik karakteri koruyor; açık tonu ise mekânı daraltmak yerine genişletici bir etki yaratıyor.
 
@@ -108,7 +110,7 @@ Beyaz veya pastel duvarlı salonlarda traverten, boşluğun bütünüyle uyumlu,
 
 **Seçmeden önce sorun:** "Salonumun genel renk paleti açık mı koyu mu?" Travertenin açık tonu koyu bir ortamda yalnız kalıyor.
 
-## 5. Elektrikli Rustik Şömine
+### 5. Elektrikli Rustik Şömine
 
 Baca altyapısı olmayan dairelerde veya kurulumu hızlı tutmak isteyen ev sahipleri için elektrikli seçenek en doğrudan çözüm. Taş ya da mermer kaplama korunduğundan rustik görünüm kaybolmuyor; sadece iç yapı değişiyor.
 
@@ -120,7 +122,7 @@ Baca altyapısı olmayan dairelerde veya kurulumu hızlı tutmak isteyen ev sahi
 
 **Seçmeden önce sorun:** "Şömineden ısınmayı mı, yoksa görsel atmosfer mi bekliyorum?" İki beklenti için iki farklı yol var.
 
-## 6. Uşak Mermerinden El Oyması Rustik Şömine
+### 6. Uşak Mermerinden El Oyması Rustik Şömine
 
 Uşak mermeri, açık tonu ve ince işlemeye uygun yapısıyla rustik tarzı daha zarif bir noktaya taşıyor. El oyması detaylar mermer yüzeyde daha net görünüyor; kaba taş dokusundan uzaklaşıp sade ve biçimlendirilmiş bir rustik anlayışına geçiyorsunuz.
 
@@ -132,7 +134,7 @@ Bu seçenek, hem koyu ahşap mobilyaların hem de sade ve aydınlık tasarımlar
 
 **Seçmeden önce sorun:** "Rustik derken kaba bir köy evi mi yoksa zarif bir kır evi mi hayal ediyorum?" Cevap ikincisiyse bu seçenek sizi dinliyor.
 
-## 7. Ön ve Arka Camlı Çift Taraflı Rustik Şömine
+### 7. Ön ve Arka Camlı Çift Taraflı Rustik Şömine
 
 İki mekânı birbirinden ayırırken ateşi her iki taraftan görünür kılan bu seçenek, açık planlı veya büyük salonlu evlere özgü bir çözüm. Limra taşı ve el oyması detaylarla rustik karakter korunuyor; ama cam yüzeyler eklendiğinde şömine duvar elemanı olmaktan çıkıp bağımsız bir mimari nesneye dönüşüyor.
 

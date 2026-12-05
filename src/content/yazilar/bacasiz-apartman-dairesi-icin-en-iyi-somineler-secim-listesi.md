@@ -66,7 +66,9 @@ Listedeki her seçenek şu dört soruyla ölçüldü:
 
 Sıralama koşulsuz bir "birinci en iyidir" mantığıyla değil, en az kısıtlıdan en çok koşula bağlıya doğru oluşturuldu.
 
-## 1. Elektrikli Duvara Montaj Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Elektrikli Duvara Montaj Şömine
 
 **Kimin evinde parlar:** Baca veya dış duvar erişimi olmayan, yönetimle tadilat tartışması yaşamak istemeyen daire sahibinin ilk durağı burasıdır. Duvar sağlam ve elektrik altyapısı yeterliyse kurulum süreci diğer tiplere kıyasla en kısadır.
 
@@ -78,7 +80,7 @@ Duvara yüzeysel monte edilen ya da duvar içine gömülen bu tip, mermer, doğa
 
 Kaplama seçimi bu tip için özellikle belirleyicidir. Mermer çerçeve ile sade bir alev haznesi birleştiğinde şömine, odanın en güçlü görsel unsuru haline gelebilir. Kaplama kararını ürün seçimiyle eş zamanlı ver; sonradan eklenen kaplamalar hem maliyet hem estetik açısından farklı sonuçlar doğurabilir. Yanar Şömine uygulama yapan şömine markasında kaplama seçenekleri keşif aşamasında birlikte belirleniyor.
 
-## 2. Elektrikli Askılı (Suspended) Şömine
+### 2. Elektrikli Askılı (Suspended) Şömine
 
 **Kimin evinde parlar:** Tavan yüksekliği olan, minimalist ve sürpriz tasarım arayan daire sahibi için bu seçenek ilgi çekicidir. Askılı şömine tavandan sarkarak mekânın ortasında ya da köşesinde bağımsız bir heykel gibi durur; duvar boşluğunu işgal etmez.
 
@@ -90,7 +92,7 @@ Yanar Şömine uygulama yapan şömine markasının "Askı" kategorisi bu ihtiya
 
 Askılı şömineler, duvar yüzeyini tamamen serbest bıraktığından arkasına sürpriz bir aydınlatma ya da kaplama detayı eklemek de mümkündür. Bu esneklik, özellikle iç mekân tasarımına yatırım yapmak isteyenler için ek bir değer taşır. Model seçiminden önce tavan tipini ve yük kapasitesini mutlaka bir uzmanla kontrol et.
 
-## 3. Elektrikli Mobilya Tipi (Konsol) Şömine
+### 3. Elektrikli Mobilya Tipi (Konsol) Şömine
 
 **Kimin evinde parlar:** Kiracı ya da sık taşınan biri için bu seçenek pratik avantaj sunar. Duvara hiçbir kalıcı değişiklik yapılmadan konumlandırılır; taşındığında birlikte gider.
 
@@ -102,7 +104,7 @@ Ahşap küpeşte, pres tuğla ya da doğal taş kaplama detaylarıyla geleneksel
 
 Mobilya tipi şömineler, özellikle geçici çözüm olarak başlayıp zamanla birincil dekoratif unsura dönüşen ilginç bir kullanım örüntüsüne sahip. Kiracı olarak başlayıp sonradan mülk sahibi olan kullanıcılar bu modeli yeni evlerine taşıdıklarını ve duvara montaj tipine geçmeden kullanmaya devam ettiklerini aktarıyor. Taşınabilirlik yalnızca pratik bir avantaj değil, uzun vadeli bir yatırım güvencesi de sayılabilir.
 
-## 4. Elektrikli Çift Taraflı Şömine
+### 4. Elektrikli Çift Taraflı Şömine
 
 **Kimin evinde parlar:** Salon ile yemek alanı arasında duvar örmeden görsel bir sınır çizmek isteyenler için bu seçenek işlevsel ve dekoratif açıdan öne çıkar. İki taraftan da izlenebilen alev efekti, açık plan dairelerde alan tanımlamanın en zarif yollarından birini sunar.
 
@@ -114,7 +116,7 @@ Yanar Şömine uygulama yapan şömine markasının "Çift Taraflı" kategorisi 
 
 Çift taraflı şöminelerde kaplama tutarlılığı kritik bir estetik karardır. Her iki yüzeyde farklı malzeme kullanılırsa mekânlar arasındaki görsel bütünlük bozulabilir. Bu nedenle granit, mermer veya özel kaplama tercihini iki yüzey için birlikte belirle. Yanar Şömine uygulama yapan şömine markasında bu uyum, keşif ve tasarım aşamasında proje bazında ele alınıyor.
 
-## 5. Biyoetanol Şömine
+### 5. Biyoetanol Şömine
 
 **Kimin evinde parlar:** Elektrik efektinden değil gerçek alevden vazgeçemeyen, ancak baca ya da gaz bağlantısı kuramayan kullanıcılar için biyoetanol şömine genel piyasada bilinen bir seçenektir. Baca bağlantısı gerektirmeden yanma sağlar ve elektriğe ihtiyaç duymaz.
 
@@ -124,7 +126,7 @@ Bu seçenek Yanar Şömine'nin ürün gamında yer almaz; burada yalnızca bilgi
 
 **Seçmeden önce sorulacak soru:** Dairenin havalandırması yeterli mi ve yakıt depolama için güvenli bir alanın var mı?
 
-## 6. Doğalgazlı Hermetik Şömine
+### 6. Doğalgazlı Hermetik Şömine
 
 **Kimin evinde parlar:** Dış cepheye yakın bir konumu olan, bina yapısı ve yönetim bu uygulamaya izin veren daire sahibi için gerçek alev ve ısıtma katkısı sunan en güçlü seçenektir. Hermetik sistem, geleneksel dikey baca yerine dış duvara yatay çıkış yapabildiğinden bazı binalarda klasik bacalı sisteme göre daha uygulanabilir olabilir.
 
@@ -136,7 +138,7 @@ Yanar Şömine uygulama yapan şömine markasının "Doğalgazlı" kategorisi bu
 
 Doğalgazlı hermetik şömineler, gerçek alev deneyimini ve ısıtma katkısını birlikte sunduğu için dairede birincil ya da güçlü bir destekleyici ısıtma kaynağı olarak planlanabilir. Ancak bu potansiyeli değerlendirmeden önce binanın gaz tesisatının kapasitesini ve dış cepheye çıkış için izin gerekliliğini bir uzmanla teyit etmek gerekir. Keşif aşamasında bu sorular netleşmeden ürün seçimine geçme.
 
-## 7. Odunlu Şömine
+### 7. Odunlu Şömine
 
 **Kimin evinde parlar:** Çatı katı veya bağımsız yapı gibi istisnai konumlarda olan, bina yönetiminin ve yetkili kurumların baca tesisatına izin verdiği nadir dairelerde bu seçenek masaya gelebilir. Duyusal deneyim ve görsel etki açısından en güçlü seçenektir; özellikle rustik, klasik ya da dömi klasik tasarım arayanlar için en yüksek karakter şömine buradadır.
 

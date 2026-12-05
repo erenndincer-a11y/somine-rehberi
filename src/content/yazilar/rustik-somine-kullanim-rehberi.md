@@ -116,13 +116,13 @@ Her iki malzeme de kişiye özel işlenerek üretilir. Yanar Şömine uygulama y
 
 Taş bakımını ertelemek, küçük bir sorunu büyük bir hasara dönüştürmek demektir.
 
-**Limra taşı bakımı:**
+### Limra taşı bakımı
 Limra taşının gözenekli yapısı onu nem ve lekeye karşı hassas kılar. Şömine yeni kurulduğunda ve ardından düzenli aralıklarla uygun bir taş emprenye ürünü uygula. Ürünü seçerken limra/kireçtaşı uyumlu olduğunu etiket üzerinde doğrula. Günlük temizlikte sade nemli bez yeter; köpüklü veya asit bazlı deterjanlar kullanma. Yüzeyde kireç veya is birikmişse yumuşak fırça ve ılık suyla hafifçe temizle; aşındırıcı süngер ya da yüzey kazıyıcıları kullanma çünkü el oyması detaylar geri dönüşsüz biçimde zarar görür.
 
-**Uşak mermeri bakımı:**
+### Uşak mermeri bakımı
 Mermer yüzeyler limra taşından daha dayanıklıdır ancak asit içeren maddelerle temas yüzeyi matlaştırır. Çay, limon suyu gibi asidik maddelerin dökülmesi durumunda hemen temizle; bekleme yüzeyi etkiler. Yılda bir-iki kez mermer cilası veya koruyucu uygulamak parlaklığı korur.
 
-**Şömine kullanım sonrası genel bakım:**
+### Şömine kullanım sonrası genel bakım
 Her kullanımdan sonra şömine soğuduktan sonra kül temizliği yap. Kül birikmesi hava akışını bozar ve ısıtma verimliliğini düşürür. Bacayı yılda en az bir kez, tercihen sezon başında, kurum temizliği için kontrol ettir.
 
 ## Modeller ve Karşılaştırma
@@ -155,7 +155,7 @@ YS-228, limra taşından el oyması teknikle üretilen odunlu bir şömine model
 
 [YS-233](https://www.yanarsomine.com.tr/urun/ys-233/), Uşak mermerinden el oyması teknikle üretilen klasik bir şömine modelidir. Mermer malzemenin verdiği yoğunluk ve dayanım bu modelde de geçerli. Rustik his limra taşına kıyasla biraz daha yumuşarken el oyması detaylar klasik kimliği güçlü tutar.
 
-### Karşılaştırma Tablosu
+## Karşılaştırma Tablosu
 
 | Model | Hazne/Yakıt Tipi | Malzeme | Kime/Hangi Mekâna Uygun |
 |-------|-----------------|---------|-------------------------|

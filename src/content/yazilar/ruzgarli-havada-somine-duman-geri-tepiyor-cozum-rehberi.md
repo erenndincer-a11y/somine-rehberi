@@ -39,7 +39,9 @@ Duman geri tepmesi, çoğu insanın düşündüğünden daha ayırt edici bir ö
 
 Önemli güvenlik notu: Odaya duman dolduğunda önce en yakın pencereyi aç, ateşi küçült ve mekânı terk et. Kapalı ortamda biriken duman karbonmonoksit zehirlenmesi riskini doğurur. Doğalgazlı şöminede duman veya gaz kokusu eşlik ediyorsa cihazı hemen kapat ve yetkili gaz servisini ara; başka işlem yapma.
 
-## İlk Tutuşturmada Duman Geliyorsa
+## Belirtiye Göre Çözüm
+
+### İlk Tutuşturmada Duman Geliyorsa
 
 Ateşi yeni yakmışsın, küçük bir alev var, duman oda içine doğru geliyor. Birkaç dakika sonra sorun azalıyor ya da tamamen kayboluyor. Bu örüntü soğuk baca etkisine işaret eder.
 
@@ -49,7 +51,7 @@ Ne yapabilirsin: Ateşi küçük başlat ve kademeli büyüt; baca ısındıkça
 
 Kullanım ritmi bu sorunda beklenenden büyük rol oynar. Sabahları mı, akşamları mı, haftanın hangi günleri şömineyi yaktığını düşün. Sadece belirli günlerde sorun yaşıyorsan ve o günlerin ortak noktasını fark edersen — örneğin uzun bir kullanım arası ya da özellikle soğuk sabahlar — teşhisin çok daha hızlı netleşir.
 
-## Şömine Yanarken ve Özellikle Rüzgârlı Günlerde Duman Geliyorsa
+### Şömine Yanarken ve Özellikle Rüzgârlı Günlerde Duman Geliyorsa
 
 Ateş tutmuş, her şey normal görünüyor; ama dış rüzgâr arttığında odaya ani duman dalgaları geliyor. Rüzgâr dinince sorun çözülüyor. Bu senaryonun iki olası kökü var: bacanın rüzgâra maruz kalma biçimi ve hazne ile baca arasındaki oran uyumu.
 
@@ -61,7 +63,7 @@ Gözlemini keskinleştirmek için şunlara bak: Sorun hep aynı rüzgâr yönün
 
 Rüzgâr yönünü ve şiddetini birkaç yakışta not almak bu teşhisi kolaylaştırır. Hangi yönden esen rüzgârda sorunun arttığını, hangi koşullarda tamamen kaybolduğunu kaydetmek, yerinde keşif sırasında uzmana aktarabileceğin somut bir veri olur. Sezgiyle hatırlamak yerine birkaç cümleyle not tutmak yeterlidir.
 
-## Kapı ya da Pencere Açıldığında Duman Geliyorsa
+### Kapı ya da Pencere Açıldığında Duman Geliyorsa
 
 Şömine sorunsuz yanıyor; birisi odanın kapısını ya da mutfak penceresini açıyor ve duman aniden oda içine taşıyor. Bu, odalardaki basınç farkından kaynaklanır.
 
@@ -71,7 +73,7 @@ Kontrol etmek için şunu dene: Şömine yanarken oda içinde küçük bir pence
 
 Şöminenin bulunduğu oda ne kadar büyükse ve ne kadar hava sızdırmaz bir yapıya sahipse, baca için gereken hava talebini karşılamak o kadar güçleşebilir. Bina yeniyse ve yalıtım kaliteliyse bu dengesizlik daha belirgin ortaya çıkabilir. Bu bağlamı uzmana aktarmak, doğru havalandırma düzeninin belirlenmesine katkı sağlar.
 
-## Rüzgârsız Günlerde de Sürekli Duman Geliyorsa
+### Rüzgârsız Günlerde de Sürekli Duman Geliyorsa
 
 Hava sakin, kapılar kapalı, her koşul uygun görünüyor; ama duman yine de geliyor. Bu tablo, durumsal etkenlerden değil, sistemin kendi içindeki bir dengesizlikten beslendiğine işaret eder.
 
@@ -79,7 +81,7 @@ Hazne büyüklüğü ve baca çapı birbiriyle orantılı olmadığında çekiş
 
 Bu durumda yapabileceğin güvenli kontroller şunlardır — yalnızca şömine tamamen sönmüş ve soğumuş haldeyken yap: Hazne ağzı çevresinde ve şömineyi çevreleyen yüzeylerde is ya da kurum birikintisi var mı gözle bak. Cam veya hazne önü her yakıştan sonra hızla mı kararıyor? Oturma odanda kalıcı bir duman ya da yanık kokusu oluştu mu? Bu belirtilerden birkaçı bir arada görünüyorsa şömineyi kullanmayı geçici olarak durdur ve yerinde değerlendirme için uzman talep et. Baca içine kendin bakma; baca içi inceleme alet ve uzmanlık gerektirir.
 
-## Şömine Kullanılmıyorken Koku Geliyorsa
+### Şömine Kullanılmıyorken Koku Geliyorsa
 
 Şömine kapalı, hiçbir şey yanmıyor; ama odada sürekli hafif bir yanık ya da duman kokusu var. Bu, bacanın ters yönde hava çektiğine — yani dış havayı aşağıya doğru içeri taşıdığına — işaret edebilir.
 

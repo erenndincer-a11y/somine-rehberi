@@ -151,7 +151,7 @@ YS-263, Atina ithal hazne kullanan, Limra taşı ve Star Galaxy granit karışı
 
 YS-264, Atina ithal hazne kullanan, traverten mermerinden ağız çerçevesine sahip, ahşap küpeşte ve kültür taşı kaplama arka duvara sahip bir modeldir. Hem ev hem işyeri kullanımına uygun olarak belirtilmiş olup karma malzeme dili onu farklı dekorasyon stillerine adapte eder. Ahşap küpeşte, şömine üstü bir raf veya teşhir alanı arayanlar için ek bir kullanım kolaylığı sunar.
 
-### Karşılaştırma Tablosu
+## Karşılaştırma Tablosu
 
 | Model | Hazne / Yakıt Tipi | Malzeme | Kime / Hangi Mekâna Uygun |
 |---|---|---|---|

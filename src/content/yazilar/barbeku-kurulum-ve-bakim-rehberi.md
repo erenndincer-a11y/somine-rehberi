@@ -140,14 +140,14 @@ Tablodaki boşlukların büyük bölümü, ürün sayfalarında teknik detaylar�
 
 Barbekünü bakımsız bırakırsan hem performansı düşer hem ömrü kısalır. Bakım; temizlik, kaplama koruması ve baca kontrolünden oluşur. Yılda en az iki kez kapsamlı bakım yap: ilki sezon başında (ilk kullanımdan önce), ikincisi kış kapanışında.
 
-**Sezon başı bakımı:**
+### Sezon başı bakımı
 
 - Kışı açıkta geçirdiyse baca ve ocak bölümünde biriken nem, pas ya da kir kalıntısını temizle.
 - Izgarayı pas önleyici fırçayla iyice fırçala; gerekirse çıkarıp sıcak suyla yıka.
 - Baca açıklığını kontrol et; kuş yuvası veya yaprak tıkacı olabilir, bunları temizle.
 - Gövdedeki çatlak ya da derzleri gözden geçir; varsa refrakter harç veya yüksek ısıya dayanıklı dolgu malzemeyle onar.
 
-**Sezon sonu bakımı:**
+### Sezon sonu bakımı
 
 - Küllüğü ve hazneyi tamamen boşalt ve sil.
 - Gövde yüzeyini nemden koruyan uygun bir örtüyle kapat ya da barbekü koruyucu beze sar.

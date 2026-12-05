@@ -62,7 +62,9 @@ Her şömine tipini aynı dört soruyla süzdük:
 
 Yanar Şömine uygulama yapan şömine markası olduğu için aşağıdaki örnekler standart bir katalog boyutunu değil, referans tasarımı temsil eder. Kendi eviniz için ölçü ve tasarım ayrıca belirlenir. Her seçenek değerlendirilirken mekânın gerçek koşulları belirleyici rol oynar; bu yüzden listeyi okurken kendi planını ve baca durumunu aklında tut.
 
-## 1. Çift Taraflı Şömine — İki Mekânı Birden Tutmak İsteyenler İçin
+## Öne Çıkan Seçenekler
+
+### 1. Çift Taraflı Şömine — İki Mekânı Birden Tutmak İsteyenler İçin
 
 Mutfak ile salonu tamamen kapatmadan birbirinden ayıran, her iki taraftan aynı alevi izleten bir sistem. Duvar içine ya da ada bölücüye entegre edilir; kültür taşı, mermer veya farklı yüzey kaplamalarıyla her iki tarafa farklı bir görünüm kazandırılabilir.
 
@@ -76,7 +78,7 @@ Yanar Şömine uygulama yapan şömine markasının çift taraflı serisinden [Y
 
 Yanar Şömine uygulama yapan şömine markasında çift taraflı sistemler yalnızca haznesiyle değil, her iki cephenin kaplama ve oran seçimiyle birlikte tasarlanır; mutfak tarafı ile salon tarafı birbirinden farklı yüzeylerle bitirilebilir. Bu esneklik, iki mekânın farklı stillerle döşendiği evlerde ayrı bir avantaj yaratır.
 
-## 2. Salon Duvarına Gömülü Tek Cepheli Modern Şömine — Mekânı Bölmeden Salonu Öne Çıkarmak İsteyenler İçin
+### 2. Salon Duvarına Gömülü Tek Cepheli Modern Şömine — Mekânı Bölmeden Salonu Öne Çıkarmak İsteyenler İçin
 
 Mutfak tarafını ayırmaya gerek duymayan ama salon bölümünde baskın bir görsel unsur isteyen evler için uygundur. Geniş cam haznesiyle alev görüntüsü büyür; dış kaplama seçenekleri farklı iç mimari tarzlarla uyumlanabilir.
 
@@ -86,7 +88,7 @@ Mutfak tarafını ayırmaya gerek duymayan ama salon bölümünde baskın bir g�
 
 **Seçmeden önce sor:** Mutfak tarafının ısınması önceliğim mi, yoksa sadece salon tarafında güçlü bir görsel etki mi istiyorum?
 
-## 3. L Tipi Köşe Şömine — Köşe Boşluğunu Değerlendirmek İsteyenler İçin
+### 3. L Tipi Köşe Şömine — Köşe Boşluğunu Değerlendirmek İsteyenler İçin
 
 İki duvarın birleştiği köşeye yerleşir; geniş cam yüzeyi sayesinde hem mutfak hem salon tarafından kısmen izlenebilir. Oturma grubunun arkasında kalan "kullanılmayan köşe" işlevsel bir alana dönüşür.
 
@@ -96,7 +98,7 @@ Mutfak tarafını ayırmaya gerek duymayan ama salon bölümünde baskın bir g�
 
 **Seçmeden önce sor:** Bu köşeyi kullanırsam mobilya düzenlemem nasıl etkilenir? Baca o köşeden geçebilir mi?
 
-## 4. Askı Şömine — Mekânı Açık Tutup Güçlü Bir Odak Noktası İsteyenler İçin
+### 4. Askı Şömine — Mekânı Açık Tutup Güçlü Bir Odak Noktası İsteyenler İçin
 
 Tavana ya da merkezi bir ayağa bağlı durur; ne duvara yaslanır ne zemine oturur. Her yönden kısmen görülebilir; mekânı fiziksel olarak bölmez ama içinde güçlü bir tasarım nesnesi gibi belirginleşir.
 
@@ -110,7 +112,7 @@ Askı şömine serisinden [YS-248](https://www.yanarsomine.com.tr/urun/ys-248/) 
 
 Askı şöminenin görsel etkisi büyük ölçüde gövde ve hazne oranının mekânla uyumuna bağlıdır. Yanar Şömine uygulama yapan şömine markası bu oranı her proje için ayrı hesaplar; tavan yüksekliği, zemin ile hazne alt kotu arasındaki mesafe ve dolaşım alanı birlikte değerlendirilir. Bu nedenle askı şömine projelerinde keşif aşaması diğer tiplere kıyasla daha belirleyicidir.
 
-## 5. Doğalgazlı Şömine — Yakıt Depolamak İstemeyen, Baca Hattı Olan Evler İçin
+### 5. Doğalgazlı Şömine — Yakıt Depolamak İstemeyen, Baca Hattı Olan Evler İçin
 
 Odun gerektirmediği için yakıt depolama, kül temizleme ve yangın güvenlik mesafesi hesapları büyük ölçüde değişir. Mutfağa yakın konumda odun ve kül yönetimini pratikte zorlu bulanlar için dikkat çekici bir alternatif.
 
@@ -120,7 +122,7 @@ Odun gerektirmediği için yakıt depolama, kül temizleme ve yangın güvenlik 
 
 **Seçmeden önce sor:** Dairemde doğal gaz hattı var mı ve şöminenin konumlandırılacağı yere taşınabilir mi?
 
-## 6. U Tipi Şömine — Büyük Planlarda Merkezi Referans Noktası İsteyenler İçin
+### 6. U Tipi Şömine — Büyük Planlarda Merkezi Referans Noktası İsteyenler İçin
 
 Üç yönden izlenebilen hazne yapısıyla mekânın ortasında bağımsız bir obje gibi durur. Büyük villalarda veya loft tarzı geniş dairelerde her yönden alev görüntüsü anlamlı bir deneyim yaratır.
 
@@ -130,7 +132,7 @@ Odun gerektirmediği için yakıt depolama, kül temizleme ve yangın güvenlik 
 
 **Seçmeden önce sor:** Metrekaremde U tipi şöminenin etrafında rahatça dolaşılacak alan kalıyor mu?
 
-## 7. Elektrikli Şömine — Baca Kısıtı Olan Evler İçin Pratik Çıkış
+### 7. Elektrikli Şömine — Baca Kısıtı Olan Evler İçin Pratik Çıkış
 
 Baca hattı bulunmayan ya da sonradan baca eklemek yapısal olarak güç olan dairelerde yerleşim esnekliği sunar. Buhar efektli üç boyutlu hazne teknolojisiyle alev görüntüsü elde edilir; dış kaplama seçenekleri modern iç mekânlarla uyumlanabilir.
 
@@ -154,14 +156,14 @@ Mekânı ölçmeden model seçme. Bacayı önce kontrol et.
 
 Önce şu iki soruyu yanıtla; büyük bölümü netleşir.
 
-**Birinci soru — Baca hattın var mı?**
+### Birinci soru — Baca hattın var mı?
 Yoksa ve eklemek de güçse, elektrikli şömine pratikte tek seçenek olabilir. Baca varsa ya da eklenebiliyorsa diğer seçeneklere geç.
 
-**İkinci soru — Mekânı görsel olarak bölmek istiyor musun?**
+### İkinci soru — Mekânı görsel olarak bölmek istiyor musun?
 Evet → Çift taraflı veya L tipi köşe şömine.
 Hayır, alanı açık tutmak istiyorum → Askı şömine, tek cepheli modern şömine ya da U tipi (geniş plan koşuluyla).
 
-**Üçüncü soru — Yakıt ve günlük kullanım önceliklerin neler?**
+### Üçüncü soru — Yakıt ve günlük kullanım önceliklerin neler?
 Odun yakmak istemiyorum → Doğalgazlı veya elektrikli.
 Gerçek alev deneyimi önceliğim → Odunlu sistemler.
 

@@ -39,7 +39,9 @@ Kararmayı yaratan dört ana neden var: nemli ya da reçineli odun, yetersiz hav
 
 **Güvenlik notu:** Cam kararmasıyla birlikte odada duman kokusu, sürekli baş ağrısı veya baygınlık hissi varsa ateşi hemen söndür, mekânı havalandır ve şömineyi tekrar kullanmadan önce yetkili bir kişiye danışarak baca kontrolü yaptır. Cam veya hazne sıcakken hiçbir müdahale yapma, önce tamamen soğumasını bekle.
 
-## İlk Tutuşturmada Hemen Kararıyorsa
+## Belirtiye Göre Çözüm
+
+### İlk Tutuşturmada Hemen Kararıyorsa
 
 Ateşi yeni yakmışsın, henüz on dakika geçmemiş; cam yüzeyinde gözle görünür koyu bir is tabakası oluşmaya başlıyor. Bu tablo genellikle iki şeyden birini işaret eder: odun sorunu ya da hava ayarı sorunu.
 
@@ -49,7 +51,7 @@ Ateşi yeni yakmışsın, henüz on dakika geçmemiş; cam yüzeyinde gözle gö
 
 **Ne yapabilirsin:** Odunları elle kontrol et — ağır ve serin hissettiriyorlarsa muhtemelen nemlidir, en az altı ay hava alır şekilde depolanmış kuru odun dene. Hava ayarını ateş tam alevlenene kadar açık tut; bu genellikle on beş ila yirmi dakika sürer. Yakışın ilk aşamasında damperi asla kısma.
 
-## Yakış Ortasında, Alev Kararlıyken Kararıyorsa
+### Yakış Ortasında, Alev Kararlıyken Kararıyorsa
 
 Ateş iyi yanıyor, alevler canlı görünüyor; ama cam yüzeyi yavaş yavaş gri ya da siyahlaşıyor. Odun sorunu hâlâ ihtimaller arasında olsa da bu tablo daha çok baca çekişine işaret eder.
 
@@ -59,7 +61,7 @@ Baca çekişi yeterli olmadığında duman hazneden istenen hızda dışarı tah
 
 **Ne yapabilirsin:** Şömine tamamen söndükten ve soğuduktan sonra baca ağzının görünür kısmına gözle bak — dışarıdan fark edilebilir bir tıkanıklık ya da yabancı madde var mı? Yakış sırasında oturma odanda hafif bir duman kokusu hissedip hissetmediğini de not et; bu, çekişin zayıf olduğunun önemli bir göstergesidir. Baca içine elle ya da alet ile müdahale etme; bu tür kontrol ve müdahaleler uzmanlık gerektirir.
 
-## Söndükten Sonra Kalın ve Yapışkan Bir İz Kalıyorsa
+### Söndükten Sonra Kalın ve Yapışkan Bir İz Kalıyorsa
 
 Ateşi söndürdükten sonra camı incelediğinde ince, kolay silinen bir is değil; kalın, yapışkan ve elle zor çıkan siyah bir tabaka görüyorsun. Bu iki şeyin işareti olabilir: uzun süreli nemli odun kullanımı ya da hazne-baca uyumsuzluğu.
 
@@ -69,7 +71,7 @@ Ama eğer odunu değiştirmene rağmen iz hâlâ kalınlaşarak birikiyorsa, ve 
 
 **Ne yapabilirsin:** Şömine soğuduktan sonra cam yüzeyindeki kurum kalınlığına bak. Aynı zamanda haznedeki kurum birikimini de değerlendir. Eğer hazne içi de camdakiyle orantılı şekilde kurumlanıyorsa bu gözlemi bir uzmanla paylaş. Sadece cam kirleniyorsa önce odun türünü ve depolama koşullarını gözden geçir.
 
-## Hava Değişince ya da Rüzgârlı Günlerde Kararma Artıyorsa
+### Hava Değişince ya da Rüzgârlı Günlerde Kararma Artıyorsa
 
 Normalde sorunsuz yanan şöminende, belirli havalarda — özellikle rüzgârlı günlerde ya da hava sıcaklığının aniden düştüğü dönemlerde — kararma belirgin şekilde artıyor. Bu tablo neredeyse her zaman baca çekişine işaret eder.
 
@@ -77,7 +79,7 @@ Baca çekişi, baca içindeki sıcak hava ile dışarısındaki soğuk hava aras
 
 **Ne yapabilirsin:** Kararmanın hangi havalarda arttığını not almaya başla — rüzgâr yönü, sıcaklık, nem gibi değişkenler. Bu gözlemler, bir uzmanın bacayı değerlendirirken kullanabileceği somut veridir. Baca ağzına veya çatıya çıkma; bu tür değerlendirme ve müdahaleler mutlaka bir uzman tarafından yapılmalıdır.
 
-## Doğru Odun ve Doğru Teknikle de Tekrarlıyorsa
+### Doğru Odun ve Doğru Teknikle de Tekrarlıyorsa
 
 Odun türünü değiştirdin, iyice kurutulmuş sert ağaç kullandın, hava ayarını doğru uyguladın; yine de her yakıştan sonra cam kararıyor. Bu noktada nedeni kullanım alışkanlığında aramak anlamsız hale gelir.
 

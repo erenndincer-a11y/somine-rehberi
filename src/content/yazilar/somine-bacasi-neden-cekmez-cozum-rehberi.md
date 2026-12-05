@@ -41,7 +41,9 @@ Baca çekmeme sorununu doğru teşhis etmenin en kısa yolu, sorunun tam olarak 
 
 Çoğu şömine sahibi "baca çekmiyor" derken aynı tabloyu tanımlamıyor. Kimi zaten ilk kibrit çakışında duman odaya dolduğunu söyler, kimi ateş iyice oturmuşken sorun başladığını, kimi de soğuk veya rüzgârlı günlerde şikâyetinin arttığını fark eder. Bu fark küçük görünür ama altta yatan nedeni ve yapılacak ilk adımı doğrudan değiştirir. Aşağıdaki bölümler, sorunu yaşadığın ana ve koşula göre ele alıyor; "şunu görüyorsan, büyük ihtimalle şu" düzeninde ilerliyor. Bu rehberdeki ürün örnekleri, Yanar Şömine uygulama yapan şömine markasının kataloğundan derlendi.
 
-## İlk Tutuşturmada Sorun Çıkıyorsa
+## Belirtiye Göre Çözüm
+
+### İlk Tutuşturmada Sorun Çıkıyorsa
 
 Ateş henüz tam oturmamışken dumanın odaya kaçması, ilk bakışta ciddi bir baca arızasına işaret ediyor gibi görünür. Oysa bunun en yaygın açıklaması soğuk baca etkisidir. Uzun süre kullanılmayan, ya da sabah soğuğunda yakılan bir şöminede baca iç duvarları ve içindeki hava henüz soğuktur. Sıcak hava yukarı çıkmaya çalışır ama baca içindeki soğuk hava sütunu buna direnir; geçici bir tersine akış oluşur ve duman aşağıya, odaya doğru kaçar.
 
@@ -51,7 +53,7 @@ Ancak ilk dakikalar geçtikten sonra da sorun devam ediyorsa veya her yakışta 
 
 Soğuk baca etkisi en çok kış sabahlarında, uzun tatil aralarının ardından ya da sezonun ilk yakışında belirginleşir. Evin ısıtma sistemini geceden çalıştırdığın günlerde bile baca iç duvarları soğuk kalabilir; çünkü şömine kullanılmadığında baca içinden sürekli soğuk dış hava sızar. Ateşi yakmadan önce birkaç dakika küçük bir kor oluşturup beklemek, bu geçiş süresini kısaltmanın pratik bir yoludur.
 
-## Ateş Yanarken Duman İçeri Geliyorsa
+### Ateş Yanarken Duman İçeri Geliyorsa
 
 Ateş iyi yanıyor görünmesine rağmen duman odaya sızıyorsa, bu iki ana nedenden birini işaret eder: baca ile hazne arasındaki ölçü uyumsuzluğu ya da baca içinde oluşan bir tıkanıklık.
 
@@ -63,7 +65,7 @@ Baca içine elle ya da alet sokmaya çalışma. Baca içi değerlendirmesi uzman
 
 Hazne ve baca uyumsuzluğunu gösteren bir diğer ipucu, dumanın belirli bir rüzgâr yönünde değil, her hava koşulunda ve her yakışta tutarlı biçimde odaya gelmesidir. Hava güzel olduğunda bile sorun devam ediyorsa, bu büyük olasılıkla yapısal bir uyumsuzluktur ve kullanım alışkanlığını değiştirerek düzeltilemez. Söndürülmüş ve soğumuş haldeyken baca ağzına uzaktan bak; görünür bir tıkanıklık yoksa ölçü değerlendirmesi gerekebilir.
 
-## Pencereyi Açınca Çekiş Düzeliyorsa
+### Pencereyi Açınca Çekiş Düzeliyorsa
 
 Bu son derece karakteristik bir belirtidir ve aklına gelmeyebilecek bir nedene işaret eder: evin içindeki negatif basınç.
 
@@ -71,7 +73,7 @@ Bu son derece karakteristik bir belirtidir ve aklına gelmeyebilecek bir nedene 
 
 Test etmesi kolaydır: şömine yanarken bir pencereyi aralıyorsun ve çekiş birkaç saniye içinde belirgin biçimde düzeliyorsa, sorun büyük ihtimalle negatif basınçtır. Bu durumda çözüm, şömine yakarken aspiratör ve davlumbaz gibi hava emen cihazları kapatmak ya da kısa süreliğine bir havalandırma noktası açık bırakmaktır. Özellikle 2010 sonrası binalarda veya son dönemde kapsamlı yalıtım yapılmış evlerde bu soruna daha sık rastlanır.
 
-## Yalnızca Rüzgârlı ya da Soğuk Günlerde Sorun Çıkıyorsa
+### Yalnızca Rüzgârlı ya da Soğuk Günlerde Sorun Çıkıyorsa
 
 Sakin günlerde hiçbir şikâyet yokken belli rüzgâr yönlerinde duman içeri gelmeye başlıyorsa, baca başlığının konumu ve çevresel etkenler devreye giriyor demektir.
 
@@ -79,7 +81,7 @@ Baca ağzı çevresindeki yapılar, ağaçlar ya da komşu çatı yükseklikleri
 
 Soğuk havalarda ise iki etken bir arada rol oynayabilir: hem soğuk baca etkisi hem de dış basınç farkı. Kışın nadiren yakılan bir şöminede bu iki etken üst üste geldiğinde sorun daha belirgin görünür. Yine de ısınınca çözülüp çözülmediğini gözlemle; çözülmüyorsa yapısal değerlendirme gerekebilir.
 
-## Dumanla Birlikte Koku veya İs Artıyorsa
+### Dumanla Birlikte Koku veya İs Artıyorsa
 
 Duman odaya görünür şekilde gelmese bile kalıcı bir yanık koku, is kokusu ya da hızla kararayan cam, sessiz bir uyarıdır.
 

@@ -177,30 +177,30 @@ Akşam saatlerinde bahçeden ev içine bakıldığında şöminenin oluşturduğ
 
 Bu liste müstakil bahçeli ev sahibi için hazırlandı. Her maddeyi keşif öncesinde tamamlamaya çalış; yanıtlayamadıklarını keşif sırasında tasarımcıya sor.
 
-**Baca ve teknik altyapı:**
+### Baca ve teknik altyapı
 - Şöminenin gideceği duvarda baca güzergâhı teknik olarak çalışıyor mu?
 - Evde mevcut bir baca kanalı var mı, varsa durumu nasıl?
 - Doğalgaz hattı bağlantısı için dağıtım şirketine başvuruldu mu? (doğalgaz haznesi tercih ediliyorsa)
 - Baca çıkışının cepheye etkisi, komşu parselle olan mesafe kontrol edildi mi?
 
-**Mekân ve ölçü:**
+### Mekân ve ölçü
 - Şöminenin yerleşeceği duvarın uzunluğu ve yüksekliği ölçüldü mü?
 - Tavan yüksekliği belirlendi mi?
 - Salonun açık plan mı yoksa bölünmüş bir düzen mi olduğu netleştirildi mi?
 - Bahçeye bakan cam yüzeylerin şömine eksenine konumu değerlendirildi mi?
 - Koltuk düzeni ve TV yerleşiminin şömine eksenini etkileyip etkilemediği kontrol edildi mi?
 
-**Hazne ve yakıt tipi:**
+### Hazne ve yakıt tipi
 - Odun mı, doğalgaz mı, başka bir yakıt tipi mi tercih edilecek?
 - Açık ön mu, asansör kapaklı mı, standart camekânlı mı isteniyor?
 - Hazne genişliği salon ölçeğiyle orantılandı mı?
 
-**Tasarım ve malzeme:**
+### Tasarım ve malzeme
 - Salonun genel iç mimari dili (renk paleti, malzeme tercihleri) belirlendi mi?
 - Bahçe ve dış mekân malzemeleriyle uyum değerlendirildi mi?
 - Şöminenin yalnızca ısıtma mı yoksa esas olarak dekoratif odak noktası mı olacağı netleştirildi mi?
 
-**Marka ve uygulama süreci:**
+### Marka ve uygulama süreci
 - Tasarım, üretim ve montajın aynı ekip tarafından mı yapıldığı sorgulandı mı?
 - Ücretsiz keşif için randevu alındı mı?
 - Teklif, özel ölçü ve tasarım detaylarını kapsıyor mu?

@@ -34,6 +34,13 @@ import sys
 import urllib.request
 from pathlib import Path
 
+# Başlık hiyerarşisi (H2/H3) — scripts/baslik_duzen.py; yazı dosyaya yazılmadan önce uygulanır
+import importlib.util as _ilu, pathlib as _pl
+_bs = _ilu.spec_from_file_location("baslik_duzen", _pl.Path(__file__).resolve().parent.parent / "baslik_duzen.py")
+_bd = _ilu.module_from_spec(_bs); _bs.loader.exec_module(_bd)
+def _baslik(text): return _bd.duzenle_md(text)[0]
+
+
 ROOT = Path(__file__).resolve().parents[2]
 POSTS = ROOT / "src" / "content" / "yazilar"
 IMAGES = ROOT / "public" / "images" / "posts"
@@ -518,7 +525,7 @@ def write_post(cfg, topic, meta, body, products, hero, ai_image=True):
     if note:
         text += "\n" + note + "\n"
     POSTS.mkdir(parents=True, exist_ok=True)
-    (POSTS / f"{topic['slug']}.md").write_text(text, encoding="utf-8")
+    (POSTS / f"{topic['slug']}.md").write_text(_baslik(text), encoding="utf-8")
 
 
 def gh_output(**kw):

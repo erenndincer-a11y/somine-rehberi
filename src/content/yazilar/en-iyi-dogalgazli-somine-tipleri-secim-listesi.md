@@ -58,7 +58,9 @@ Her tipi dört pratik başlıkta inceledik. Sıralama popülerliğe göre değil
 
 Yanar Şömine uygulama yapan şömine markası tüm bu parametreleri yerinde keşifle değerlendiriyor; sizi standart bir listeyle değil, mekânınıza özgü bir öneriyle karşılıyor. Ölçütleri okuduktan sonra aşağıdaki tipleri kendi evinizin koşullarıyla karşılaştırın.
 
-## 1. Tek Yüzlü Modern Tip
+## Öne Çıkan Seçenekler
+
+### 1. Tek Yüzlü Modern Tip
 
 **Kimin evinde parlar:** Standart planlı, tek düz duvara sahip her salon bu tipte doğru sonuç alır. Yeni inşa ya da yeniden düzenleme fark etmez; düz ve sade hattı hem minimal hem daha sıcak dekorlarla bütünleşir. Cephe genişliği özel ölçüyle belirlendiği için büyük-orta ölçekli salonlarda orantı sorunu yaşanmaz.
 
@@ -70,7 +72,7 @@ Yanar Şömine kataloğunda [YS-244](https://www.yanarsomine.com.tr/urun/ys-244/
 
 Kaplama seçimi bu tipte belirleyici bir rol oynar. Sade bir çerçeveyle modern bir salona uyum sağlarken, daha geniş bir söve ve farklı yüzey malzemesiyle aynı form klasik bir atmosfere de taşınabilir. Cephe genişliği ve derinliği özel ölçüyle belirlendiği için aynı temel yapı içinde oldukça farklı görünümler elde etmek mümkündür; bu esneklik tek yüzlü tipi "karar vermekte güçlük çekiyorum" noktasındaki okuyucu için iyi bir başlangıç kılar.
 
-## 2. Köşe Tipi
+### 2. Köşe Tipi
 
 **Kimin evinde parlar:** Köşesinde kullanılmayan ya da mobilya yerleştirmenin güç olduğu bir alanı olan salonlar için doğrudan çözümdür. Dar ve L planlı mekânlarda yer tasarrufu sağlarken oturma grubuna daha geniş bir görüş açısı sunar; birden fazla noktadan alev rahatça izlenebilir.
 
@@ -80,7 +82,7 @@ Kaplama seçimi bu tipte belirleyici bir rol oynar. Sade bir çerçeveyle modern
 
 Köşe tipini seçiyorsanız oturma grubunun konumlanmasını şömineden önce planlayın. Koltuk ve kanepenin köşeye bakacak biçimde yerleştirilmesi, bu tipin sunduğu geniş görüş açısından gerçekten yararlanmanızı sağlar. Tersine, mevcut mobilya düzenini değiştirmeden köşeye şömine eklemek, alev görünümünü bir kenara itebilir ve tipin asıl avantajını ortadan kaldırır.
 
-## 3. Çift Taraflı Tip
+### 3. Çift Taraflı Tip
 
 **Kimin evinde parlar:** Salon ile yemek odası gibi iki mekânı tek ısı kaynağıyla ve görsel olarak birbirine bağlamak isteyenler için biçilmiş kaftandır. Açık plan evlerde şömineyi mimari bir detaya dönüştürür; iki yönden aynı alev görünümü güçlü bir derinlik hissi yaratır.
 
@@ -90,7 +92,7 @@ Köşe tipini seçiyorsanız oturma grubunun konumlanmasını şömineden önce 
 
 İki mekândan eş zamanlı yararlanmak bu tipin en somut avantajıdır; ancak şömineyi gören her iki tarafın da ısınma ve görsel dengesini birlikte kurgulamak gerekir. Bir taraf ön cephe gibi tasarlanırken diğeri ikincil kalmak zorunda değildir; simetrik bir yaklaşımla her iki oda da şöminenin odak gücünden eşit pay alabilir. Bunun için iki mekânın mobilya düzenini tek proje içinde değerlendirin.
 
-## 4. Rustik Kaplamalı Tip
+### 4. Rustik Kaplamalı Tip
 
 **Kimin evinde parlar:** Doğal taş veya kaba dokulu yüzeylerle kır evi ya da doğa temalı bir atmosfer isteyen evler için güçlü bir seçenek. Bahçe evleri, yazlıklar veya genel mobilya dili ahşap ve doğal malzemeye dayanan iç mekânlarla bütünleşir; şömine bir cihaz olmaktan çıkıp evin mimari karakterinin parçası haline gelir.
 
@@ -98,7 +100,7 @@ Köşe tipini seçiyorsanız oturma grubunun konumlanmasını şömineden önce 
 
 **Seçmeden önce sorulacak soru:** Odamın genel dokusu ve malzeme paleti bu kaplamayı taşır mı?
 
-## 5. Klasik veya Dömi Klasik Kaplamalı Tip
+### 5. Klasik veya Dömi Klasik Kaplamalı Tip
 
 **Kimin evinde parlar:** Şömineyi salonun görsel merkezi yapmak isteyen, geleneksel veya sıcak dekor tercih eden evlerde bu kaplama güçlü bir kimlik yaratır. Masif ahşap, oyma detaylar ya da varak işçiliği şömineyi mobilya kalitesinde bir mimari öğeye dönüştürür. Dömi klasik, tam klasiğin daha sade ve sakin yorumunu isteyenler için orta yol sunar.
 
@@ -108,7 +110,7 @@ Köşe tipini seçiyorsanız oturma grubunun konumlanmasını şömineden önce 
 
 Klasik kaplamanın ağırlığından çekiniyorsanız dömi klasik seçeneği daha az risk taşır. Oyma ve varak detaylarını azaltan, çizgileri sadeleştiren dömi klasik; geleneksel sıcaklığı korurken modern bir salonla da daha kolay diyalog kurabilir. Hangi versiyonun odanıza uygun düşeceğini belirlemek için mevcut mobilyalarınızın malzeme ve renk paletini referans alın.
 
-## 6. L Tipi
+### 6. L Tipi
 
 **Kimin evinde parlar:** Geniş köşe duvarına sahip büyük salonlarda, köşe tipinden daha büyük bir cephe görünümü isteyen projeler için uygundur. İki yönden geniş alev görünümü sunar; tavan yüksekliği fazla olan salonlarda hem ısıtma hem estetik açıdan dengeli bir ağırlık kurar.
 
@@ -116,7 +118,7 @@ Klasik kaplamanın ağırlığından çekiniyorsanız dömi klasik seçeneği da
 
 **Seçmeden önce sorulacak soru:** Köşe duvarım ve salonumun metrajı bu tipin cephe genişliğini gerçekten kaldırır mı?
 
-## 7. U Tipi
+### 7. U Tipi
 
 **Kimin evinde parlar:** Şömineyi odanın tam merkezine taşımak isteyen, birden fazla oturma grubundan aynı anda alev görünümü sağlamak isteyen büyük ve açık planlı salonlar için doğru seçenektir. Üç yönlü görünürlüğüyle klasik duvar bağımlılığından tamamen ayrışır; mekânı bölmeden görsel bir merkez yaratır.
 
@@ -132,19 +134,19 @@ U tipini ciddiye alıyorsanız mekânınızın sadece metrajını değil, tavan 
 
 Aşağıdaki soruları sırayla yanıtlayın; her yanıt sizi bir sonraki adıma taşır.
 
-**1. Salonunuzda tek düz bir duvar mı var, yoksa köşe mi kullanmak istiyorsunuz?**
+### 1. Salonunuzda tek düz bir duvar mı var, yoksa köşe mi kullanmak istiyorsunuz?
 Düz duvar → Tek yüzlü modern tip veya kaplama seçimine göre klasik/rustik.
 Köşe → Köşe tipi veya L tipi (köşe alanı büyükse).
 
-**2. İki ayrı mekânı tek kaynakla ısıtmak ya da görsel olarak bağlamak istiyor musunuz?**
+### 2. İki ayrı mekânı tek kaynakla ısıtmak ya da görsel olarak bağlamak istiyor musunuz?
 Evet → Çift taraflı veya U tipi (mekân genişse).
 Hayır → Yukarıdaki tek mekân seçeneklerinde kalın.
 
-**3. Salonunuzun metrajı ve tavan yüksekliği geniş mi?**
+### 3. Salonunuzun metrajı ve tavan yüksekliği geniş mi?
 Geniş → L tipi, U tipi veya çift taraflı tipe geçiş anlamlı.
 Orta/dar → Tek yüzlü modern veya köşe tipi daha güvenli.
 
-**4. Dekor diliniz ne?**
+### 4. Dekor diliniz ne?
 Modern/minimal → Kaplama tercihi sade tutulmalı.
 Geleneksel/sıcak → Klasik veya dömi klasik kaplama değerlendirilebilir.
 Doğal/kır evi → Rustik kaplama güçlü bir uyum sağlar.

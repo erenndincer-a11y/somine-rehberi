@@ -60,7 +60,9 @@ Her seçeneği aşağıdaki dört ölçüte göre ele aldık. Fiyat listesi haz�
 
 Yanar Şömine uygulama yapan şömine markası olarak standart boyutlar yerine ücretsiz keşifle mekânınızın gerçek ölçülerini alır; bu nedenle aşağıdaki seçeneklerin tamamında boyut, evinize göre belirlenebilir bir değişken olarak kalır.
 
-## 1. Gömme (Ankastre) Elektrikli Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Gömme (Ankastre) Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Net bir duvar yüzeyiniz var, mobilyadan bağımsız sade bir görünüm istiyorsunuz ve salonunuz modern ya da minimal bir çizgide.
 
@@ -72,7 +74,7 @@ Yanar Şömine uygulama yapan şömine markası olarak standart boyutlar yerine 
 
 Gömme modeli özellikle televizyon ünitesiyle aynı duvarda planlıyorsanız, çerçeve genişliğini ve çevre kaplama malzemesini de bu aşamada belirleyin. Boyasız sıva, mermer veya ahşap kaplama; hepsi niş etrafında farklı bir his yaratır. Yanar Şömine uygulama yapan şömine markası bu çevre kaplamasını da üniteyle birlikte tasarlayabildiğinden, nişin çevresinde "yamama" izlenimi kalmaz.
 
-## 2. Duvara Monte Elektrikli Şömine
+### 2. Duvara Monte Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Küçük metrekareli bir salonum var ya da kiracıyım, yapısal değişiklik yapmak istemiyorum.
 
@@ -84,7 +86,7 @@ Duvar yüzeyine doğrudan asılır, niş veya hazırlık gerektirmez. Stüdyo da
 
 Duvara monte modelde alev kaseti genellikle ince profilli bir çerçeveyle sunulur; bu yüzden duvarın arka planı görsel ağırlık taşımalıdır. Şömineyi asacağınız alanın arkasını boyayla, duvar kağıdıyla veya ahşap lambriyle desteklemek, montajın "yüzdüğü" hissini ortadan kaldırır. Küçük bir müdahaleyle büyük bir görsel fark yaratılan seçenek budur.
 
-## 3. Köşe Tipi Elektrikli Şömine
+### 3. Köşe Tipi Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Salonumun bir köşesi hep boş kalıyor, L biçimli veya dar bir planım var.
 
@@ -96,7 +98,7 @@ Köşe şömine, genellikle atıl kalan köşe alanını işlevsel bir odak nokt
 
 Köşe şömine seçiyorsanız mobilya yerleşimini de buna göre gözden geçirin. Koltuk grubunu köşe şömineden 30–40 cm uzakta ve hafif ona dönük konumlandırmak, şömineyi seyir açısına doğal olarak dahil eder. Bu yerleşim planı keşif öncesinde kâğıt üzerinde çizilirse, uzman yerinde ölçü alırken sizinle birlikte değerlendirebilir.
 
-## 4. Ahşap Küpeşteli Konsol Tipi Elektrikli Şömine
+### 4. Ahşap Küpeşteli Konsol Tipi Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Şöminenin üzerini de kullanmak istiyorum — dekoratif obje koymak, fotoğraf çerçevelemek gibi.
 
@@ -106,7 +108,7 @@ Bu modelde ünite üstü ahşap bir küpeşteyle tamamlanır; hem ısıtma gör�
 
 **Seçmeden önce sorun:** Mevcut mobilyalarımın rengi ve malzemesiyle küpeşte tonu uyuşuyor mu?
 
-## 5. Doğal Taş veya Traverten Kaplamalı Çerçeveli Elektrikli Şömine
+### 5. Doğal Taş veya Traverten Kaplamalı Çerçeveli Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Salonumda taş, ahşap veya toprak tonları hâkim; klasik ya da rustik bir dekorasyon anlayışım var.
 
@@ -120,7 +122,7 @@ Traverten ve doğal taş karışımı bir çerçeve, şömineye salt ısıtma ci
 
 Doğal taş ve traverten kombinasyonu her kesimde farklı renk tonları içerdiğinden, aynı modelin iki ayrı üretimi bile birbirinden hafifçe farklı görünebilir. Bu, kütlesel ve el yapımı malzemelerin doğasında var; dezavantaj değil, her şömineyi özgün kılan bir özellik. Salonunuzda başka taş veya seramik yüzeyler varsa, kaplama rengini bunlarla uyumlu seçmek için keşif aşamasında numune görmek faydalı olur.
 
-## 6. Pres Tuğla Kaplamalı Niş Tasarımlı Elektrikli Şömine
+### 6. Pres Tuğla Kaplamalı Niş Tasarımlı Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Sade ve düz duvarlı salonuma karakterli bir odak noktası eklemek istiyorum, dokulu yüzeylerden hoşlanıyorum.
 
@@ -130,7 +132,7 @@ Pres tuğla, düz sıvalı duvarlara kıyasla belirgin bir doku ve sıcaklık ka
 
 **Seçmeden önce sorun:** Duvarda niş açmak için yeterli kalınlık mevcut mu?
 
-## 7. Çift Taraflı Elektrikli Şömine
+### 7. Çift Taraflı Elektrikli Şömine
 
 **Şöyle bir evin varsa:** Açık plan bir evim var; mutfak ile salon arasında ya da iki oturma bölgesi arasında görsel bir geçiş sağlamak istiyorum.
 
@@ -148,21 +150,21 @@ Pres tuğla, düz sıvalı duvarlara kıyasla belirgin bir doku ve sıcaklık ka
 
 Aşağıdaki soruları sırayla yanıtlayın; cevabınız hangi seçenekleri elediğinizi gösterecek.
 
-**1. Duvar değişikliği yapabilir misiniz?**
+### 1. Duvar değişikliği yapabilir misiniz?
 Hayır → Duvara monte (Seçenek 2) veya ahşap küpeşteli konsol (Seçenek 4) yönünde gidin.
 Evet → Devam edin.
 
-**2. Salonunuzun planı nasıl?**
+### 2. Salonunuzun planı nasıl?
 Dikdörtgen, net bir ana duvarı var → Gömme (1), pres tuğla niş (6) veya doğal taş kaplamalı (5) düşünün.
 Köşeli veya L biçimli → Köşe tipi (3) önce değerlendirin.
 Açık plan, iki bölge arasında → Çift taraflı (7) biçilmiş kaftan.
 
-**3. Dekorasyon tarzınız ne?**
+### 3. Dekorasyon tarzınız ne?
 Modern, minimal → Gömme (1) veya duvara monte (2).
 Klasik, rustik, doğal malzeme ağırlıklı → Doğal taş kaplamalı (5) veya pres tuğla niş (6).
 Karışık, mobilyaya yakın bir duruş arıyor → Ahşap küpeşteli konsol (4).
 
-**4. Şömineyi yalnızca görsel mi, işlevsel raf olarak da mı kullanacaksınız?**
+### 4. Şömineyi yalnızca görsel mi, işlevsel raf olarak da mı kullanacaksınız?
 Yalnızca görsel → Gömme veya duvar monte yeterli.
 Üzerine bir şeyler koymak istiyorum → Ahşap küpeşteli konsol (4).
 

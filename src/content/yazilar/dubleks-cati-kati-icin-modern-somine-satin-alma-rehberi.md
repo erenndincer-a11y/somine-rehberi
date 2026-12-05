@@ -157,25 +157,25 @@ Bu model, renk paletini ısıcak tutmak isteyen ve ağır ya da koyu malzemeden 
 
 Bu kontrol listesi yalnızca dubleks ve çatı katı projelerine özgüdür. Modeli seçmeden önce her maddeyi fiziksel olarak doğrulayın.
 
-**Mekân ve yapı:**
+### Mekân ve yapı
 - Zemin kat oturma alanı tavan yüksekliği ölçüldü mü?
 - Merdiven boşluğunun konumu ve şömine duvarıyla ilişkisi planlandı mı?
 - Şömine yerleştirilecek duvarın taşıyıcı olup olmadığı kontrol edildi mi?
 - Zemin yük kapasitesi ağır taş kaplamalı şömine için yeterli mi?
 
-**Baca ve teknik:**
+### Baca ve teknik
 - Baca güzergâhı çatıya kadar planlandı mı? Olası engeller (yalıtım katmanları, çatı örtüsü) değerlendirildi mi?
 - Çatıdan baca çıkış yüksekliği yasal minimumları karşılıyor mu?
 - Elektrikli model seçilecekse yakın çevrede uygun elektrik altyapısı var mı?
 - Çift taraflı hazne düşünülüyorsa her iki yönden havalandırma ve yangın güvenliği planlandı mı?
 
-**Tasarım ve oran:**
+### Tasarım ve oran
 - Hazne uzunluğu tavan yüksekliğiyle orantılı mı?
 - Şömine üst gövdesi duvara uzanacak mı, uzanacaksa hangi malzeme kullanılacak?
 - Merdiven boşluğundan görünüm açısı kontrol edildi mi?
 - Üst kattaki ısı yayılımını dengelemek için ek bir sistem gerekiyor mu?
 
-**Proje süreci:**
+### Proje süreci
 - Yerinde ölçüm ve keşif yapıldı mı?
 - Ürün özel ölçüye göre teklif aldınız mı?
 - Montaj aynı firma tarafından mı yapılacak?

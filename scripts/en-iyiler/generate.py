@@ -19,6 +19,13 @@ import re
 import sys
 from pathlib import Path
 
+# Başlık hiyerarşisi (H2/H3) — scripts/baslik_duzen.py; yazı dosyaya yazılmadan önce uygulanır
+import importlib.util as _ilu, pathlib as _pl
+_bs = _ilu.spec_from_file_location("baslik_duzen", _pl.Path(__file__).resolve().parent.parent / "baslik_duzen.py")
+_bd = _ilu.module_from_spec(_bs); _bs.loader.exec_module(_bd)
+def _baslik(text): return _bd.duzenle_md(text)[0]
+
+
 HERE = Path(__file__).resolve().parent
 
 
@@ -217,7 +224,7 @@ def write_site_post(slug, meta, body, cover_img, src, ai=False):
     note = ("*Bu listedeki ürün örnekleri Yanar Şömine kataloğundan seçilmiştir"
             + ("; kapak görseli yapay zekâ ile üretilmiştir.*" if ai else "; kapakta Yanar Şömine ürün fotoğrafları kullanılmıştır.*"))
     POSTS.mkdir(parents=True, exist_ok=True)
-    (POSTS / f"{slug}.md").write_text("\n".join(fm) + body.strip() + tail + "\n" + note + "\n", encoding="utf-8")
+    (POSTS / f"{slug}.md").write_text(_baslik("\n".join(fm) + body.strip() + tail + "\n" + note + "\n"), encoding="utf-8")
 
 
 def main():

@@ -66,7 +66,9 @@ Her şömine tipini dört temel soruyla süzdük:
 
 Bir seçenek bu sorulardan birinde güçlüyse onu o profile öneriyoruz; sizi zorlayacağı koşulları da gizlemiyoruz.
 
-## 1. Rustik Taş Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Rustik Taş Şömine
 
 Dağ evinin ya da bağ evinin karakterine en doğrudan uyum sağlayan tip budur.
 
@@ -82,7 +84,7 @@ Yanar Şömine kataloğundan [YS-223](https://www.yanarsomine.com.tr/urun/ys-223
 
 Rustik şöminelerde hazne seçimi de önemli bir karar noktasıdır. Odunlu hazne tercih edilirse baca bağlantısı gerekir; elektrikli hazneyle kombinlenen modeller ise farklı bir altyapı planı gerektirir. Hangi haznede karar kıldığınızı keşiften önce netleştirin; bu tercih hem ölçülendirmeyi hem de yerleşim planını etkiler. Yanar Şömine uygulama yapan şömine markası her iki hazne seçeneğini de rustik çerçeveyle üretiyor.
 
-## 2. Alt Odunluklu Şömine
+### 2. Alt Odunluklu Şömine
 
 Şöminenin hemen altında ya da yanında entegre bir odun deposu bulunan bu tip, düzenli odun kullanan evlerde günlük kullanımı kolaylaştırır.
 
@@ -96,7 +98,7 @@ Odunu ayrı bir kömürlükte ya da bahçede tutup her seferinde taşımak yerin
 
 Bu tipin bir diğer avantajı görsel düzendir. Odun yığınının zemine dağılması yerine niş içinde belirli bir düzende durması, şöminenin çevresini her zaman toparlanmış gösterir. Dekoratif amaçlı birkaç kütük de bu nişte sergilenebilir; böylece şömine yalnızca yakıt deposu değil, mekânın bir tasarım detayı haline gelir.
 
-## 3. Ahşap Detaylı Niş Oturaklı Şömine
+### 3. Ahşap Detaylı Niş Oturaklı Şömine
 
 Şömineyi sadece ısıtma aracı olarak değil, oturma alanının bir parçası olarak kurmak isteyenler bu tipe bakmalı.
 
@@ -112,7 +114,7 @@ Yan oturaklar, oturma köşesini şöminenin etrafında şekillendirir; niş ala
 
 Yan oturakların yüksekliği ve derinliği de kullanım konforunu doğrudan etkiler. Oturmak için çok yüksek ya da dar bir yüzey zamanla kullanılmaz hale gelir. Ölçülendirme sırasında bu detayı açıkça paylaşın; Yanar Şömine uygulama yapan şömine markasında bu tür kullanım tercihleri tasarım aşamasında mekânın planına göre özelleştiriliyor.
 
-## 4. Klasik Mermer Çerçeveli Şömine
+### 4. Klasik Mermer Çerçeveli Şömine
 
 Geniş haznesi ve gösterişli çerçevesiyle salonun odak noktası olmak üzere tasarlanan bu tip, belirli bir mekân büyüklüğü gerektirir.
 
@@ -128,7 +130,7 @@ White mermer, emprador ya da farklı taş kombinasyonlarıyla üretilen çerçev
 
 Mermer seçimi de bu tip için ayrı bir karar gerektiriyor. Açık renkli mermerler (beyaz, krem tonları) gün ışığı alan geniş salonlarda ferah bir görünüm yaratırken, koyu damarlı ya da emperyal tonlar akşam aydınlatmasında daha belirgin bir karakter kazanır. Evin genel renk paletini ve aydınlatma düzenini göz önünde bulundurarak mermer tonunu keşif aşamasında görsellerle tartışın.
 
-## 5. L Tipi Köşe Şömine
+### 5. L Tipi Köşe Şömine
 
 Salonun bir köşesine yerleşen bu tip, metrekare sınırlı yazlıklarda yer kaybetmeden şömine kullanımı sağlar.
 
@@ -142,7 +144,7 @@ Köşe konumu duvar önü seçeneklere kıyasla oturma grubunu ve geçiş yollar
 
 Köşe şömineler, hem L tipi hem de daha simetrik köşe yerleşimleriyle üretilebilir. L tipi yerleşim, köşenin bir kenarını daha fazla kullanarak şöminenin derinliğini artırır; bu da haznede daha fazla alan anlamına gelir. Küçük oda için büyük hazne dengesini doğru kurmak önemlidir; mekânın oturma düzeniyle birlikte değerlendirin.
 
-## 6. Barbekülü Dış Mekân Şöminesi
+### 6. Barbekülü Dış Mekân Şöminesi
 
 Bahçeli yazlıklarda iç mekândan bağımsız, dışarıda ayrı bir kullanım alanı açmak isteyenler bu seçeneği ayrı değerlendirmeli.
 
@@ -154,7 +156,7 @@ Dış mekân şömineleri, evin içindeki şömineyle aynı taş ya da tuğla ma
 
 **Seçmeden önce sorun:** "Bahçemi aktif kullanım alanı olarak planlıyor muyum, yoksa yalnızca iç mekân için mi şömine istiyorum?"
 
-## 7. Elektrikli Şömine
+### 7. Elektrikli Şömine
 
 Baca altyapısı olmayan ya da yılın yalnızca birkaç haftası kullanılan dağ evleri için en pratik başlangıç noktası budur.
 
@@ -170,15 +172,15 @@ Baca gerektirmeyen elektrikli modeller, yapı değişikliği yapmadan kuruluma o
 
 Seçenek listesine girmeden önce şu üç soruya cevap verin; cevaplar sizi doğru tipe yönlendirir.
 
-**1. Bacam var mı?**
+### 1. Bacam var mı?
 Yoksa ve kurulamıyorsa → Elektrikli şömine ile başlayın.
 Varsa ya da kurulabiliyorsa → Sonraki soruya geçin.
 
-**2. Salonum ne kadar büyük?**
+### 2. Salonum ne kadar büyük?
 Küçük veya orta ölçekliyse → Köşe şömine veya ahşap detaylı niş oturaklı model.
 Geniş ve yüksek tavanlıysa → Klasik mermer çerçeveli ya da rustik taş şömine.
 
-**3. Evi ne sıklıkla kullanıyorum?**
+### 3. Evi ne sıklıkla kullanıyorum?
 Yoğun ve uzun süreli → Rustik taş veya alt odunluklu model; dayanıklılık ve pratiklik öne çıkar.
 Seyrek ve kısa süreli → Elektrikli ya da kurulumu daha az ön koşul gerektiren bir tip.
 

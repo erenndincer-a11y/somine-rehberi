@@ -66,7 +66,9 @@ Seçenekleri değerlendirirken şu ölçütlere baktık:
 
 Yanar Şömine uygulama yapan şömine markasında hiçbir model standart ölçüde üretilmez; bu yüzden aşağıdaki karşılaştırma somut fiyat veya boyut rakamı içermiyor. Her seçenek için "bu mekâna uyan mantık" anlatılıyor; nihai ölçü ve tasarım yerinde keşifle şekilleniyor.
 
-## 1. Dar Alana Kompakt Çözüm: Dikey Gövdeli Set Üstü Tip
+## Öne Çıkan Seçenekler
+
+### 1. Dar Alana Kompakt Çözüm: Dikey Gövdeli Set Üstü Tip
 
 Terası küçük ama hem şömine hem barbekü istiyorsan bu tip doğrudan seninle konuşuyor.
 
@@ -82,7 +84,7 @@ Yanar Şömine uygulama yapan şömine markasının [YS-260](https://www.yanarso
 
 Rustik tuğla kaplama gibi malzeme tercihleri, bu tipin küçük bir terasta bile davetkâr ve sıcak bir atmosfer kurmasına yardımcı olur. Kaplama rengini ve dokusunu mekânın genel tonuna göre seçmek, kompakt boyuta rağmen şömineyi görsel bir odak noktasına dönüştürebilir.
 
-## 2. Sosyal Kullanımın Merkezi: Oturma Entegreli Ada Tipi
+### 2. Sosyal Kullanımın Merkezi: Oturma Entegreli Ada Tipi
 
 Terasın geniş ve hafta sonları hep misafir ağırlıyorsan ada tip ciddi bir seçenek.
 
@@ -98,7 +100,7 @@ Terasın geniş ve hafta sonları hep misafir ağırlıyorsan ada tip ciddi bir 
 
 Uzun akşam toplantılarında yan oturma bölümlerinin konumu kritik olabilir; ateşe çok yakın oturma hem konforu düşürür hem hasar riskini artırır. Montaj öncesinde oturma uzaklığını ve yön tercihini üreticiyle birlikte planla.
 
-## 3. Dört Mevsim Kullanım: Kış Bahçesi Tipi
+### 3. Dört Mevsim Kullanım: Kış Bahçesi Tipi
 
 Kapalı veya yarı kapalı kış bahçen varsa ve yılın her döneminde dışarıda vakit geçirmek istiyorsan bu tip senin için.
 
@@ -112,7 +114,7 @@ Kış bahçesi modelleri iç mekân estetiğine uyumlu mermer gövde ve patlatma
 
 Kış bahçesi modellerinde mermer kaplama iç mekân estetiğine uyum sağlarken cam yüzeylerle kurulacak ışık ve yansıma ilişkisi de göz önünde bulundurulmalı. Gündüz ışığında taşın renk tonu ve akşam alevinin cam üzerindeki yansıması mekânın genel atmosferini doğrudan şekillendirir. Yanar Şömine uygulama yapan şömine markası bu detayları keşif aşamasında birlikte değerlendiriyor.
 
-## 4. Görsel Etki Öncelikli: Duvarla Bütünleşik Gömme Tip
+### 4. Görsel Etki Öncelikli: Duvarla Bütünleşik Gömme Tip
 
 Şömineyi işlevsel bir unsur değil, mekânın görsel odağı olarak düşünüyorsan gömme tip tam buraya giriyor.
 
@@ -124,7 +126,7 @@ Limra taşı, granit veya farklı doğal taş kombinasyonlarıyla üretilen bu t
 
 **Seçmeden önce sor:** Duvarım bu gömme yapıya izin veriyor mu ve kurulum öncesi statik hesap gerekiyor mu?
 
-## 5. Klasik Çizgi, Uzun Ömür: Traverten ve Ahşap Küpeşteli Tip
+### 5. Klasik Çizgi, Uzun Ömür: Traverten ve Ahşap Küpeşteli Tip
 
 Klasik formların zamanla daha az yıprandığına inanıyorsan bu tip hem konutlarda hem iş yeri açık alanlarında güvenli bir tercih.
 
@@ -138,7 +140,7 @@ Traverten mermer ağız çerçevesi, ahşap küpeşte ve kültür taşı kaplama
 
 Traverten, gözenekli yapısı nedeniyle yoğun nem ve don etkisine maruz kalan bölgelerde yılda en az bir kez koruyucu uygulama gerektirebilir. Bu bakımı atlamak taşın dokusunda zaman içinde kırılma ve renk bozulmasına neden olabilir; uzun ömür istiyorsan bakım planını baştan yap.
 
-## 6. Pratik Depolama Entegreli: Alt Odunluklu Tip
+### 6. Pratik Depolama Entegreli: Alt Odunluklu Tip
 
 Kışın her hafta düzenli yakıyorsan ve her seferinde odunu dışarıdan taşımaktan bıktıysan bu tipin düşündüğünden fazla değeri var.
 
@@ -152,7 +154,7 @@ Kışın her hafta düzenli yakıyorsan ve her seferinde odunu dışarıdan taş
 
 Odunluk bölümünün düzenli boşaltılması ve temiz tutulması yalnızca estetik için değil, nem ve zararlı birikimini önlemek açısından da önemlidir. Kaplama malzemesi olarak siyah boya seçilen modellerde yüzeyin yılda bir gözden geçirilmesi renk ve koruma sürekliliğini sağlar.
 
-## 7. İkili Kullanım Alanı: Ortak Teras veya Paylaşımlı Bahçe Tipi
+### 7. İkili Kullanım Alanı: Ortak Teras veya Paylaşımlı Bahçe Tipi
 
 Birden fazla daire veya konutun kullandığı ortak bahçe ya da teras alanlarında standart ev modelleri yetersiz kalabilir.
 
@@ -170,23 +172,23 @@ Yanar Şömine uygulama yapan şömine markasında bu tip projeler tamamen mekâ
 
 Modele karar vermeden önce bu soruları sırayla yanıtla:
 
-**1. Mekânın ne kadar büyük?**
+### 1. Mekânın ne kadar büyük?
 Küçük veya orta teras → Dikey set üstü tip ile başla.
 Geniş bahçe veya teras → Ada tipi veya ortak alan tipi seçeneklerini değerlendir.
 
-**2. Mekân kapalı mı, açık mı?**
+### 2. Mekân kapalı mı, açık mı?
 Kapalı kış bahçesi → Önce havalandırma ve baca durumunu netleştir, ardından kış bahçesi tipine bak.
 Açık dış mekân → Hemen her tip uygulanabilir; önceliğin işlev mi yoksa estetik mi olduğuna karar ver.
 
-**3. Şömineyi ne sıklıkla kullanacaksın?**
+### 3. Şömineyi ne sıklıkla kullanacaksın?
 Haftalık düzenli yakım → Alt odunluklu tipin pratikliğini göz ardı etme.
 Ara sıra sosyal kullanım → Ada tipi veya klasik küpeşteli tip daha uygun olabilir.
 
-**4. Birincil önceliğin ne?**
+### 4. Birincil önceliğin ne?
 Pişirme ağır basıyorsa → Geniş hazne ve barbekü yüzeyi olan tiplere bak.
 Dekorasyon ağır basıyorsa → Gömme tip veya klasik traverten-ahşap kombinasyonu değer.
 
-**5. Kurulum ne kadar karmaşık olabilir?**
+### 5. Kurulum ne kadar karmaşık olabilir?
 Baca altyapısı hazırsa ve mekân açıksa → Neredeyse her tip uygulanabilir, tercih edeceğin tipin montaj yükü görece düşer.
 Baca yoksa veya kapalı alandaysan → Yapısal müdahale daha fazla olacak; bu maliyeti ve süreci baştan hesaba kat.
 Zemin asma veya balkonsa → Statik kapasite her tipten önce netleştirilmesi gereken konu; özellikle ada tipi ve alt odunluklu tiplerde zemin yükü kritik.

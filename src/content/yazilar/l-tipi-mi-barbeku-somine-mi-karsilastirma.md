@@ -169,13 +169,13 @@ Bir diğer pratik nokta: şömine kurulumunun ardından iç mekânda yapılması
 
 Buraya kadar okuduysanız büyük olasılıkla hangi tipe yakın durduğunuzu seziyorsunuzdur. Senaryoları kısaca özetleyelim.
 
-**L tipi modern şömine seçin eğer:**
+### L tipi modern şömine seçin eğer
 - Mekânınız oturma odası ya da salonsa ve önceliğiniz mimari etki ile ısıtmaysa,
 - Evinizin üslubu geometrik, mineral yüzeyli ve sade bir çizgi taşıyorsa,
 - Şömineyi pişirme için değil atmosfer ve ısı için kullanacaksanız,
 - Köşe kullanımını değerlendirmek istiyorsanız.
 
-**Barbekü şömine seçin eğer:**
+### Barbekü şömine seçin eğer
 - Mekânınız mutfak-yemek bölgesiyle bütünleşik ya da çok işlevli bir hacimse,
 - Ateş üzerinde pişirme sizin için düzenli bir alışkanlıksa,
 - İki ayrı yapı yerine tek bileşik gövde istiyorsanız,

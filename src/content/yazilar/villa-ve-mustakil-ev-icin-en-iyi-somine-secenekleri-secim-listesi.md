@@ -68,7 +68,9 @@ Sıralamayı yaparken tek bir kriter kullanmadık. Şu dört soruya birlikte bak
 
 Bu sorulara net cevabınız varsa aşağıdaki listede kendi profilinizi hızlıca bulursunuz. Her seçenekte kimin evinde parladığını, nerede güçlük çıkardığını ve seçim öncesinde kendinize sormanız gereken kritik soruyu açıkladık.
 
-## 1. Klasik El Oyması Taş Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Klasik El Oyması Taş Şömine
 
 **Şöyle bir eviniz varsa:** Yüksek tavanlı, geniş salonlu, köklü bir mimari dili olan klasik ya da geleneksel villa.
 
@@ -80,7 +82,7 @@ Limra taşı veya mermer üzerine işlenen el oyması detaylar bu şömineleri s
 
 El oyması şömineler tamamen elle işlendiğinden aynı tasarımın iki özdeş örneği olmaz; bu özgünlük zamanla değer kazanan bir unsurdur. Kullanılacak taşın rengi ve dokusu bile salonun aydınlatma rengiyle birlikte düşünülmeli; beyaz mermer soğuk ışıkta farklı, sıcak ışıkta farklı bir his verir. Yanar Şömine uygulama yapan şömine markasında bu kategoride malzeme seçimi keşif aşamasında birlikte kararlaştırılır.
 
-## 2. U Tipi Modern Şömine
+### 2. U Tipi Modern Şömine
 
 **Şöyle bir eviniz varsa:** Geniş, açık planlı salon; oturma grubunu salonun ortasında ya da belirgin bir odak noktasında konumlandırmak isteyen modern villa.
 
@@ -92,7 +94,7 @@ Haznenin üç yönü açık olduğundan alev farklı açılardan görünür; bu,
 
 U tipi modern şöminede oturma grubunun üç yönden konumlanabilmesi, misafirli ortamlarda sohbet düzenini de etkiler; şömine merkeze alındığında oturma düzeni kendiliğinden oluşur. Büyük salonlarda ısı dağılımı da daha belirgin hissedilir. Tasarım aşamasında odunluk, depolama bölmesi veya yan konsol gibi işlevsel eklentilerin önceden planlanması hem görsel bütünlüğü hem kullanım kolaylığını artırır.
 
-## 3. L Tipi Köşe Şömine
+### 3. L Tipi Köşe Şömine
 
 **Şöyle bir eviniz varsa:** Köşeli salon planı ya da mobilya düzenini mümkün olduğunca serbest tutmak isteyen, duvarı tamamen şömineden bağımsız kullanmayı tercih eden müstakil ev.
 
@@ -102,7 +104,7 @@ Köşeye oturtulan hazne iki yönden alev sunar; duvarı boşaltır, salonun ger
 
 **Seçmeden önce sorun:** Şöminenin konumlandırılacağı köşenin geometrisi — duvar açısı, baca bağlantısı — köşe tipi bir haznelere uygun mu?
 
-## 4. Çift Taraflı Şömine
+### 4. Çift Taraflı Şömine
 
 **Şöyle bir eviniz varsa:** Salon ile yemek odası, salon ile kapalı teras veya iki ayrı oturma alanı gibi birden fazla yaşam birimini içeren villa planı.
 
@@ -114,7 +116,7 @@ Tek şömine iki mekânı aynı anda ısıtır ve her iki taraftan alev görün�
 
 Çift taraflı şöminelerde baca ve hazne yerleşimi tek taraflı modellere göre daha fazla ön planlama gerektirir; iki mekânın duvar kalınlığı, zemin kotu ve baca bağlantısı eş zamanlı değerlendirilmelidir. Bu nedenle Yanar Şömine uygulama yapan şömine markasının çift taraflı kategorisinde keşif süreci diğer tiplere kıyasla biraz daha detaylı geçer.
 
-## 5. Dömi Klasik Şömine
+### 5. Dömi Klasik Şömine
 
 **Şöyle bir eviniz varsa:** Ne tam modern ne de tam klasik; yenilenmiş ama köklü bir mimari geçmişi olan, iki tarza birden alan villa ya da müstakil ev.
 
@@ -124,7 +126,7 @@ Sade hat üzerine sınırlı klasik detay — hafif bir kemer, seçili bir taş 
 
 **Seçmeden önce sorun:** Salonunuzun diğer malzeme ve renk seçimleri — döşeme, duvar kaplaması, mobilya — dömi klasik bir şöminenin oturacağı bir orta dil oluşturuyor mu?
 
-## 6. Modern Düz Hat Şömine
+### 6. Modern Düz Hat Şömine
 
 **Şöyle bir eviniz varsa:** Minimal ya da eklektik iç mekân; geniş değil ama iyi düşünülmüş, mobilya seçiminin ön plana çıktığı salon.
 
@@ -134,7 +136,7 @@ Temiz çizgiler, az yer kaplayan yapı, kaplama esnekliği — taş, mermer ya d
 
 **Seçmeden önce sorun:** Şöminenin yalın formu salonunuzun diğer yüzeyleriyle yeterince konuşuyor mu, yoksa mekânda kaybolacak mı?
 
-## 7. Barbekülü Dış Mekân Şöminesi
+### 7. Barbekülü Dış Mekân Şöminesi
 
 **Şöyle bir eviniz varsa:** Bahçe ya da teras kullanımı yoğun, dışarıda yemek yemeyi ve sosyal olmayı seven bir aile; müstakil ev veya villa.
 

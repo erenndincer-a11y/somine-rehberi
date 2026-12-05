@@ -161,10 +161,10 @@ Askı şöminenin [YS-245](https://www.yanarsomine.com.tr/urun/ys-245/) modeli g
 
 Şu ana kadar anlattıklarımızı somut senaryolara bağlayalım.
 
-**L tipi modern şömine seç eğer:**
+### L tipi modern şömine seç eğer
 Standart tavan yüksekliğinde bir dairede yaşıyorsan, duvara yaslanmış ve mekânla bütünleşik masif bir görünüm istiyorsan, birincil ısıtma işlevi bekliyorsan ya da granit, mermer ve doğal taş gibi malzemelerin dokusunu ön plana almak istiyorsan L tipi sana daha uygun. Mevcut baca hattın varsa kurulum süreci de daha öngörülebilir ilerler.
 
-**Askı şömine seç eğer:**
+### Askı şömine seç eğer
 Yüksek tavanlı, açık planlı bir mekânda yaşıyorsan, şöminenin mekânın mimarisiyle konuşan bir tasarım öğesi olmasını istiyorsan ve çevre mobilya düzenini buna göre kurgulamayı kabul ediyorsan askı şömine daha güçlü bir tercih olur. Isıtmadan çok atmosfer ve görsel etki bekliyorsan bu tip tam olarak bunun için tasarlanmıştır.
 
 Hâlâ kararsızsan bacayı ve tavan yüksekliğini not al, (0212) 884 13 49 numaralı hattan Yanar Şömine ile iletişime geç ve ücretsiz keşif randevusu al. Ekip mekânı yerinde görmeden net öneri veremiyor; sen de mekânı görmeden seçim yapmamalısın.

@@ -66,7 +66,9 @@ Dış mekân şöminesi, iç mekân şöminesiyle aynı mantıkla değerlendiril
 
 Yanar Şömine uygulama yapan şömine markası, her projeye ücretsiz yerinde keşifle başladığı için yukarıdaki ölçütlerin tamamını mekânda değerlendirme imkânı bulunuyor. Bu, özellikle baca güzergâhı ve malzeme seçimi gibi yerinde görülmeden netleştirilemeyen konularda ciddi bir fark yaratıyor.
 
-## 1. Barbekülü Kombine Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Barbekülü Kombine Şömine
 
 **Kimin evinde parlar:** Terasınız orta büyüklükte ya da dardır ve hem misafir ağırlayıp hem de mangal yapmak istiyorsunuzdur. İki ayrı yapı kurmaya yerin ya da bütçenizin yetmediği durumlarda tek gövdede iki işlev ciddi bir avantaj sağlar. Rustik tuğla ya da taş giydirmesiyle görsel olarak da bahçeye güçlü bir odak noktası katar.
 
@@ -78,7 +80,7 @@ Yanar Şömine kataloğundaki [YS-260](https://www.yanarsomine.com.tr/urun/ys-26
 
 Yanar Şömine uygulama yapan şömine markasının barbekü şömine kategorisinde her kombine yapı, terasın ölçüsüne ve kullanım yoğunluğuna göre ayrıca tasarlanıyor; dolayısıyla iki farklı projede aynı gövde boyutu ya da aynı barbekü kapasitesi olmayabiliyor. Bu esneklik, dar bir köşeye tam oturan bir çözüm elde etmeyi kolaylaştırıyor.
 
-## 2. Oturma Alanlı Taş ve Mermer Şömine
+### 2. Oturma Alanlı Taş ve Mermer Şömine
 
 **Kimin evinde parlar:** Geniş bir bahçeniz var ve şöminenin yalnızca ısıtma değil, sosyal bir toplanma noktası oluşturması da önemli. Şöminenin her iki yanına entegre oturak bölümleri, akşam saatlerinde bahçenin doğal merkezine dönüşür. Mermer ve patlatma taş kombinasyonu hem dış mekâna dayanıklı hem dekoratif bir görünüm verir.
 
@@ -88,7 +90,7 @@ Yanar Şömine uygulama yapan şömine markasının barbekü şömine kategorisi
 
 [YS-261](https://www.yanarsomine.com.tr/urun/ys-261/) modeli, her iki yanında oturak bölümü olan, bej ve emperador mermer karışım sütunlu merkezi şömine tasarımına iyi bir örnek.
 
-## 3. Köşe Tipi Şömine
+### 3. Köşe Tipi Şömine
 
 **Kimin evinde parlar:** Terasınız L biçiminde ya da köşede kullanılmayan ölü alanlar var. Duvarların birleştiği bu köşeleri değerlendirmek, hem geçiş alanlarını daraltmadan ısınma noktası oluşturmanızı sağlar hem de görsel bir odak yaratır. El oyması taş işçiliği tercih edildiğinde rustik bir karakter de kazandırır.
 
@@ -96,7 +98,7 @@ Yanar Şömine uygulama yapan şömine markasının barbekü şömine kategorisi
 
 **Seçmeden önce sorun:** Köşenin tam ölçüsünü ve baca çıkışının nereye gideceğini biliyor muyum?
 
-## 4. Bağımsız Taş Barbekü Yapısı
+### 4. Bağımsız Taş Barbekü Yapısı
 
 **Kimin evinde parlar:** Bahçede ısıtmadan çok pişirme ön plandaysa, ayrı bir şömine de kurmayı düşünüyorsanız ya da şöminenin kendisinden bağımsız bir pişirme köşesi istiyorsanız bu seçenek sade ve işlevsel bir çözüm sunar. Bazalt ve doğal taş malzeme dış hava koşullarına karşı uzun ömürlüdür; bahçenin farklı bir köşesine bağımsız konumlandırılabilir.
 
@@ -108,7 +110,7 @@ Yanar Şömine uygulama yapan şömine markasının barbekü kategorisinde yer a
 
 Pişirme işlevinin yoğun tutulacağı bahçelerde barbekü yapısının zemin bağlantısı ve çevre taşı da önceden planlanmalı. Sonradan eklenen döşeme ya da çevre taşı zaman zaman yapının görünümüyle uyumsuz kalabiliyor. Yanar Şömine uygulama yapan şömine markasının barbekü kategorisindeki [YB-101](https://www.yanarsomine.com.tr/urun/yb-101/) modeli bu bütünleşik planlamanın bir örneğini sunuyor.
 
-## 5. Askı Tipi Şömine
+### 5. Askı Tipi Şömine
 
 **Kimin evinde parlar:** Modern bir teras tasarımı varsa ve zeminde ek alan kaybetmek istemiyorsanız, tavandan sarkıtılan askı tipi şömine hem görsel hafiflik hem fonksiyon sunar. Minimal çizgileri seven, masif taş gövdelerden uzak durmak isteyen projeler için uygun bir seçenektir.
 
@@ -116,7 +118,7 @@ Pişirme işlevinin yoğun tutulacağı bahçelerde barbekü yapısının zemin 
 
 **Seçmeden önce sorun:** Tavan ya da çatı konstrüksiyonum bu montajı taşır mı, bunu bir uzman gözüyle teyit ettirdim mi?
 
-## 6. Kış Bahçesi İçin Mermer Şömine
+### 6. Kış Bahçesi İçin Mermer Şömine
 
 **Kimin evinde parlar:** Evinize bitişik, camekânla çevrili kapalı ya da yarı kapalı bir kış bahçeniz varsa bu seçenek dört mevsim çalışan pratik bir çözümdür. Mermer gövde ısıyı iyi tutar ve estetik açıdan mekânın odağına oturur; patlatma taş kaplama ise sıcak ama doğal bir doku verir.
 
@@ -128,7 +130,7 @@ Yanar Şömine uygulama yapan şömine markası, kış bahçesi projelerinde mek
 
 Kış bahçesi projelerinde şöminenin konumu belirlenirken cam cepheyle olan mesafe ve güneş alma yönü de göz önünde bulundurulmalı. Güneye bakan bir kış bahçesinde ısı yükü farklı dağılır; bu da hazne kapasitesi ve baca kesiti üzerinde doğrudan etkili olur. Yerinde keşif bu hesabı baştan doğru yapmayı sağlar.
 
-## 7. Doğalgazlı Dış Mekân Şöminesi
+### 7. Doğalgazlı Dış Mekân Şöminesi
 
 **Kimin evinde parlar:** Doğalgaz altyapısı mekâna uygun olan ve odun hazırlığıyla uğraşmak istemeyen kullanıcılar için pratik bir seçenektir. Sık kullanılan teraslarda her akşam odun taşıyıp yakmak yerine anında başlatılan bir alev, kullanımı kolaylaştırır. Depolama alanı kısıtlı olan bahçelerde de avantaj sağlar.
 
@@ -146,16 +148,16 @@ Bu yüzden listedeki seçenekleri bir çerçeve olarak kullanın; nihai kararı 
 
 Seçeneği belirlemeden önce şu dört soruyu sırayla yanıtla:
 
-**1. Mekânın büyüklüğü ve şekli ne?**
+### 1. Mekânın büyüklüğü ve şekli ne?
 Dar ve L biçimli terasta köşe tipi ya da barbekülü kombine öne çıkar. Geniş bahçede oturma alanlı taş yapı daha uygun olabilir. Ölçü almadan model tartışmaya başlama.
 
-**2. Önceliğin ısınma mı, pişirme mi, yoksa ikisi birden mi?**
+### 2. Önceliğin ısınma mı, pişirme mi, yoksa ikisi birden mi?
 Yalnızca pişirme istiyorsan bağımsız taş barbekü yeterli olabilir. İkisini birden istiyorsan kombine yapı ya da iki ayrı yapı planı gerekir.
 
-**3. Mekânın kapalılık derecesi ne?**
+### 3. Mekânın kapalılık derecesi ne?
 Kış bahçesi gibi kapalı ya da yarı kapalı alanlar mermer şömine için daha uygundur. Tam açık alanlarda malzeme seçimi daha dikkatli yapılmalıdır.
 
-**4. Altyapın hazır mı?**
+### 4. Altyapın hazır mı?
 Baca güzergâhı, doğalgaz hattı uygunluğu veya taşıyıcı yapı durumu — bunlar seçim sonrasına değil, seçim öncesine ait sorulardır.
 
 Bu dört soruya verdiğin yanıtlar seni büyük olasılıkla bir ya da en fazla iki seçeneğe götürecek. O noktada yerinde keşif, geriye kalan teknik detayları netleştirir. Mekânı ölçmeden ve baca durumunu netleştirmeden hangi tip olursa olsun model seçimine geçme.

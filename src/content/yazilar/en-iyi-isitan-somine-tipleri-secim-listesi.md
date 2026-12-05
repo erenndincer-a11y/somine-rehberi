@@ -66,7 +66,9 @@ Her şömine tipi şu dört başlıkta değerlendirildi:
 
 Bu ölçütler bir sıralama değil; elinizde ne varsa ona göre hangisinin öne çıktığını anlamanın çerçevesi. Yanar Şömine uygulama yapan şömine markasında her proje bu dört başlık üzerinden yerinde değerlendirilir; katalog bilgileri başlangıç noktasıdır, son karar keşifle netleşir.
 
-## 1. Kapalı Hazneli Modern Odunlu Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Kapalı Hazneli Modern Odunlu Şömine
 
 Geniş salonlarda ana ısıtma kaynağı arıyorsan bu tip, listede en güçlü performansı sunan seçenektir.
 
@@ -80,7 +82,7 @@ Yanar Şömine uygulama yapan şömine markasının modern serisi bu yapının i
 
 **Seçmeden önce sorulacak soru:** Bacam mevcut mu ve yetkili biri tarafından kontrol edildi mi?
 
-## 2. Klasik veya Dömi Klasik Kapalı Hazneli Şömine
+### 2. Klasik veya Dömi Klasik Kapalı Hazneli Şömine
 
 Isıtma performansı açısından modern kapalı hazneyle benzer seviyede, ama mekânda çok farklı bir karakter bırakır.
 
@@ -94,7 +96,7 @@ Bu kategoride ithal hazneler, sütun işlemeli ve profil detaylı mermer ya da k
 
 **Seçmeden önce sorulacak soru:** Şöminemin oda içindeki görsel ağırlığı mekânı tamamlıyor mu, baskılıyor mu?
 
-## 3. Doğalgazlı Şömine
+### 3. Doğalgazlı Şömine
 
 Günlük kullanımı kolay bir ısı kaynağı arıyorsan ve doğalgaz hattın varsa, bu seçeneği listeye erkenden al.
 
@@ -108,7 +110,7 @@ Yanar Şömine uygulama yapan şömine markasının doğalgazlı kategorisinde h
 
 **Seçmeden önce sorulacak soru:** Doğalgaz hattım bağlı mı ve tesisat kapasitesi ek yük kaldırır mı?
 
-## 4. L Tipi veya Köşe Şömine
+### 4. L Tipi veya Köşe Şömine
 
 Salonunun bir köşesini değerlendirmek istiyorsan ya da mobilya yerleşimini değiştirmeden şömine eklemek gerekiyorsa köşe tipi ilk bakılacak seçenektir.
 
@@ -120,7 +122,7 @@ Köşe yerleşimi odanın iki duvarına yakın konumda hem ısı hem de alev gö
 
 **Seçmeden önce sorulacak soru:** Köşe ile baca güzergâhı arasındaki mesafe ve açı kuruluma izin veriyor mu?
 
-## 5. Çift Taraflı Şömine
+### 5. Çift Taraflı Şömine
 
 İki ayrı odayı aynı anda ısıtmak ya da aralarındaki duvarı görsel olarak açmak istiyorsan çift taraflı şömine düşünmeye değer.
 
@@ -134,7 +136,7 @@ Yanar Şömine uygulama yapan şömine markasında çift taraflı modeller, iki 
 
 **Seçmeden önce sorulacak soru:** İki odanın ısıtma dengesi kabul edilebilir mi, yoksa odalardan biri yalnızca görsel katkıdan yararlanacak mı?
 
-## 6. Askı veya Serbest Duran Şömine
+### 6. Askı veya Serbest Duran Şömine
 
 Duvarla ilişkisi geleneksel şömineden farklı olan bu tip, mekâna yerleştirilme biçimiyle öne çıkar.
 
@@ -146,7 +148,7 @@ Duvardan bağımsız konumlanan ya da tavandan sarkıtılarak yerleştirilen mod
 
 **Seçmeden önce sorulacak soru:** Yapının taşıyıcı sistemi ve tavan yüksekliği bu konumlandırmayı teknik olarak destekliyor mu?
 
-## 7. Elektrikli Şömine
+### 7. Elektrikli Şömine
 
 Baca çıkışı olmayan ya da kurulum kapsamlı bir değişiklik gerektiren mekânlarda şömine atmosferi yaratmak istiyorsan elektrikli seçenek tek gerçekçi yoldur.
 
@@ -170,20 +172,20 @@ Liste seni doğru soruları sormaya hazırlar; ama her şömine seçimi sonunda 
 
 Aşağıdaki akışı sırayla takip et. Her adımda bir öncekini geçerli bulduysan bir sonrakine geç.
 
-**1. Bacan var mı?**
+### 1. Bacan var mı?
 Evet → Odunlu kapalı hazne veya doğalgazlı seçenekleri değerlendirmeye devam et.
 Hayır → Elektrikli şömine tek gerçekçi yoldur; beklentiyi buna göre kur.
 
-**2. Doğalgaz hattın bağlı mı?**
+### 2. Doğalgaz hattın bağlı mı?
 Evet → Doğalgazlı şömine günlük kullanım kolaylığı açısından güçlü bir alternatif.
 Hayır → Odunlu kapalı hazne seçeneğine odaklan.
 
-**3. Mekânın büyüklüğü ve tavan yüksekliği ne durumda?**
+### 3. Mekânın büyüklüğü ve tavan yüksekliği ne durumda?
 Geniş ve yüksek tavanlı → Modern veya dömi klasik kapalı hazne.
 Kompakt ya da köşe kullanımı uygun → L tipi veya köşe şömine.
 İki bitişik alan birlikte değerlendirilecek → Çift taraflı şömine.
 
-**4. Mimari koşullar serbest mi?**
+### 4. Mimari koşullar serbest mi?
 Duvardan bağımsız konumlandırma mümkünse → Askı veya serbest duran model.
 
 Bu akışın her adımı, net bir karardan önce yerinde değerlendirme gerektiriyor. Yanar Şömine uygulama yapan şömine markası olarak tüm projelerde ücretsiz keşif yapılır: yerinde ölçü alınır, baca durumu incelenir ve mekâna uygun hazne tipi ile dış kaplama birlikte değerlendirilir. Seçim varsayımlar üzerinden değil, mekânın gerçek verilerine dayanarak yapılır.

@@ -39,7 +39,9 @@ Bacanda katran biriktiğini ilk kez şömineni yakarken değil, genellikle sönd
 
 Bu rehber, belirtinin hangi anda ortaya çıktığına bakarak seni olası nedene götürür. Önce belirtini bul, sonra arka plandaki nedeni anla; ardından güvenle ne yapacağına karar ver. Bu sayfadaki ürün örnekleri, Yanar Şömine uygulama yapan şömine markasının kataloğundan seçilmiştir.
 
-## Şömineni İlk Tutuşturduğunda Duman Odaya Doluyorsa
+## Belirtiye Göre Çözüm
+
+### Şömineni İlk Tutuşturduğunda Duman Odaya Doluyorsa
 
 Ateşin ilk birkaç dakikasında dumanın odaya geri tepmesi — özellikle sabah ilk yakımda ya da uzun bir aranın ardından — tek başına katran birikimini değil, baca sıcaklığını işaret eder. Soğuk bir baca içindeki hava yoğun ve ağırdır; hafif olan sıcak duman bu direnç karşısında yukarı çıkmak yerine içeri döner. Bu durum ilk birkaç dakika sürüp sonra normale dönüyorsa yapısal bir sorundan çok bacanın soğuk olmasından kaynaklanıyor olabilir.
 
@@ -49,7 +51,7 @@ Rüzgârlı ya da özellikle soğuk havalarda tutuşturma sırasındaki geri tep
 
 Bacanın soğuk olup olmadığını anlamanın basit bir yolu var: ateşi yakmadan önce haznenin içine birkaç parça kâğıt koy ve tut. Duman doğrudan yukarı çekiyorsa baca akışı açık demektir; eğer kâğıt dumanı hazne içinde dönüyor ya da odaya dönüyorsa baca henüz çalışmaya hazır değildir. Bu basit gözlem, gerçek bir katran sorunuyla soğuk başlangıç arasındaki farkı anlamana yardımcı olur.
 
-## Yanma Sırasında Ateş Cılız Kalıyor, Duman Keskin Koku Yayıyorsa
+### Yanma Sırasında Ateş Cılız Kalıyor, Duman Keskin Koku Yayıyorsa
 
 Şömine yanıyor ama ateş bir türlü güçlenmiyor, alevler kısa ve soluk görünüyor, üstelik odada keskin ya da kimyasal benzeri bir koku var — bu tablo sana birden fazla şey söylüyor.
 
@@ -59,7 +61,7 @@ Birincisi, hava girişi. Hava kanalını aşırı kısmışsan ya da kapalı bı
 
 Uzun süre düşük ısıda yanan bir şöminede baca iç yüzeyi hiçbir zaman yeterli sıcaklığa ulaşamaz. Bu demektir ki birikmiş katran tabakası bir sonraki yakımda da ısınıp yanmaz, aksine üstüne yeni bir tabaka eklenir. Alışkanlığı ne zaman değiştirirsen değiştir, önceki birikimin izini ancak bir uzman temizleyebilir; sen yalnızca yeni birikimleri önleyebilirsin.
 
-## Söndürdükten Sonra Mekânda Kalıcı Koku Kalıyorsa
+### Söndürdükten Sonra Mekânda Kalıcı Koku Kalıyorsa
 
 Şömineni söndürdün, üzerinden birkaç saat geçti ama odada hâlâ yanık ya da hafif kimyasal bir koku var. Bu belirti, pek çok kullanıcının "yakma alışkanlığı" diye geçiştirdiği ama aslında gözden kaçırılmaması gereken bir işarettir.
 
@@ -69,7 +71,7 @@ Söndürülmüş ve tamamen soğumuş şöminenin camını incele. Camın iç y�
 
 Kalıcı kokuyla birlikte şöminenin üst çerçevesinde ya da baca diplerinde nem lekesi görüyorsan durum daha karmaşık bir hal almış olabilir. Yoğuşma kaynaklı nem, baca içinde katranın daha hızlı birikmesine zemin hazırlar. Bu iki belirti — koku ve nem lekesi — aynı anda görünüyorsa gözlem aşamasını atla ve doğrudan uzmana başvur.
 
-## Hava Soğuyunca veya Mevsim Değişince Belirtiler Artıyorsa
+### Hava Soğuyunca veya Mevsim Değişince Belirtiler Artıyorsa
 
 Eylül sonu ya da Ekim başında şömineni ilk kez yaktığında alışılmadık yoğun koku hissediyorsan ya da geçen sezon fark etmediğin bir duman sorunu bu sezon belirginleştiyse, bunu mevsimsel bir değişim olarak geçiştirme.
 
@@ -77,7 +79,7 @@ Uzun süre kullanılmayan bir baca, iç yüzeyinde mevsim boyunca biriken nemi v
 
 Özellikle baca dış cepheye bitişikse ya da kötü yalıtılmışsa soğuk hava baca iç yüzeyini etkiler ve duman gazları yavaşça ilerlerken katranı daha hızlı yüzeye bırakır. Bu durumda bacanın yalıtım durumunu yerinde değerlendirtmek gerekir.
 
-## Doğru Yakma Alışkanlığına Rağmen Sorun Sürüyorsa
+### Doğru Yakma Alışkanlığına Rağmen Sorun Sürüyorsa
 
 Bazen sorunu yaratan sen değilsin; şöminenin kendisidir. Hazne büyüklüğü ile baca kesiti ve yüksekliği birbiriyle uyumsuzsa duman, bacadan hızla ve sıcak biçimde çıkmak yerine içeride yavaşlar ve soğur. Bu yavaşlama tam da kreozotun yüzeye yapıştığı koşulları yaratır.
 

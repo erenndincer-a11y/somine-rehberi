@@ -70,7 +70,9 @@ Her seçeneği dört soruyla süzdük:
 
 Her seçenek için gerçek Yanar Şömine uygulama yapan şömine markası ürünlerine bağlantı verdik; fiyat değil, tasarım anlayışını görmek için bakabilirsiniz.
 
-## 1. Tek Yüzlü Duvar Tipi Modern Şömine
+## Öne Çıkan Seçenekler
+
+### 1. Tek Yüzlü Duvar Tipi Modern Şömine
 
 **Kimin evinde parlar:** Düz, uzun bir duvara sahip, sade bir odak noktası arayan salonlarda. Mevcut mobilya düzenini bozmadan şömine eklemek isteyenler için doğal başlangıç noktasıdır. Kaplama malzemesi seçeneği en geniş bu tiptedir; mermerden kültür taşına kadar neredeyse her yüzey doku bu yapıya uyar.
 
@@ -82,7 +84,7 @@ Her seçenek için gerçek Yanar Şömine uygulama yapan şömine markası ürü
 
 Kaplama esnekliği bu tipin en belirgin avantajlarından biridir. Carrara mermer gibi damarlı yüzeyler şömineye derinlik katarken, düz ve mat yüzeyler daha minimal bir his verir. Hazne seçiminde de serbestlik fazladır: camsız döküm hazneden geniş camlı, asansör kapaklı modellere kadar farklı alev görünümleri elde edilebilir. Yanar Şömine uygulama yapan şömine markası bu esnekliği her projede kaplama ve hazne seçimini birlikte planlayarak değerlendirir.
 
-## 2. TV Entegreli Modern Şömine
+### 2. TV Entegreli Modern Şömine
 
 **Kimin evinde parlar:** Şömine ve televizyon için ayrı ayrı mobilya ve kaplama düşünmek istemeyen, salonun ana duvarını tek bir kompozisyonda toplamak isteyen evler için çok işlevli bir çözümdür. Özellikle şömine yanında depolama ihtiyacı olanlar — çekmeceli tasarımlar bu ihtiyacı karşılar — bu tipi değerlendirmeli.
 
@@ -90,7 +92,7 @@ Kaplama esnekliği bu tipin en belirgin avantajlarından biridir. Carrara mermer
 
 **Seçmeden önce sorulacak soru:** "TV'min boyutu ve şömine haznesinin genişliği aynı tasarım hattında nasıl dengelenir?"
 
-## 3. L Tipi Köşe Modern Şömine
+### 3. L Tipi Köşe Modern Şömine
 
 **Kimin evinde parlar:** Salonunun bir köşesi genellikle dekoratif eşyayla dolduruluyor ya da boş bırakılıyorsa bu tip o alanı işlevsel hale getirir. İki ayrı yüzden alev görünümü, salonun farklı oturma noktalarından şömineye bakılabilmesini sağlar. L biçimli koltuk düzenlemeleriyle çok iyi örtüşür.
 
@@ -102,7 +104,7 @@ Kaplama esnekliği bu tipin en belirgin avantajlarından biridir. Carrara mermer
 
 L tipi köşe şöminede kaplama kombinasyonları da belirleyici bir rol oynar. Dış çerçevede açık tonlu bir mermer, iç çerçevede koyu granit gibi kontrastlı seçimler şömineye görsel derinlik ve hacim katar. Bu tip, [YS-137](https://www.yanarsomine.com.tr/urun/ys-137/) modelinde de görüldüğü gibi, köşe geometrisine göre hazne açısının ve kaplama yüzeylerinin birlikte kurgulandığı bir tasarım sürecini gerektirir. Ölçü ve malzeme kararını aynı görüşmede ele almak süreci kısaltır.
 
-## 4. Çift Taraflı Ara Bölme Şömine
+### 4. Çift Taraflı Ara Bölme Şömine
 
 **Kimin evinde parlar:** Salon ile yemek alanı, mutfak ya da koridor arasında görsel bir ayrım yapmak isteyenler için bu tip hem ısıtma hem mekân organizasyonu işlevi görür. Açık plan yaşam alanlarında sert bir duvar koymadan iki bölgeyi birbirinden ayırmanın en etkileyici yollarından biridir.
 
@@ -114,7 +116,7 @@ L tipi köşe şöminede kaplama kombinasyonları da belirleyici bir rol oynar. 
 
 Çift taraflı tipte kaplama yüzeyi her iki oda tarafından görüleceği için iki yüzün malzeme ve renk uyumu ayrıca düşünülmelidir. Bir yüzde kültür taşı, diğer yüzde beyaz mermer gibi farklı dokular iki mekânın kendi karakterini korumasına imkân tanır. Hazne genişliği de bu tipte kritik bir değişkendir; kompakt hazneler daha sade bir geçiş etkisi yaratırken, geniş hazneler her iki odada da belirgin bir odak noktası oluşturur. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) bu yaklaşımın farklı bir yorumunu görmek isteyenler için incelenebilir.
 
-## 5. U Tipi Üç Yüzlü Modern Şömine
+### 5. U Tipi Üç Yüzlü Modern Şömine
 
 **Kimin evinde parlar:** Şömineyi salonun gerçek anlamda merkezi bir öğesi yapmak isteyen, geniş ve yüksek tavanlı mekânlara sahip evler için bu tip güçlü bir görsel etki yaratır. Üç yönden alev görünümü, odayı her açıdan saran bir sıcaklık hissi verir. TV ünitesiyle bütünleştirilen uygulamalarda ek depolama da mümkündür.
 
@@ -124,7 +126,7 @@ L tipi köşe şöminede kaplama kombinasyonları da belirleyici bir rol oynar. 
 
 Örnek: [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) U tipi kategoriden bir referans noktasıdır.
 
-## 6. Askı (Asma) Şömine
+### 6. Askı (Asma) Şömine
 
 **Kimin evinde parlar:** Standart duvar ve köşe yerleşiminden farklı bir dil arayan, şömineyi odanın heykelsi bir öğesi olarak konumlandırmak isteyen projeler için bu tip özgün bir seçenektir. Zeminden bağımsız olduğu için dolaşım alanına dokunmaz; bu nedenle küçük ve orta ölçekli salonlarda da değerlendirilebilir, ancak tavan koşulları belirleyicidir.
 
@@ -136,7 +138,7 @@ L tipi köşe şöminede kaplama kombinasyonları da belirleyici bir rol oynar. 
 
 Askı şöminede tasarım özgürlüğü diğer tiplere kıyasla daha geniş görünse de bu özgürlük teknik kısıtlarla dengelenir. Tavan yüksekliği ve taşıyıcı yapının konumu, şömineyi hangi noktaya asabileceğinizi doğrudan belirler. Baca ya da egzoz hattının bu konuma yönlendirilip yönlendirilemeyeceği ise kurulum sürecinde en çok zaman alan sorulardan biridir. Bu nedenle askı tipini düşünüyorsanız keşif aşamasını diğer tiplere göre daha erken planlamanızı öneririz.
 
-## 7. Rustik Görünümlü Modern Şömine
+### 7. Rustik Görünümlü Modern Şömine
 
 **Kimin evinde parlar:** Modern hat ve simetriyi koruyup bunun üzerine doğal taş, ahşap görünümlü yüzey ya da kaba dokulu malzeme eklemek isteyen evler için bu geçiş tipi hem çağdaş hem sıcak bir atmosfer kurar. Özellikle kır evi, dağ evi ya da karma üslup benimseyen salonlarda modern şömine altyapısını koruyarak farklı bir görsel dil elde etmek mümkündür.
 
@@ -148,21 +150,21 @@ Askı şöminede tasarım özgürlüğü diğer tiplere kıyasla daha geniş gö
 
 Modele bakmadan önce şu dört soruyu sırayla yanıtla:
 
-**1. Mekânın geometrisi ne?**
+### 1. Mekânın geometrisi ne?
 Düz uzun duvar → Tek yüzlü veya TV entegreli
 Boş köşe → L tipi
 Açık planlı, iki bölgeli salon → Çift taraflı
 Geniş, yüksek tavanlı alan → U tipi
 
-**2. Şömineye ne kadar alan ayırabilirsin?**
+### 2. Şömineye ne kadar alan ayırabilirsin?
 Az alan, az müdahale → Tek yüzlü veya TV entegreli
 Köşeyi dönüştürmek → L tipi
 Zemini serbest bırakmak → Askı
 
-**3. Baca durumun netleşti mi?**
+### 3. Baca durumun netleşti mi?
 Netleşmeden model seçme. Baca konumu ve yönü bazı tiplerin konumlandırılmasını doğrudan kısıtlar.
 
-**4. Tasarım önceliğin işlev mi, estetik mi, ikisi birden mi?**
+### 4. Tasarım önceliğin işlev mi, estetik mi, ikisi birden mi?
 İşlev ağırlıklı → Tek yüzlü veya TV entegreli
 Estetik ağırlıklı → Askı veya U tipi
 İkisi birden → Çift taraflı veya L tipi

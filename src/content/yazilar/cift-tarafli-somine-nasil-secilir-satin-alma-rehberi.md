@@ -162,23 +162,23 @@ Deneyimsiz seçimlerde tekrar eden birkaç hata var. Bunları baştan bilmek, pr
 
 Yanar Şömine uygulama yapan şömine markasının ücretsiz keşif hizmetine başvurmadan önce aşağıdaki listeyi tamamlayın. Bu bilgiler elimde hazır olduğunda keşif süreci daha verimli ilerler ve size özel teklif daha hızlı oluşturulur.
 
-**Mekân ve yapısal hazırlık:**
+### Mekân ve yapısal hazırlık
 - Her iki mekânın ayrı ayrı metrekare ölçümü alındı mı?
 - Tavan yüksekliği tespit edildi mi?
 - Şöminenin yerleştirileceği bölme veya duvarın taşıyıcı olmadığı teyit edildi mi?
 - Zemin yük taşıma kapasitesi bilinyor mu?
 
-**Baca ve teknik gereksinimler:**
+### Baca ve teknik gereksinimler
 - Mevcut bir baca var mı? Kapasitesi yeterli mi?
 - Baca güzergâhı için alternatif hatlar belirlendi mi?
 - Doğal hava girişi ve yanma havası için gerekli açıklıklar var mı?
 
-**Tasarım ve estetik:**
+### Tasarım ve estetik
 - Her iki mekânın mevcut renk paleti ve malzeme dili belirlendi mi?
 - Kültür taşı mı yoksa mermer gibi düz yüzeyli bir malzeme mi isteniyor?
 - Hazne kapak mekanizması tercihi (asansör / yan açılım) düşünüldü mü?
 
-**Süreç ve uygulama:**
+### Süreç ve uygulama
 - Proje takvimi netleştirildi mi?
 - Tasarım, üretim ve montajı tek bir ekipten almak isteniyor mu?
 - Ücretsiz keşif için randevu alındı mı?

@@ -60,7 +60,9 @@ Aşağıdaki sıralama popülerliğe ya da fiyat kademesine göre değil, **ev t
 
 Yanar Şömine uygulama yapan şömine markası olduğundan bu listede verilen hiçbir model sabit boyutlu değildir. Aşağıdaki tanımlar genel bir çerçeve sunar; kesin ölçüler ve uygulanabilirlik mekânına göre belirlenir. Modeli beğenmek yetmez; o modelin senin duvarına, bacana ve salon hacmine uyup uymadığını ayrıca doğrulamak gerekir. Bu yüzden her seçeneğin altında "seçmeden önce sorulacak soru" kısmına özellikle dikkat et.
 
-## 1. Doğal Taş Dömi Klasik Şömine — Sütun Detaylı
+## Öne Çıkan Seçenekler
+
+### 1. Doğal Taş Dömi Klasik Şömine — Sütun Detaylı
 
 Orta büyüklükteki salonlar için en dengeli başlangıç noktası burasıdır.
 
@@ -74,7 +76,7 @@ Gövdenin iki yanına yerleştirilen ince sütun profilleri, şöminiye klasik b
 
 Sütun detaylı modeller özellikle tavan yüksekliği standart olan salonlarda iyi çalışır; sütun boyu duvar yüksekliğiyle orantılandığında mekân hem düşey hem de yatayda daha dengeli görünür. Yanar Şömine uygulama yapan şömine markası kapsamında sütun profil kalınlığı ve yüksekliği salona göre ayrıca belirlenir; hazır bir sütun boyutuyla sipariş verilemez.
 
-## 2. Köşe Tipi Dömi Klasik Şömine
+### 2. Köşe Tipi Dömi Klasik Şömine
 
 Dar ya da köşe planlı salonlar için klasik şömine fikrini hayata geçirmenin en pratik yolu budur.
 
@@ -86,7 +88,7 @@ Salonun bir köşesine yerleşen bu tasarım, yan tablalarıyla dekoratif alan y
 
 **Seçmeden önce sorulacak soru:** "Oturma grubum bu köşeyi merkeze alabilecek şekilde düzenlenebilir mi?" Önce mobilya planı yap, sonra köşe ölçüsü al.
 
-## 3. Traverten Kaplamalı Dömi Klasik Şömine
+### 3. Traverten Kaplamalı Dömi Klasik Şömine
 
 Klasik çizgiyi yalın ve doğal bir yüzeyle birleştirmek isteyenler için ayrı bir seçenek.
 
@@ -100,7 +102,7 @@ Traverten mermerinin mat ve gözenekli dokusu, parlak yüzeylerin soğukluğunu 
 
 Traverten kaplama tercih edeceksen yüzeyin düzenli olarak uygun bir koruyucuyla işlenmesi gerektiğini baştan hesapla. Bu ekstra adım seni yıldırıyorsa mermer ya da granit kaplama daha pratik bir alternatif olabilir; karar verirken yalnızca görsel değil, uzun vadeli kullanım alışkanlıklarını da göz önünde bulundur.
 
-## 4. Mermer-Granit Karışık Klasik Şömine
+### 4. Mermer-Granit Karışık Klasik Şömine
 
 İki farklı taşı bir arada kullanan bu tasarım, klasik şömineye görsel bir gerilim katar.
 
@@ -112,7 +114,7 @@ Açık renkli mermer zemin üzerine koyu granit bordür ya da detaylar, hem dram
 
 **Seçmeden önce sorulacak soru:** "Duvar ve zemin rengim bu kontrasta alan açıyor mu?" Renk planını kağıda dök, sonra malzeme kombinasyonuna karar ver.
 
-## 5. El Oyması Taş Klasik Şömine
+### 5. El Oyması Taş Klasik Şömine
 
 Klasik üslubu en belirgin şekilde yansıtan, geniş salonlar için düşünülmüş bir seçenek.
 
@@ -130,7 +132,7 @@ Yanar Şömine kataloğundaki [YS-199](https://www.yanarsomine.com.tr/urun/ys-19
 
 El oyması modellerde işçilik süresi diğer seçeneklere kıyasla daha uzundur; projeyi kesin bir tarih baskısı altında planlıyorsan bu süreyi önceden netleştir. Ayrıca yoğun kabartmalı yüzeylerin temizliğinde standart bir bez yeterli olmayabilir; ince detaylar fırça gerektiriyor. Bu iki pratik noktayı göz ardı eden seçimlerin çoğu ilerleyen ayda yorgunluğa dönüşüyor.
 
-## 6. Çift Taraflı Camlı Klasik Şömine
+### 6. Çift Taraflı Camlı Klasik Şömine
 
 Açık plan evlerde iki ayrı mekânı hem ısıtmak hem de görsel olarak bağlamak isteyenler için bu model mantıklı.
 
@@ -142,7 +144,7 @@ Geniş cam yüzeyiyle hazne her iki yönden görülebilir; salon ile yemek alan�
 
 **Seçmeden önce sorulacak soru:** "Baca güzergahım ve duvar yapım çift taraflı modele uygun mu?" Bu modeli düşünmeden önce mutlaka bir keşif yaptır.
 
-## 7. Geniş Hazneli Asansör Kapaklı Klasik Şömine
+### 7. Geniş Hazneli Asansör Kapaklı Klasik Şömine
 
 Şömineyi salonun en baskın görsel öğesi yapmak isteyenler ve yeterli duvar alanı olanlar için bu model düşünülmüş.
 
@@ -172,19 +174,19 @@ Ulaşmak için: **(0212) 884 13 49** · 09:00–19:00 (Pazartesi–Cumartesi). O
 
 Seçim yapmadan önce şu soruları sırayla yanıtla:
 
-**1. Salonun küçük mü, orta mı, büyük mü?**
+### 1. Salonun küçük mü, orta mı, büyük mü?
 Küçükse: sütun detaylı dömi klasik veya köşe tipi. Ortaysa: traverten, mermer-granit karışık veya sütun detaylı. Büyükse: el oyması taş veya geniş hazneli asansör kapaklı.
 
-**2. Duvar düzlemi mi, köşe mi kullanacaksın?**
+### 2. Duvar düzlemi mi, köşe mi kullanacaksın?
 Köşe kullanacaksan → köşe tipi dömi klasik. Düz duvar kullanacaksan → diğer seçenekler.
 
-**3. Açık plan var mı?**
+### 3. Açık plan var mı?
 Varsa ve iki mekânı birleştirmek istiyorsan → çift taraflı camlı model. Yoksa bu seçeneği listeden çıkar.
 
-**4. Dekorasyon tarzın ne?**
+### 4. Dekorasyon tarzın ne?
 Rustik, toprak tonu → traverten. Klasik ağır → el oyması taş. Hem klasik hem modern → mermer-granit karışık veya sütun detaylı dömi klasik.
 
-**5. Baca ve duvar yapın netleşti mi?**
+### 5. Baca ve duvar yapın netleşti mi?
 Netleşmedi mi → önce keşif yaptır, sonra model seç.
 
 Bu beş soruyu peş peşe geçmeden model araştırmasına girme. Görsel beğeni tek başına yeterli bir kriter değildir; mekânın fiziksel koşulları çoğu zaman tercihi daraltır ya da tamamen değiştirir. Özellikle çift taraflı ve geniş hazneli modellerde baca güzergahı ve duvar derinliği belirleyicidir; bu iki değişken netleşmeden o modeller için tahmini dahi yapma.

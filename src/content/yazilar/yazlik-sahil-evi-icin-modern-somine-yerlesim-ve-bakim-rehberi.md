@@ -100,7 +100,7 @@ YS-120, Bruno Perla mermerinden dış kaplaması ve elektrikli buhar efektli 3 b
 
 [YS-116](https://www.yanarsomine.com.tr/urun/ys-116/), Cream Dor mermerinden çerçeve ve alt tabla ile Nordflam Fobos model 70 cm hazne içerir. Cream Dor'un sıcak krem tonu, sahil evinin beyazımsı duvarlarıyla ve doğal renkli tekstillerle uyumludur. Açık renk mermer kullandığınızda yüzey emprenye bakımını ihmal etmeyin; özellikle nem oranının yüksek olduğu dönemlerde Cream Dor gibi açık tonlar leke izine daha açıktır.
 
-### Karşılaştırma Tablosu
+## Karşılaştırma Tablosu
 
 | Model | Hazne / Yakıt Tipi | Malzeme | Sahil Evine Neden Uygun |
 |---|---|---|---|

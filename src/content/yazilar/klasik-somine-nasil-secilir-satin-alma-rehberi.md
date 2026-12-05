@@ -128,7 +128,7 @@ Yanar Şömine uygulama yapan şömine markasının çalışma prensibine göre 
 
 Yanar Şömine uygulama yapan şömine markasının klasik kategorisinden dört farklı modeli malzeme, hazne ve mekân uyumu açısından karşılaştıralım.
 
-### Model Karşılaştırma Tablosu
+## Model Karşılaştırma Tablosu
 
 | Model | Hazne / Yakıt Tipi | Malzeme | Kime / Hangi Mekâna Uygun |
 |---|---|---|---|

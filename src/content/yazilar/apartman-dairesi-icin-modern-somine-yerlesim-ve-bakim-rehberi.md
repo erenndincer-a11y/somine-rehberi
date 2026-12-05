@@ -136,7 +136,7 @@ YS-116, Cream Dor mermerinden çerçeve ve alt tabla ile Nordflam marka Fobos mo
 
 YS-119, Grigio Versaluas mermerinden dış kaplama ve ithal 100 cm çift taraflı asansör kapaklı hazneyle sunuluyor. Çift taraflı hazne, iki ayrı mekânı aynı anda ısıtmayı ve görsel açıdan bağlamayı sağlar. Açık plan dairelerde mutfak-salon geçiş bölgelerine yerleştirilmesi mantıklıdır; ancak apartman dairesinde bu tür bir konumlandırma için duvar açıklığı ve yapısal uyum keşif aşamasında mutlaka onaylanmalıdır.
 
-### Karşılaştırma Tablosu
+## Karşılaştırma Tablosu
 
 | Model | Hazne / Yakıt Tipi | Malzeme | Bu ev tipine neden uygun |
 |---|---|---|---|

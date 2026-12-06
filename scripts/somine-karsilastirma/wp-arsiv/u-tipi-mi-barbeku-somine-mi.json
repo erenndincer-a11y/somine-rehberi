@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "U Tipi Modern Şömine mi, Barbekü Şömine mi?",
+  "description": "İki şömine tipi arasında kararsız mısın? Hazne, baca, mekân ve kullanım farkları üzerinden hangisinin sana uygun olduğunu bul.",
+  "keyPoints": [
+   "U tipi modern şömine salon duvarına entegre bir ısıtma ve dekorasyon çözümüdür; barbekü şömine ise aynı yapı içinde hem ateş hem pişirme işlevini bir arada sunar.",
+   "Temel fark işlevdedir: U tipi modern şömine ısı ve estetik için tasarlanırken, barbekü şömine buna ek olarak mangal ve ızgara kullanımına imkân tanır.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de projeye özgü tasarlar ve kendi ekibiyle yerinde uygular.",
+   "Hangi tipi seçersen seç, önce mekânı ölçtür ve bacayı kontrol ettir; doğru hazne seçimi buradan başlar."
+  ],
+  "faq": [
+   {
+    "q": "U tipi modern şömine ile barbekü şömine arasındaki temel fark nedir?",
+    "a": "U tipi modern şömine öncelikle iç mekân için tasarlanmış bir ısıtma ve dekorasyon ürünüdür; hazne U biçiminde yapılandırılmış olup ateş görüntüsü geniş ve çerçevelidir. Barbekü şömine ise aynı yapı içinde hem şömine hem de pişirme işlevi sunar; altta döküm hazne, üstte ızgara veya set üstü barbekü bölümü yer alabilir."
+   },
+   {
+    "q": "Her iki tip için baca zorunlu mu?",
+    "a": "Odun yakan her iki tip de bacaya ihtiyaç duyar. U tipi modern şöminenin kapalı ithal haznesi baca bağlantısıyla çalışır; barbekü şöminede de dumanın tahliyesi için bir baca ya da yeterli havalandırma şarttır. Baca durumunu keşif öncesinde mutlaka değerlendirtin."
+   },
+   {
+    "q": "Bu şömineler sadece ısıtma için mi kullanılır?",
+    "a": "U tipi modern şömine hem ısıtır hem de mekânın odak noktası olarak estetik işlev görür. Barbekü şömine buna ek olarak pişirme işlevi sunar; özellikle mangal ve ızgara kullanımına olanak tanır. Kullanım amacınız bu seçimi doğrudan etkiler."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarım ve üretimin yanında kurulumu da kendi ekibiyle yerinde gerçekleştirmektedir. Sabit fiyat listesi yoktur; her proje keşif ve teklif usulüyle yürütülür."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Yanar Şömine'yi hafta içi veya cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefondan arayabilirsin. Ekip yerinde gelir, mekânı ölçer, baca durumunu inceler ve projeye özel öneri sunar. Bu hizmet tamamen ücretsizdir."
+   },
+   {
+    "q": "Barbekü şömine iç mekânda kullanılabilir mi?",
+    "a": "Barbekü şömine hem iç hem dış mekânda uygulanabilir; ancak iç mekânda kullanılacaksa yeterli baca kapasitesi ve havalandırma zorunludur. Pişirme işlemi duman ürettiğinden, iç mekân uygulamalarında baca tasarımı daha kritik bir hale gelir. Keşif sırasında bu durum mutlaka değerlendirilmelidir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "U tipi asansör kapaklı ve yan açılımlı ithal hazne — odun",
+     "Döküm hazne (Atina tipi) + set üstü barbekü bölümü — odun / mangal"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu — kapalı hazne baca bağlantısıyla çalışır",
+     "Zorunlu — duman tahliyesi için baca ya da yeterli havalandırma şart"
+    ]
+   },
+   {
+    "label": "Tipik kaplama malzemesi",
+    "values": [
+     "Mermer (Sultan Grey, Traverten), granit, kültür taşı, lime stone",
+     "Rustik tuğla, patlatma taş, limra taşı, mermer, ahşap küpeşte"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "Genellikle tek cephe; bazı modellerde 3 taraflı camlı hazne seçeneği",
+     "Tek cephe veya orta yerleşim (her iki yandan oturmalı modeller mevcut)"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + iç mekân dekorasyonu",
+     "Isıtma + pişirme (mangal / ızgara)"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Salon, oturma odası, yatak odası — kapalı iç mekân",
+     "İç veya dış mekân; bahçe, teras, büyük mutfak-salon açık planlar"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine kendi ekibiyle yerinde uygular",
+     "Yanar Şömine kendi ekibiyle yerinde uygular"
+    ]
+   },
+   {
+    "label": "Bakım odağı",
+    "values": [
+     "Hazne ve baca temizliği; mermer/granit yüzey bakımı",
+     "Hazne, baca, barbekü ızgarası ve set üstü bölümünün periyodik temizliği"
+    ]
+   },
+   {
+    "label": "Isıtma mı, atmosfer mi?",
+    "values": [
+     "İkisi birden — kapalı hazne verimli ısı dağıtır, estetik güçlüdür",
+     "Atmosfer + işlevsellik — ateş ve pişirme deneyimi ön planda"
+    ]
+   }
+  ],
+  "verdict": "Önceliğin iç mekânda güçlü bir estetik odak noktası ve verimli ısıtma ise U tipi modern şömine doğru seçimdir. Aynı alanda hem ateş hem pişirme deneyimi istiyorsan, barbekü şömine bunu tek yapıda çözer. İç mekânda barbekü şömine kullanacaksan baca kapasitesi kritik hale gelir; bunu keşif öncesinde mutlaka netleştir.",
+  "bestForA": "Modern iç mekânına odak noktası arayan, tasarımı mobilyasıyla bütünleştirmek isteyen ve önceliği ısıtma ile estetik olan ev sahibi.",
+  "bestForB": "Mangal ve şömine deneyimini aynı alanda buluşturmak isteyen, bahçesi veya büyük iç mekânı olan ve işlevselliği ön planda tutan ev sahibi.",
+  "heroA": "YS-152",
+  "heroB": "YS-260",
+  "imageSceneA": "A wide modern living room with warm ambient light; a U-shaped fireplace built into the wall, faced with Sultan Grey marble with matching grain pattern, burning steadily, no people, dusk lighting through tall windows.",
+  "imageSceneB": "A spacious indoor-outdoor transitional space with exposed brick walls; a combination barbecue fireplace with a cast iron hearth below and a copper-lidded grill set above, fire glowing, rustic tile surround, no people, natural evening light.",
+  "imageAlt": "Sol tarafta Sultan Grey mermerli U tipi modern şömine, sağ tarafta rustik tuğla kaplı barbekü şömine; her ikisi de yanarken görünüyor."
+ },
+ "body": "İkisi de odun yakar, ikisi de baca ister; ama biri salonunun odak noktasıdır, diğeri aynı yapı içinde hem ısıtır hem pişirir.\n\nBu soruyu yanlış cevaplamak, kurulum bittikten sonra fark edebileceğin bir hayal kırıklığına yol açar. Önce iki tipin ne olduğunu net anla, sonra mekânına ve kullanım alışkanlığına göre karar ver. Yanar Şömine uygulama yapan şömine markası olarak her iki tipi de onlarca kez uyguladı; bu yazıdaki gözlemler o deneyimden geliyor.\n\n## Tanım ve Temel Fark: İki Tip Aslında Ne Yapar?\n\nU tipi modern şömine, iç mekân için tasarlanmış bir ısıtma ve dekorasyon ürünüdür. Adındaki \"U\" haznenin biçiminden gelir: alev görüş alanı geniş tutulmuş, çerçeve duvarla bütünleşik çalışır. Görsel ağırlık duvar yüzeyine dağıtılır; mobilya düzeni ve TV ünitesiyle birlikte planlanabilir. Örneğin [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/), sağ tablası TV ünitesi için uzatılmış, alt kısmına çekmece detayları eklenmiş bir tasarımdır. Şömine ile dolap aynı bütçe içinde çözülür.\n\nBarbekü şömine ise farklı bir öncelik sıralamasıyla çalışır. Yapının altında bir döküm hazne, üstünde ise bir set üstü barbekü bölümü yer alır. [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/) buna iyi bir örnektir: altta Atina ithal döküm hazne, üstte asansör sistemli bakır kapaklı set üstü barbekü. İkisi aynı gövdede, aynı bacaya bağlı çalışır. Yani seçim şu soruya dayanır: bu yapıdan sadece ısı ve estetik mi, yoksa bunlara ek olarak pişirme işlevi de mi bekliyorsun?\n\nTemel fark işlevdedir. Tasarım önceliği ve mekânın ne olduğu ise bu farkı daha da belirginleştirir.\n\nU tipi modern şöminede hazne, duvar içine gömülü bir çerçeve sistemiyle çalışır. Ateş görüntüsü yatay ve geniş bir dikdörtgen açıklık üzerinden izlenir; bu da odadaki bakış açısını belirleyen bir odak noktası yaratır. Klasik şöminelerin kütlesel çıkıntısından farklı olarak U tipi, duvar yüzeyini olabildiğince yalın tutar. Çerçeve malzemesi ve yan tablalar bu yalınlığı tamamlar ya da bozar; bu yüzden malzeme seçimi tasarımın merkezindedir.\n\nBarbekü şöminede ise yapı dikey eksende katmanlıdır. Alt bölüm ısınma işlevini üstlenen döküm haznedir; üst bölüm barbekü setine ayrılmıştır. Bu iki katman birbirinden bağımsız gibi görünse de aynı baca hattına bağlıdır. Kullanım sırasında birinin çalışması diğerini doğrudan etkiler; bu nedenle barbekü şöminede kurulum planlaması daha fazla değişkeni kapsar.\n\n## Hazne ve Yakıt: Ateş Nasıl Çalışıyor?\n\nU tipi modern şöminede standart tercih, asansör kapaklı ve yan açılımlı ithal hazne olmaktadır. Yanar Şömine katalogundaki üç U tipi modelin tamamında — [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/), [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/) ve [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/) — 100 cm genişliğinde U tipi asansör kapaklı hazne kullanılmıştır. Kapalı yapısı sayesinde yanma kontrolü daha kolaydır; ısı iç mekâna verimli biçimde aktarılır. YS-150'de hazne 3 taraflı camlı seçenekle de çalışabilir; bu, köşe ya da merkez yerleşimler için ayrı bir seçenek yaratır.\n\nBarbekü şöminede ise çift katmanlı bir sistem söz konusudur. Alt kısımdaki döküm hazne (Atina tipi) ısınma işlevini üstlenir; üst kısımdaki barbekü bölümü pişirme için kullanılır. Bu iki bölüm birbiriyle bağlantılı tasarlanır. [YS-261](https://www.yanarsomine.com.tr/urun/ys-261/)'de 3 taraflı camlı asansör ve yan açılımlı ithal hazne tercih edilmiş; bej ve Emprador mermer karışık sütunlu bir gövdeyle çerçevelenmiştir. Pişirme işlemi duman ürettiğinden baca kapasitesi kritik bir hale gelir; barbekü şömine seçeceksen bacayı önce kontrol ettir, sonra modele karar ver.\n\nHer iki tip de odunla çalışır. Yakıt tercihi değil, haznelerin yapısı ve ikincil işlev farkı belirleyicidir.\n\nHazne genişliği her iki tipte de projeye göre belirlenir. U tipi modern şömine modellerinde 100 cm genişlik sık görülen bir ölçüdür; ancak mekân daha dar ya da daha geniş olduğunda hazne boyutu buna göre ayarlanır. Mekânı ölçmeden hazne boyutuna karar verme; orantısız bir hazne hem görsel hem ısıl performans açısından sorun yaratır. Yanar Şömine uygulama yapan şömine markası olarak bu ölçü tespitini keşif aşamasında yerinde yapıyoruz; standart bir hazne listesinden seçim yapılmıyor.\n\nBarbekü şöminede döküm haznenin ısı depolama kapasitesi yüksektir. Ateş söndükten sonra da bir süre ısı yayar; bu özellik uzun süreli oturumlar için avantajlıdır. Ancak döküm hazneler ağırdır ve zemin yük hesabı gerektiren mekânlarda ek yapısal önlem alınması gerekebilir. Bu durum özellikle iç mekân uygulamalarında keşif sırasında değerlendirilmelidir.\n\n## Tasarım ve Malzeme: Görsel Dil Farklı mı?\n\nU tipi modern şömine, iç mekânın duvar kompozisyonuna entegre olmak üzere tasarlanır. Kullanılan malzemeler bu önceliği yansıtır: [YS-152](https://www.yanarsomine.com.tr/urun/ys-152/)'de desen ve yön takipli Sultan Grey mermer, [YS-150](https://www.yanarsomine.com.tr/urun/ys-150/)'de siyah Star Galaxy Granit ve lime stone taş, [YS-153](https://www.yanarsomine.com.tr/urun/ys-153/)'te tüm yüzeyde Traverten mermer kullanılmıştır. Bu malzemeler salon duvarıyla bütünleşik çalışır; mobilya ve zemin renkleriyle koordine edilebilir. Şömine çerçevesinin yanı sıra duvar kaplaması, TV paneli, odunluk gibi detaylar tek bir tasarım kurgusu içinde ele alınır.\n\nBarbekü şöminenin dili daha ağır ve kütleseldir. [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/)'ta rustik tuğla dış giydirme kaplama; [YS-265](https://www.yanarsomine.com.tr/urun/ys-265/)'te limra taşı üzeri siyah boya ve ahşap küpeşte; [YS-261](https://www.yanarsomine.com.tr/urun/ys-261/)'de patlatma taş ve mermer sütun detayı görülür. Bu malzeme seçimleri hem dış mekânın gereksinimlerine hem de yapının kütlesel ölçeğine uygundur. Barbekü şöminenin görsel ağırlığı, U tipi modern şömineden belirgin biçimde fazladır; bu, küçük ve sade iç mekânlarda zorlanabileceğini gösterir.\n\nMekânın stiline ve duvar yüzeyinin taşıyabileceği kütleye göre bu malzeme farklılığı seçimi kolaylaştırır.\n\nMalzeme seçimi yalnızca estetik değil, uzun vadeli dayanım açısından da belirleyicidir. U tipi modern şöminelerde kullanılan Sultan Grey, Traverten veya Star Galaxy Granit gibi doğal taşlar yüksek ısıya dayanıklıdır; ancak her malzemenin gözenek yapısı ve yüzey işlemi farklıdır. Yoğun kullanımda bazı mermer türleri is veya is sürüklenmesinden etkilenebilir. Şömine çevresindeki kaplama malzemesini seçerken bu teknik farkı göz ardı etme; keşif sırasında kullanım alışkanlığını ekiple paylaş.\n\nBarbekü şöminede kullanılan rustik tuğla, limra taşı ve patlatma taş gibi malzemeler hem ısı hem nem direnci yüksek seçeneklerdir. Özellikle dış mekânda veya yarı açık alanlarda bu malzemelerin dayanıklılık avantajı belirginleşir. [YS-265](https://www.yanarsomine.com.tr/urun/ys-265/)'te limra taşı üzeri siyah boya uygulaması ve ahşap küpeşte kombinasyonu, dış mekân estetiğini doğal bir dille kuran bir örnektir. Ahşap ve taşın bir arada kullanımı sıcaklık hissi yaratır; bakımı doğru yapılırsa bu kombinasyon uzun yıllar görünümünü korur.\n\n## Mekân ve Ölçü Uyumu: Nereye Kuracaksın?\n\nU tipi modern şömine öncelikle kapalı iç mekânlar için geliştirilmiştir: salon, oturma odası, hatta doğru baca planıyla yatak odası. TV duvarı ile birlikte tasarlanan versiyonlar özellikle dikdörtgen planlı salonlarda işe yarar. YS-152'de sağ tablanın uzatılması ve çekmece detayları buna iyi bir örnektir; mobilyanın işlevi şömine gövdesine taşınmıştır. Bu yaklaşım özellikle orta ölçekli salonlarda alan kazandırır.\n\nBarbekü şömine hem iç hem dış mekânda kullanılabilir. Bahçe, teras, kapalı mutfak-salon açık planı ya da büyük sosyal alanlar bu tip için daha uygun zemindir. [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/) dar alanlar için kullanışlı çözümler sunduğunu belirtir; çünkü aynı gövde iki farklı işlevi tek noktada toplar. Ancak iç mekânda kullanılacaksa, pişirme sırasında üretilen duman ve koku yönetimi için baca kapasitesi ve havalandırma tasarımı ayrıca ele alınmalıdır.\n\nMekânı ölçmeden model seçme. İkisi de projeye özel üretilir; keşif sırasında mekânın taşıyabileceği boyut belirlenir ve hazne seçimi buna göre yapılır.\n\nMekânın oranı şömine tipini belirleyen en kritik faktördür. Tavan yüksekliği düşük bir salonda kütlesel bir barbekü şömine gövdesi boğucu görünebilir; tersine, yüksek tavanlı ve geniş bir iç mekânda ince profilli bir U tipi modern şömine kaybolabilir. Mekânın uzun duvarını, kapı ve pencere yerleşimini ve varsa mevcut baca konumunu not al; keşife bunlarla gel.\n\nBarbekü şöminenin iç mekânda uygulanacağı projelerde bir başka değişken daha devreye girer: kullanım yoğunluğu. Barbekü bölümü haftada bir veya daha sık kullanılacaksa duman ve koku yönetimi için mekânın havalandırma kapasitesi kritik önem taşır. Açık plan mutfak-salon kombinasyonlarında bu mesele özellikle dikkat ister. Ücretsiz keşif sırasında bu soruyu ekibe açıkça yönelt; havalandırma yetersizse proje tasarımı bu kısıt etrafında şekillendirilir.\n\n## Kurulum ve Uygulama Süreci: Sahada Ne Olur?\n\nYanar Şömine uygulama yapan şömine markası olarak her iki tipin de tasarımını, üretimini ve kurulumunu kendi ekibiyle gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu, tasarım aşamasında alınan kararların sahada birebir uygulanmasını sağlar. Malzeme seçimi, hazne konumlandırması, baca bağlantısı ve duvar entegrasyonu tek bir ekip tarafından yönetilir.\n\nU tipi modern şöminede kurulum süreci daha çok duvar ve iç mekân işleriyle bütünleşiktir. Şömine çerçevesi, kaplama malzemeleri ve varsa TV ünitesi birlikte ele alınır. Baca bağlantısı kapalı hazne üzerinden yapılır; bu, baca kesitinin ve yüksekliğinin önceden planlanmasını gerektirir.\n\nBarbekü şöminede kurulum iki bölümü kapsar: döküm hazne ve üst barbekü setinin monte edilmesi, dış kaplama (tuğla, taş, mermer) uygulanması ve baca bağlantısının kurulması. Dış mekânda yapılacaksa zemin stabilitesi ve hava koşullarına dayanıklı malzeme seçimi de kurulum planlamasına dahil edilir.\n\nHer iki tip için de süreç ücretsiz keşifle başlar. Ekip yerinde gelir, mekânı ölçer ve önerilerini sunar. Oradan sonra proje dosyası oluşturulur, teklif hazırlanır. Sabit bir liste fiyatı yoktur; her proje kendi koşullarında değerlendirilir.\n\n## Kullanım ve Bakım: Uzun Vadede Ne Bekliyorsun?\n\nU tipi modern şöminede gündelik kullanım kapalı hazne üzerinden yürür. Asansör kapak mekanizması ateşi kontrol altında tutar; yan açılım odun koymayı kolaylaştırır. Bakım açısından haznelerin ve bacanın periyodik temizliği gerekir. Yüzey malzemeleri mermer veya granitsa bunların özel bakım ürünleriyle korunması gerekebilir; özellikle yoğun dokunulan alt tablalar ve odunluk bölümü zamanla izler taşıyabilir.\n\nBarbekü şöminede bakım kapsamı daha geniştir. Döküm haznenin temizliği, barbekü ızgarasının ve set üstü bölümünün her kullanım sonrası bakımı ayrı bir dikkat gerektirir. Özellikle pişirme sonrası kalıntılar uzun süre bırakılırsa döküm yüzeyde korozyon oluşabilir. Dış mekânda kullanılıyorsa yağmur, nem ve don koşullarına karşı kapakla örtme ya da sezon sonu koruma önemi artar.\n\nHer iki tipte de baca yılda en az bir kez temizletilmelidir. Kullanım sıklığına göre bu süreyi kısalt; yoğun kullanan evlerde sezon başı ve sonu kontrolü daha mantıklıdır.\n\nSezon sonu bakım her iki tipte de göz ardı edilen ama uzun vadede fark yaratan bir adımdır. U tipi modern şöminede sezon kapandığında hazne içini temizle, baca girişini kapat ve mermer ya da granit yüzeyleri uygun taş bakım ürünüyle koru. Bu basit adım bir sonraki sezonda şöminenin ilk yakışının sorunsuz geçmesini sağlar.\n\nBarbekü şöminede sezon sonu bakım daha kapsamlıdır. Döküm haznelerin içindeki kül tamamen boşaltılmalı, ızgara ve set üstü bölüm ayrı ayrı temizlenmeli ve uygun yağlayıcıyla korunmalıdır. Dış mekânda kullanılan modeller için su geçirmez bir örtü kullanmak, kış aylarında malzeme ömrünü belirgin biçimde uzatır. Taş kaplamalarda dolgu çatlakları oluşursa erken müdahale önemlidir; küçük bir çatlak nemle büyür.\n\n## Hangi Ev Tipine Hangisi Uyar?\n\nModern mimari çizgiye sahip, iç mekân dekorasyonuna önem veren ve şöminenin oturma odasının merkezi haline gelmesini isteyen evler için U tipi modern şömine daha doğru bir seçimdir. Özellikle salon duvarını bütüncül bir kompozisyona dönüştürmek, mobilyayı şömine gövdesiyle entegre etmek ya da TV duvarını şömineyle birleştirmek istiyorsan bu tip buna doğrudan yanıt verir. Yanar Şömine uygulama yapan şömine markasının bu kategorideki modelleri, mekânın stiline ve ölçüsüne göre biçimlendirilebilir.\n\nBarbekü şömine ise farklı bir kullanıcı profiline hitap eder. Bahçesi olan, misafir ağırlayan, mangal ve ateş deneyimini aynı yapıda birleştirmek isteyen ev sahibi için bu tip mantıklıdır. Büyük teraslar, açık mutfak-salon planları ve dış mekân sosyal alanları barbekü şöminenin en verimli çalıştığı zeminlerdir. Rustik ya da doğal taş ağırlıklı bir mimari dil bu tipin kütlesel görünümüyle çok daha iyi örtüşür.\n\nKüçük, modern bir iç mekânda barbekü şömine baskın ve ağır durabilir. Büyük bir dış mekân sosyal alanında U tipi modern şömine görsel bütünlüğünü yitirebilir. Mekânı tanımadan model seçmek bu yüzden risklidir.\n\nKarar sürecini somutlaştırmak için iki senaryo düşün. Birinci senaryoda şehir merkezinde bir daire ya da yazlık; tek katmanlı, düzenli bir salon ve iyi çalışan bir baca hattı var. Şömineden beklenti ısı ve estetik; pişirme işlevi öncelikte değil. Bu senaryo için U tipi modern şömine doğrudan yanıt verir. İkinci senaryoda bahçeli bir ev ya da büyük bir teras; misafirle dolu hafta sonları, açık havada mangal ve ateş deneyimi ön planda. Bu senaryo için barbekü şömine hem işlevsel hem ekonomik bir çözümdür; iki ayrı yapı yerine tek gövde yeterli olur.\n\nYanar Şömine uygulama yapan şömine markası olarak her iki senaryoyu da onlarca farklı projede uyguladık. Çoğu zaman ev sahibi keşife bir tipte karar vermiş gelir; mekânı gördükten sonra öneri değişir. Bu normaldir. Keşif aşaması bu yüzden vardır: seni bağlamaz, mekânı tanımana yardım eder.\n\n## Karar: Hangisi Senin Şöminendir?\n\nYanar Şömine uygulama yapan şömine markası olarak her iki tipi de onlarca farklı projede uyguladık. Şunu net söyleyebiliriz: yanlış şömine tipi yoktur, yanlış konumlandırılmış şömine vardır.\n\nÖnceliğin iç mekân estetiği, duvar entegrasyonu ve verimli ısıtmaysa [U tipi modern şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/u-tipi-modern-somine/) bak. Mekânı mobilyayla birlikte düşün; TV duvarı, odunluk ve çekmece gibi detayları şömine gövdesine taşıyabileceğini unutma.\n\nAynı yapıdan hem ısıtma hem pişirme bekliyorsan, bahçen veya büyük bir iç mekânın varsa [barbekü şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/barbeku-somine/) bak. Baca kapasitesini önceden sorgulamayı atla; bu adımı keşif ekibine bırak.\n\nHer iki durumda da başlangıç noktası aynıdır: ücretsiz keşif. Ekip gelir, mekânı ölçer, baca durumunu değerlendirir ve sana özel bir öneri sunar. (0212) 884 13 49 numarasından Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşabilirsin. Yanar Şömine uygulama yapan şömine markasında hiçbir proje standart liste fiyatıyla yürümez; her teklif o projenin koşullarına göre hazırlanır."
+}

@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Çift Taraflı Şömine mi Klasik Şömine mi? Kapsamlı Karşılaştırma",
+  "description": "Çift taraflı şömine ile klasik şömine arasında kararsız mısınız? Tasarım, baca, mekân ve kurulum farkları bu yazıda.",
+  "keyPoints": [
+   "Çift taraflı şömine iki mekânı aynı anda ısıtır ve görsel bağ kurar; klasik şömine ise tek bir mekânda derinlikli bir atmosfer yaratır.",
+   "Klasik şöminenin limra taşı ve el oyması detayları mekâna geleneksel bir ağırlık katarken, çift taraflı tasarım modern açık planlı evlerde bölücü eleman olarak çalışır.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye özgü tasarım ve uygulama sunar; sabit fiyat listesi yoktur, teklif keşif usulüyle belirlenir.",
+   "Her iki şömine tipi de baca gerektirir; çift taraflı hazneler iki yönden kapaklı ve daha geniş açıklıklı üretilir, bu da baca kesitini doğrudan etkiler."
+  ],
+  "faq": [
+   {
+    "q": "Çift taraflı şömine ile klasik şömine arasındaki temel fark nedir?",
+    "a": "Çift taraflı şömine, haznesi iki yönden açık olduğu için yan yana veya karşılıklı iki mekândan aynı anda görülebilir ve kullanılabilir. Klasik şömine ise tek cepheli olup genellikle limra taşı, mermer ve el oyması gibi geleneksel malzeme ve işçilikle öne çıkar; derinlikli, duvar odaklı bir atmosfer sunar."
+   },
+   {
+    "q": "Çift taraflı şömine için baca zorunlu mu?",
+    "a": "Evet, çift taraflı odun ya da doğalgaz yakıtlı şömineler baca gerektirir. İki yönde açık olan hazne daha geniş bir baca kesiti ve titizlikle hesaplanmış bir baca tasarımı ister; bu nedenle uygulamadan önce mevcut baca durumunu ve bina mimari yapısını yerinde değerlendirmek gerekir."
+   },
+   {
+    "q": "Klasik şömine hangi malzemelerden üretiliyor?",
+    "a": "Yanar Şömine'nin klasik şömine modellerinde limra taşı, Muğla mermeri ve Emprador mermeri gibi doğal taşlar kullanılır. YS-200 ve YS-204 modellerinde el oyması limra taşı işçiliği öne çıkarken, YS-204'te iç çerçevede Emprador mermeri ve üst yüzeyde kültür tuğlası kaplaması yer alır."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarım ve üretimin yanında uygulamayı da kendi ekibiyle yerinde gerçekleştirmektedir. Sabit fiyat listesi bulunmaz; her proje için ücretsiz keşif ve ardından teklif sunulur."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Yanar Şömine'yi hafta içi ve Cumartesi günleri 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefondan arayabilir, ücretsiz keşif randevusu alabilirsiniz. Ekip yerinde ölçü alır, mekânı değerlendirir ve size uygun modeli önerir."
+   },
+   {
+    "q": "Çift taraflı şöminede hazne boyutu nasıl belirleniyor?",
+    "a": "Hazne genişliği mekânın boyutlarına, baca durumuna ve tasarım tercihine göre değişir. YS-155 modelinde 120 cm genişliğinde, YS-156 modelinde ise 90 cm genişliğinde çift taraflı, asansör kapaklı ve yan açılımlı ithal hazne kullanılmıştır. Projenize uygun hazne boyutu ücretsiz keşif sırasında belirlenir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Çift taraflı: iki yönde açık, asansör kapaklı veya özel üretim hazne; odun veya doğalgaz (projeye göre)",
+     "Klasik: tek cepheli standart veya ithal hazne; odun (projeye göre)"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Çift taraflı: zorunlu; geniş kesit ve özel baca tasarımı gerektirir",
+     "Klasik: zorunlu; standart baca kesiti, mevcut baca kullanılabilir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Çift taraflı: kültür taşı, beyaz Muğla mermeri (modele göre)",
+     "Klasik: limra taşı (el oymalı), Emprador mermeri, kültür tuğlası (modele göre)"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Çift taraflı: iki ayrı mekândan ya da iki yönden eş zamanlı",
+     "Klasik: tek cephe, duvar veya köşe yerleşimi"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Çift taraflı: açık planlı salon-mutfak, salon-yemek odası, iç-dış geçiş gibi iki bölümlü alanlar",
+     "Klasik: tek odak noktalı oturma odası, kütüphane, yatak odası"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Çift taraflı: Yanar Şömine kendi ekibiyle uygular; iki yönlü hazne montajı daha kapsamlı yapı işi gerektirir",
+     "Klasik: Yanar Şömine kendi ekibiyle uygular; taş/mermer işçiliği titiz ve detaylıdır"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Çift taraflı: her iki haznede birikim kontrolü; iki taraflı kapak mekanizması periyodik bakım gerektirir",
+     "Klasik: hazne ve baca temizliği; taş ve mermer yüzey periyodik bakım ister"
+    ]
+   },
+   {
+    "label": "Isıtma mı, atmosfer mi?",
+    "values": [
+     "Çift taraflı: her iki işlevi de sunar; özellikle iki mekânı aynı anda ısıtmak için tercih edilir",
+     "Klasik: ağırlıklı olarak atmosfer ve odak noktası; destekleyici ısıtma sağlar"
+    ]
+   }
+  ],
+  "verdict": "İki mekânı birbirine bağlamak, modern açık planlı bir evin ortasında hem görsel hem ısıtma işlevi görecek bir eleman yaratmak istiyorsanız çift taraflı şömine doğru seçimdir. Mekânınız tek odaklıysa ve geleneksel malzeme ile el işçiliğini ön plana çıkarmak istiyorsanız klasik şömine daha uygun düşer. Her iki tip de Yanar Şömine uygulama yapan şömine markasının keşif-teklif süreciyle projeye göre boyutlandırılır.",
+  "bestForA": "Çift taraflı şömine, salon-yemek odası ya da iç-dış geçiş gibi iki ayrı bölümden görülmesini istediği, açık planlı veya büyük yüzey alanlı evin sahibine uygundur.",
+  "bestForB": "Klasik şömine, geleneksel ya da eklektik bir dekor kuran, tek oturma odası veya kütüphane gibi belirgin odak noktalı ve el işçiliğini önemseyen ev sahibine uygundur.",
+  "heroA": "YS-155",
+  "heroB": "YS-204",
+  "imageSceneA": "A double-sided fireplace built with culture stone glowing with warm amber flames, centered between an open-plan living room and dining area, cool-toned evening ambient light, minimalist Scandinavian furniture, no people.",
+  "imageSceneB": "A classical hand-carved limra stone fireplace burning steadily with deep orange flames, set against a warm-lit traditional living room with dark wood bookshelves and richly textured upholstery, no people.",
+  "imageAlt": "Sol tarafta kültür taşı kaplı çift taraflı modern şömine, sağ tarafta el oymalı limra taşından klasik şömine, yan yana karşılaştırma sahnesi."
+ },
+ "body": "Cevap tek bir cümleyle söylenebilir: iki mekânı birbirine bağlamak istiyorsanız çift taraflı şömine, tek bir mekânda derinlikli bir odak noktası yaratmak istiyorsanız klasik şömine.\n\nAma bu kadar kısa bir cevap, mimarın sahada gördüğü nüansları atlıyor. Mekânın boyutu, baca durumu, kaplama tercihi ve kullanım alışkanlıkları bu iki tip arasındaki farkı doğrudan etkiliyor. Aşağıda her eksen üzerinden gerçekçi bir karşılaştırma okuyacaksınız.\n\n## Tanım ve Temel Fark\n\nKlasik şömine, duvarla bütünleşen tek cepheli bir yapıdır. Alevler yalnızca bir yönden izlenir; mekânda belirgin bir odak noktası oluşturur. Geleneksel bileşenler olan limra taşı, mermer çerçeve ve el oyması işçiliği bu tipin ayırt edici özelliğidir.\n\nÇift taraflı şömine ise haznesi iki yönde açık olacak şekilde tasarlanır. Böylece yan yana konumlanmış ya da karşılıklı iki mekân, aynı anda hem ısıyı hem de alevi paylaşır. Bu özellik, onu bir iç mimari eleman olmaktan çıkarır ve mekânlar arası geçirgen bir bölücü elemana dönüştürür.\n\nİki tip arasındaki temel fark estetik bir tercih meselesi değil, önce mekânsal bir karardır. Şöminenin hangi iki noktayı bağlaması gerektiğini ya da yalnızca bir noktayı mı odaklayacağını belirlemeden model seçme.\n\nŞömine tipini seçmek aynı zamanda mekânla kurulacak uzun vadeli bir ilişkiyi belirlemektir. Klasik şömine yıllar içinde mekânın karakterine işler; taş, mermer ve el işçiliği zamanla daha da anlam kazanır. Çift taraflı şömine ise mimarinin bir parçası olarak kalır; duvarlar değişse de o geçirgen bağ sabit durur. Hangisini seçeceğinizi belirlerken bu uzun vadeli bakışı da hesaba katın.\n\n## Hazne Yapısı ve Yakıt Seçenekleri\n\nKlasik şömine modellerinde standart ya da ithal tek cepheli hazne kullanılır. [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/) modelinde 90 cm genişliğinde ithal hazne tercih edilmiştir; hazne seçimi mekânın boyutlarına göre projeye özel belirlenir.\n\nÇift taraflı modellerde ise hazne yapısı daha karmaşıktır. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) modelinde 120 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal hazne kullanılmıştır. [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) modelinde ise 90 cm genişliğinde aynı kapak sistemine sahip bir hazne tercih edilmiştir. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde özel üretim çift taraflı hazne yer alır. Her üç modelde de iki yönlü açılım, haznedeki hava akışı ve yanma verimliliğini farklı mühendislik gereksinimlerine taşır.\n\nYakıt tipi her iki kategoride de projeye göre belirlenir; bilinmeyen bir değeri tahmin etmeden, keşif aşamasında netleştirin.\n\nHazne genişliğinin ısıtma kapasitesine doğrudan etkisi vardır. 120 cm genişliğindeki bir çift taraflı hazne, 90 cm'lik bir hazneden belirgin biçimde daha fazla yanma yüzeyi sunar; bu da her iki mekânı da daha kısa sürede ısıtabilmek anlamına gelir. Klasik şöminede ise hazne genişliği çoğunlukla tek mekânın ısıtma ihtiyacına göre belirlenir. Sahip olduğunuz mekânın hacmini ve ısıtmayı destekleyici mi yoksa birincil kaynak olarak mı kullanacağınızı keşif öncesinde netleştirin; bu iki sorunun cevabı hazne boyutunu doğrudan şekillendirir.\n\n## Baca Gereksinimleri\n\nHer iki şömine tipi de baca gerektirir. Ancak çift taraflı modellerde baca kesiti ve çekiş hesabı daha kritik bir yer tutar. İki yönde açık olan hazne, duman atımını tek cepheli modele kıyasla daha hassas bir şekilde yönetmek zorundadır. Baca kesitinin yanlış hesaplanması hem performansı hem de güvenliği doğrudan etkiler.\n\nKlasik şömineyi mevcut bir bacaya bağlamak çoğu durumda daha kolaydır. Bina yaşı ve mevcut baca durumu uygunsa tadilat ihtiyacı daha sınırlı kalabilir.\n\nÇift taraflı şömine düşünüyorsanız bacayı önce kontrol et; bina mimari yapısıyla birlikte değerlendir. Yeni bir baca inşası gerekebileceğini baştan hesaba kat. Bu değerlendirmeyi keşif aşamasında yerinde yapmak, sonradan çıkacak sürprizleri engeller.\n\nYeni inşaat projelerde baca planlaması çok daha esnektir; baca kesiti ve yönlendirmesi şömine tipine göre baştan tasarlanabilir. Ancak mevcut bir binada çift taraflı şömine uygulamak, özellikle baca kesiti yetersizse ciddi bir yapı müdahalesi gerektirebilir. Bu durumda alternatif baca güzergâhları veya baca sacı çözümleri değerlendirilebilir. Klasik şöminede mevcut baca çoğunlukla daha az müdahaleyle kullanılabilir; buna karşın her iki tipte de baca iç yüzeyinin temiz ve sağlam olması birincil koşuldur. Keşif ekibi baca durumunu yerinde değerlendirir ve size net bir yol haritası sunar.\n\n## Tasarım ve Kaplama Malzemeleri\n\nKlasik şömineye adını veren şey malzeme işçiliğidir. [YS-200](https://www.yanarsomine.com.tr/urun/ys-200-klasik-somine/) modelinde el oyması limra taşı, [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/) modelinde ise limra taşı gövde, Emprador mermeri iç çerçeve ve kültür tuğlası üst kaplama bir arada kullanılmıştır. Bu çok katmanlı malzeme dili, mekâna geleneksel bir ağırlık ve elle hissedilen bir derinlik katar.\n\nÇift taraflı modellerde ise yüzey malzemesi genellikle daha modern bir dil izler. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) ve [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) modellerinde tüm şömine gövdesi kültür taşı kaplamadır. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde ise beyaz Muğla mermeri tercih edilmiş; bu tercih hem iki tarafa bakan gövdeye görsel hafiflik hem de zamansız bir ton kazandırmıştır.\n\nMalzeme seçimini mobilya ve zemin kaplamalarıyla birlikte değerlendir; mekânın ışık koşulları da bu kararı doğrudan etkiler.\n\nKaplama malzemesinin seçimi yalnızca estetik bir tercih değil, aynı zamanda bakım ve dayanıklılık kararıdır. Limra taşı gözenekli yapısı nedeniyle yoğun nem alan mekânlarda dikkatli kullanılmalıdır; buna karşın doğru yüzey işlemiyle onlarca yıl sorunsuz kalabilir. Muğla mermeri ve Emprador mermeri daha yoğun bir dokuya sahiptir; ısı değişimlerine karşı dirençleri yüksektir. Kültür taşı ise hem çift taraflı hem klasik modellerde sıklıkla tercih edilir; bakımı kolaydır ve mekânın ışığına bağlı olarak farklı karakterler sergileyebilir. Malzemeyi yalnızca katalogdan değil, mümkünse yerinde ve mekânınızın ışığında değerlendirin.\n\n## Mekân ve Ölçü Uyumu\n\nÇift taraflı şömine her mekânda çalışmaz. İki bölüm arasına yerleştirilecek şömineni n iki tarafından da yeterli serbest alan bırakması gerekir; mobilya yerleşimi, kapı ve pencere konumları buna göre kurgulanmalıdır. Açık planlı salon-yemek odası ya da salon-mutfak geçişleri bu tip için en verimli senaryolardır.\n\nKlasik şömine ise boyut esnekliği açısından daha geniş bir yelpazeye hitap eder. Küçük ölçekli bir oturma odası ya da kütüphanede bile dominant olmadan çalışabilir; mekânı bunaltmadan odak noktası yaratır.\n\nMekânı ölçmeden model seçme. İki ayrı mekân arasındaki duvar kalınlığı, döşeme yüksekliği ve tavan yüksekliği çift taraflı şöminede belirleyici parametrelerdir. Yanar Şömine uygulama yapan şömine markası olarak bu ölçümleri keşif aşamasında kendi ekibiyle yerinde alır ve modeli ona göre boyutlandırır.\n\nÇift taraflı şöminede yalnızca uzunluk ve genişlik değil, şöminenin konumlandırılacağı duvar ya da bölme elemanının derinliği de kritiktir. Haznesi 90 ya da 120 cm genişliğinde olan bir modelin iki tarafa bakan gövdesiyle birlikte kapladığı toplam derinlik, ince bölme duvarlarında sorun yaratabilir. Klasik şöminede ise mekânın ön cephesiyle şömine yüksekliği arasındaki oran belirleyicidir; alçak tavanlı mekânlarda yüksek bir şömine gövdesi mekânı daraltır. Tavan yüksekliğini, kapı ve pencere açıklıklarını ve mevcut mobilya yerleşim planını keşif ekibiyle paylaşın; bu veriler olmadan yapılan öneri eksik kalır.\n\n## Kurulum ve Uygulama Süreci\n\nYanar Şömine uygulama yapan şömine markasının kurulum anlayışı, tasarımı dışarıya devretmemek üzerine kuruludur. Tasarım, üretim ve uygulama aynı ekip tarafından yürütülür; sahada bir başka uygulayıcıyla karşılaşmazsınız. Bu bütünleşik yaklaşım, özellikle çift taraflı şömine gibi teknik detayın kritik olduğu projelerde hata payını azaltır.\n\nKlasik şömineyi klasik yapılı bir evin mevcut duvarına entegre etmek genellikle daha kısa bir uygulama süreci gerektirir. Ancak el oyması limra taşı gibi hassas malzemelerin yerinde montajı ciddi bir işçilik gerektirir; bu titizlik keşif aşamasında da gözetilir.\n\nÇift taraflı şöminede ise iki yönlü hazne montajı, baca bağlantısı ve çift taraflı yüzey kaplaması aynı anda yönetilmesi gereken bir süreçtir. İşin yapı tarafına girmeden önce ücretsiz keşif randevusu al; ne kadar yapı işi gerekeceğini yerinde netleştir.\n\n## Kullanım ve Bakım\n\nKullanım alışkanlığı iki tip arasındaki kararda göz ardı edilen bir etkendir. Klasik şömine, geleneksel bir kullanım ritmine uygundur: odun hazırlanır, ateş yakılır, birkaç saatlik oturma seansı boyunca yanmaya devam eder. Hazne ve baca temizliği periyodik olarak yapılır; limra taşı ve mermer yüzeyler de kendi bakım döngüsünü gerektirir.\n\nÇift taraflı şöminede asansör kapak ve yan açılım mekanizmaları ek bakım noktaları oluşturur. Her iki taraftaki birikim kontrolünün ayrı ayrı yapılması gerekir. Kapak mekanizmasının performansı, düzenli periyodik kontrolle korunur.\n\nHer iki tipte de kullanım sonrası soğuma süresine saygı göster; sıcak külleri erken temizleme. Yılda en az bir kez profesyonel baca temizliği yaptır.\n\nÇift taraflı şöminede yoğun kullanım dönemlerinde her iki taraftaki cam yüzeyler de kirlenebilir; bu yüzeyler için şöminelere uygun özel temizleme ürünleri kullanın, standart cam temizleyicilerden kaçının. Asansör kapak mekanizması mevsim başında kontrol edilmeli, hareket eden parçalar üretici önerisine göre bakıma tabi tutulmalıdır. Klasik şöminede el oyması yüzeyler toz tutabilir; düzenli fırçalama ve yılda bir kez taş bakım ürünüyle silinmesi taşın dokusunu ve rengini korur. Her iki tipte de ateş yakma sıklığı yüksekse baca temizleme aralığını kısalt; sezonda birden fazla kez profesyonel temizlik gerekebilir.\n\n## Hangi Ev Tipine Hangisi Uygun?\n\nMimari pratikte iki tip net olarak ayrışan senaryolara karşılık gelir.\n\nÇift taraflı şömine; büyük ölçekli villalarda, iki bölümü birleştirmek istenen çift katlı dublekslerde ve özellikle tasarımın iki mekân arasında geçirgen bir görsel süreklilik kurduğu projelerde işlevini tam anlamıyla yerine getirir. Yanar Şömine uygulama yapan şömine markasının [çift taraflı kategorisindeki](https://www.yanarsomine.com.tr/urun-kategori/somineler/cift-tarafli-somine/) modeller tam bu tür projelere yönelik tasarlanmıştır.\n\nKlasik şömine ise geleneksel konutlarda, tarihi yapılarda ve dekorunu belirgin bir kimliğe oturtmak isteyen modern evlerde kendine güçlü bir yer bulur. Özellikle kütüphane, çalışma odası ya da ağırlıklı olarak kullanılan ana oturma odası gibi mekânlar klasik şömineyle çok daha doğal bir dil kurar. Yanar Şömine uygulama yapan şömine markasının [klasik kategorisindeki](https://www.yanarsomine.com.tr/urun-kategori/somineler/klasik-somine/) limra taşı ve mermer işçiliği bu ihtiyacı karşılıyor.\n\nEv tipini değil, o evdeki mekânsal ilişkiyi ve gündelik kullanım senaryosunu belirle. Şömine seçimi oradan başlar.\n\n## Karar: Hangisini Seçmelisiniz?\n\nMekânınız iki ayrı bölümden oluşuyorsa ve bu iki bölümün hem görsel hem ısıl olarak birbirine bağlanmasını istiyorsanız çift taraflı şömine seçin. Hazne boyutunu, baca kesitini ve mimari konumlandırmayı yerinde değerlendirmeden karar vermeyin; teknik gereksinimler bu tipte belirleyicidir.\n\nMekânınız tekse ve malzemenin, işçiliğin ve geleneksel mimari dilin ön planda olmasını istiyorsanız klasik şömine daha doğru bir tercih olacaktır. Limra taşından el oyması bir şömine, uzun vadede mekânın kimliğini şekillendiren bir unsur hâline gelir.\n\nHer iki durumda da başlangıç noktanız aynı olmalı: ücretsiz keşif. Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana her projeye yerinde ölçü ve önerisiyle başlıyor; sabit fiyat listesi değil, projeye özel teklif sunuyor. Hafta içi ve Cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefonu arayarak randevu alabilirsiniz."
+}

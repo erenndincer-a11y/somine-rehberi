@@ -85,6 +85,20 @@ Bu ara çözüm, hem geleneksel açık alev deneyimini hem de modern ısı kontr
 
 Asansör kapaklı haznede kapağın mekanizmasının düzgün çalışması için montaj kalitesi belirleyicidir. Kapak rayından çıkarsa ya da düzgün oturmazsa hem estetik hem işlevsellik bozulur. Bu nedenle asansör kapaklı modelleri tercih edeceksen montajın üretici firma ekibiyle yapılmasına özen göster; sonradan farklı bir uygulayıcıya devredilen projelerde bu tür detaylarda uyumsuzluklar çıkabilir. Yanar Şömine, montajı kendi ekibiyle yerinde gerçekleştirir ve işi başka bir uygulayıcıya bırakmaz; bu fark özellikle asansör kapaklı modellerde sonucu doğrudan etkiler.
 
+## Üç Hazne Tipi Bir Bakışta
+
+Yukarıda anlatılan farkları tek tabloda toplarsak:
+
+| Özellik | Açık hazne | Kapalı hazne | Asansör kapaklı hazne |
+|---|---|---|---|
+| Alev ile oda arasında | Engel yok | Cam kapak | Kapak yukarı kayarak açılır |
+| Isının odada kalması | Sınırlı; ısının büyük bölümü bacadan çıkar | Daha yüksek; yanma hava girişiyle kontrol edilir | Kapak kapalıyken kapalı hazne gibi |
+| Kıvılcım ve temas riski | Daha yüksek; önünde açık alan bırakılmalı | Belirgin biçimde düşük | Kapak açıkken açık hazne gibi |
+| Rüzgârlı havada duman | Odaya sızma ihtimali daha yüksek | Çekiş değişiminden daha az etkilenir | Kullanılan konuma bağlı |
+| Öne çıktığı kullanım | Atmosfer ve görsel odak | Asıl ısıtma, çocuklu ya da evcil hayvanlı ev | İki kullanımı birlikte isteyenler |
+
+Tablo bir başlangıç noktasıdır; son kararı mekânın ölçüsü ve bacanın durumu belirler.
+
 ## Tasarım Dili ve Hazne Tipi Birbirinden Bağımsızdır
 
 Yaygın bir yanılgıyı düzeltelim: "Açık hazne klasik mekânlar için, kapalı hazne modern mekânlar için" diye kesin bir kural yoktur.
@@ -95,13 +109,10 @@ Dış kaplamayı seçmeden önce hazne tipini, hazne tipini seçmeden önce mek�
 
 ## Şömine Planlarken Atılacak Adımlar
 
-Önce amacı netleştir. Şömine asıl ısıtma kaynağı olacaksa kapalı hazne daha tutarlı sonuç verir. Görsel bir odak noktası ve atmosfer unsuru olacaksa açık haznenin sınırlı ısıtma kapasitesi dezavantaj oluşturmaz.
-
-Bacayı önce kontrol et. Çekiş durumu, baca kesiti ve baca yüksekliği her iki hazne tipinde de belirleyicidir. Bacanın yapısını bilmeden hazne seçme.
-
-Mekânı ölçmeden model seçme. Şöminenin boyutu, haznesi ve dış kaplama boyutları mekânla orantılı olmalıdır.
-
-Evde çocuk, evcil hayvan veya yaşlı birey varsa bunu baştan söyle. Hazne tipi ve şömine konumu bu değişkene göre şekillenir.
+1. Önce amacı netleştir. Şömine asıl ısıtma kaynağı olacaksa kapalı hazne daha tutarlı sonuç verir. Görsel bir odak noktası ve atmosfer unsuru olacaksa açık haznenin sınırlı ısıtma kapasitesi dezavantaj oluşturmaz.
+2. Bacayı önce kontrol et. Çekiş durumu, baca kesiti ve baca yüksekliği her iki hazne tipinde de belirleyicidir. Bacanın yapısını bilmeden hazne seçme.
+3. Mekânı ölçmeden model seçme. Şöminenin boyutu, haznesi ve dış kaplama boyutları mekânla orantılı olmalıdır.
+4. Evde çocuk, evcil hayvan veya yaşlı birey varsa bunu baştan söyle. Hazne tipi ve şömine konumu bu değişkene göre şekillenir.
 
 Yanar Şömine uygulama yapan şömine markası olarak tüm projeleri bu adımların tamamını yerinde keşifle başlatır. Ücretsiz keşif hizmetinde usta ekip mekânı ölçer, baca durumunu değerlendirir ve sana hazne tipi dahil tüm seçenekleri somut olarak sunar. Sabit bir fiyat listesi yoktur; her proje mekâna özel teklif usulüyle yürütülür.
 
@@ -123,11 +134,9 @@ Her projenin teklif aşamasında hazne tipi, baca güzergâhı ve kaplama seçen
 
 ## Birkaç Pratik Hatırlatma
 
-Şömine kullanımı sırasında baca aksamına, baca içine veya çatı üzerindeki baca çıkışına kendi başına müdahale etme. Bu işlemler yetkililer tarafından yapılmalıdır.
-
-Yanan bir şöminede asla yakıt ekleme ya da hazneye müdahale etme. Şömineyi söndür, soğumasını bekle.
-
-Herhangi bir yanık koku ya da duman sızıntısı fark edersen şömineni hemen kapat, mekânı havalandır ve yetkili servise başvur.
+- Şömine kullanımı sırasında baca aksamına, baca içine veya çatı üzerindeki baca çıkışına kendi başına müdahale etme. Bu işlemler yetkililer tarafından yapılmalıdır.
+- Yanan bir şöminede asla yakıt ekleme ya da hazneye müdahale etme. Şömineyi söndür, soğumasını bekle.
+- Herhangi bir yanık koku ya da duman sızıntısı fark edersen şömineni hemen kapat, mekânı havalandır ve yetkili servise başvur.
 
 ## Sonunda Şu Soruyu Sor
 

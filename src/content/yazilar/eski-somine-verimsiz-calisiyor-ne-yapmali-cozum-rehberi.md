@@ -45,6 +45,17 @@ Teknik bir tanı koymaya çalışmak yerine önce şunu sor: Bu durum ilk tutuş
 
 ## Belirtiye Göre Çözüm
 
+Aşağıdaki tablo, sorunun ortaya çıktığı anı ve her birinde ilk bakılacak noktayı özetliyor; ayrıntılar alt başlıklarda.
+
+| Sorun ne zaman çıkıyor? | Olası neden | Senin yapabileceğin güvenli kontrol | Ne zaman uzman? |
+|---|---|---|---|
+| İlk tutuşturmada duman, zayıf alev | Soğuk baca, zayıf çekiş, nemli odun | Kuru odunla küçük bir ateş dene | Duman her tutuşturmada geri tepiyorsa |
+| Yanarken cam hızla kararıyor | Nemli odun, yetersiz hava girişi | Hava ayar kapakçığını üretici önerisine getir | Kuru odun ve doğru ayara rağmen sürüyorsa |
+| Oda yeterince ısınmıyor | Hazne ile mekân ölçüsü uyumsuz | Mekânda değişiklik olup olmadığını not al | Hazne-baca oranının değerlendirilmesi için |
+| Söndükten sonra boğucu koku | Yanma gazlarının mekânda kalması | Mekânı havalandır, kullanımı ertele | Koku tekrarlıyorsa |
+| Rüzgârlı havada ya da mevsim başında duman | Bacanın dış hava koşullarına hassasiyeti | Olduğu günü ve hava koşulunu not al | Mevsimsel kalıp sürüyorsa |
+| Kaplamada çatlak veya renk değişimi | Isıl yorulma, yapısal eskime | Şömine soğukken gözle bak, not al | Hemen; kullanmayı bırak |
+
 ### İlk Tutuşturmada Sorun Çıkıyorsa
 
 Şömineyi yeni yaktın ve duman odaya dolmaya başladı. Alev tutmuyor ya da tuttuğunda bile zayıf, cılız bir görünüm var.
@@ -107,7 +118,7 @@ Aşağıdaki durumlarda mutlaka uzman çağır, işlemi kendin deneme:
 
 ## Sorun Tekrarlıyorsa: Şöminenin Kendisi Yeterli mi?
 
-Kullanım alışkanlıklarını değiştirdin, kuru odun denedin, hava ayarını düzelttihttps ama sorun devam ediyor. Bu noktada şunu sormak gerekir: şömine baştan doğru projelendirilmiş miydi?
+Kullanım alışkanlıklarını değiştirdin, kuru odun denedin, hava ayarını düzelttin ama sorun devam ediyor. Bu noktada şunu sormak gerekir: şömine baştan doğru projelendirilmiş miydi?
 
 Hazne büyüklüğü, baca kesiti ve ısıtılacak mekânın hacmi birbiriyle belirli bir denge içinde olmalıdır. Bu denge baştan kurulmamışsa hiçbir kullanım alışkanlığı ve küçük düzeltme kalıcı sonuç vermez; çünkü sorun tek bir parçada değil, sistemin bütününde gizlidir. Eski bir şömine yıllar içinde defalarca küçük müdahalelerle idare edilmeye çalışılabilir; ama bu müdahalelerin birikimi genellikle baştan doğru planlanmış yeni bir şöminenin maliyetini aşar.
 

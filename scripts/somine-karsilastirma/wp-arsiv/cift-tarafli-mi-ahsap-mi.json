@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "Çift Taraflı Şömine mi Ahşap Şömine mi? Doğru Seçim Kılavuzu",
+  "description": "Çift taraflı ve ahşap şömine arasındaki farkları keşfet: hazne, baca, tasarım, mekân uyumu ve kurulum sürecini karşılaştırıyoruz.",
+  "keyPoints": [
+   "Çift taraflı şömine iki mekânı aynı anda ısıtır ve görsel bağlar; ahşap şömine ise tek mekânda odak noktası oluşturur ve malzeme zenginliğiyle öne çıkar.",
+   "Ahşap şömineyi tanımlayan unsur kaplama malzemesidir; çift taraflıyı tanımlayan ise haznesi ve mekândaki konumudur.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye özgü tasarım ve uygulama sunar; sabit katalog fiyatı yoktur.",
+   "Hangi şömine tipinin doğru olduğunu anlamak için önce mekânın planını, baca durumunu ve kullanım alışkanlığını netleştirmek gerekir."
+  ],
+  "faq": [
+   {
+    "q": "Çift taraflı şömine ile ahşap şömine arasındaki temel fark nedir?",
+    "a": "Çift taraflı şömine, iki ayrı mekânı ya da bir mekânın iki bölgesini aynı anda gören bir hazneyle çalışır; salonla mutfak arası duvar veya oturma alanıyla yemek alanı gibi geçiş noktalarına uygundur. Ahşap şömine ise kaplamada ahşap, limra taşı veya mermer gibi malzemelerin öne çıktığı, geleneksel ya da doğal atmosfer yaratan tek cepheli bir tasarım biçimidir; tek bir mekânın odak noktasını belirler."
+   },
+   {
+    "q": "İkisi de odun yakar mı?",
+    "a": "Her iki tip de katı yakıtlı (odun) hazneyle üretilebilir; ancak çift taraflı modellerde hazne seçimi daha kritiktir çünkü iki yönden hava akışı ve yanma dengesi sağlanmalıdır. Ahşap şömine kategorisinde yer alan modeller genel olarak klasik odunlu hazneyle çalışacak biçimde tasarlanır. Her iki durumda da baca bağlantısı zorunludur; baca mevcut değilse keşif aşamasında alternatif çözümler değerlendirilir."
+   },
+   {
+    "q": "Hangi mekânlar çift taraflı şömineye uygundur?",
+    "a": "Çift taraflı şömine en çok açık planlı yaşam alanlarında, mutfak-salon geçişlerinde, çalışma odası ile oturma odasını birbirinden ayıran cam ya da taş duvarlarda işe yarar. Mekânın toplam hacmi ve baca konumu projeyi doğrudan belirler; bu yüzden yerinde keşif yapılmadan model seçmek doğru sonuç vermez."
+   },
+   {
+    "q": "Ahşap şömine modern bir eve uyar mı?",
+    "a": "Uyar; ancak bunu belirleyen kaplamada kullanılan malzeme ve formun ne kadarının ahşap ne kadarının taş veya mermer olduğudur. YS-219 gibi modellerde uşak mermeri ve el oyması detaylar öne çıkarken bazı tasarımlar limra taşıyla daha sade bir hat izleyebilir. Özel ölçü üretim avantajı sayesinde kapsamlı modifikasyon mümkündür."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece-Kumburgaz'da tasarım, üretim ve uygulamayı kendi bünyesinde yürütür. Sabit fiyat listesi yoktur; her proje için ücretsiz keşif yapılır, yerinde ölçüm alınır ve buna göre teklif sunulur. Kurulum başka bir uygulayıcıya devredilmez; Yanar Şömine ekibi işi baştan sona tamamlar."
+   },
+   {
+    "q": "Çift taraflı şöminenin bakımı daha mı zor?",
+    "a": "Çift taraflı hazneler iki yönden erişim gerektirdiğinden temizlik ve kül alma işlemi biraz daha dikkat ister; özellikle kapaklı modellerde kapak mekanizmasının periyodik kontrolü önerilir. Ahşap kaplamalı şöminelerde ise ahşap yüzeylerin rutubetten korunması ve yılda bir kez yüzey bakımının yapılması gerekir. Her iki tipte de baca temizliği ihmal edilmemeli; sezonu kapatmadan önce baca içi kontrolü yaptırılmalıdır."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Çift taraflı: özel/ithal çift taraflı hazne, odun veya projeye göre",
+     "Ahşap şömine: klasik odunlu hazne, katı yakıt"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Çift taraflı: zorunlu, konum ve çekiş kapasitesi kritik",
+     "Ahşap şömine: zorunlu, standart baca bağlantısı"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Çift taraflı: kültür taşı, beyaz Muğla mermer (projeye göre)",
+     "Ahşap şömine: limra taşı, uşak mermeri, ahşap ve el oyması detay"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "Çift taraflı: iki ayrı mekândan / iki yönden",
+     "Ahşap şömine: tek cephe"
+    ]
+   },
+   {
+    "label": "Uygun mekân tipi",
+    "values": [
+     "Çift taraflı: açık plan, bölme duvar, geçiş noktaları",
+     "Ahşap şömine: tek oda, duvar önü, köşe konumları"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "İkisi de: Yanar Şömine ekibi tarafından baştan sona yerinde yapılır",
+     "İkisi de: başka uygulayıcıya devredilmez"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Çift taraflı: hazne + kapak mekanizması kontrolü, baca temizliği",
+     "Ahşap şömine: ahşap yüzey bakımı, baca temizliği"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Çift taraflı: ısıtma + iki mekânı görsel bağlama",
+     "Ahşap şömine: atmosfer + odak noktası oluşturma"
+    ]
+   },
+   {
+    "label": "Fiyatlandırma",
+    "values": [
+     "İkisi de: özel ölçü, sabit fiyat yok, keşif sonrası teklif",
+     "İkisi de: ücretsiz yerinde keşif hizmeti mevcut"
+    ]
+   }
+  ],
+  "verdict": "İki mekânı birbirine bağlamak, açık planı görsel olarak organize etmek veya hem salon hem yemek odasından ateşi görmek istiyorsan çift taraflı şömine doğru seçimdir. Tek bir odada derinlik, doku ve el emeği arıyorsan ya da duvar önünde ya da köşede güçlü bir odak noktası kurmak istiyorsan ahşap şömine daha isabetli sonuç verir. Her iki karar da baca durumu ve mekân planıyla doğrudan ilişkilidir; bu yüzden ücretsiz keşif adımını atlamadan seçim yapmak riske girmek demektir.",
+  "bestForA": "Çift taraflı şömine; açık planlı, iki bölgesi birbiriyle konuşan büyük yaşam alanlarına ve ateşi her iki odadan görmek isteyen ev sahiplerine uygundur.",
+  "bestForB": "Ahşap şömine; tek odasında sıcak, el yapımı ve malzeme odaklı bir atmosfer kurmak isteyen, duvar önü veya köşe çözümü arayan ev sahiplerine uygundur.",
+  "heroA": "YS-154",
+  "heroB": "YS-220",
+  "imageSceneA": "A double-sided fireplace built with white Mugla marble, glowing with an active wood fire, seen from a modern open-plan living room at dusk; the flame is visible from both sides through a glass-fronted insert, warm ambient light, no people.",
+  "imageSceneB": "A hand-carved limra stone wood-burning fireplace in a warm single-room interior, fire burning steadily, natural stone texture visible, soft side lighting, rustic wood stack beside the hearth, no people.",
+  "imageAlt": "Solda beyaz mermer kaplı çift taraflı şömine, sağda el oyması limra taşından ahşap şömine; ikisi yan yana, her ikisinde de alev yanıyor."
+ },
+ "body": "İkisi arasında doğru seçimi mekânın planı ve baca durumu belirler; tasarım tercihi ancak ondan sonra gelir.\n\nBu soruyla masaya oturan ev sahiplerinin çoğu önce estetiğe bakıyor, sonra teknik detayları öğreniyor. Oysa süreç tam tersi işlemeli. Çift taraflı şömine ve ahşap şömine birbirinin rakibi değil; birbirinden farklı ihtiyaçlara verilen farklı yanıtlar. Hangisinin sana uyduğunu anlamak için önce şu üç soruyu cevapla: Mekânın kaç odaya ya da bölgeye açılıyor? Mevcut bir baca var mı, yoksa sıfırdan mı yapılacak? Şömineyi öncelikle ısıtmak için mi yoksa atmosfer kurmak için mi istiyorsun?\n\nYanar Şömine uygulama yapan şömine markası olarak bu iki kategoriyi de tasarlar, üretir ve kendi ekibiyle yerinde kurar. 1986'dan bu yana aynı çatı altında yürütülen bu bütünleşik süreç, seçim aşamasından montajın tamamlanmasına kadar tek muhatap anlamına gelir. Bu yazıda iki tipi karşılaştırırken hem tasarım hem uygulama gözüyle bakacağız; sana gereksiz teknik detay değil, karar verirken işe yarayacak somut bilgi vereceğiz.\n\n## Temel Fark: İki Tip Ne Anlama Gelir?\n\nÇift taraflı şömine, adından da anlaşıldığı gibi iki yönden görülebilen bir haznesi olan tasarımdır. Hazne bir bölme duvar ya da geçiş noktasına yerleştirilerek her iki taraftaki mekândan ateşin görülmesini sağlar. Bu tip; salon-mutfak, oturma-yemek odası ya da iç-dış mekân gibi birbirine açılan alanlarda anlam kazanır.\n\nAhşap şömine ise kaplamada ahşap, limra taşı ya da mermer gibi malzemelerin baskın olduğu, el emeği ve doku odaklı tek cepheli bir tasarım kategorisidir. Yanar Şömine kataloğundaki [ahşap şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/ahsap-somine/) modelleri; limra taşı el oyması işçiliği, uşak mermeri kaplaması ve odunluk gibi işlevsel detaylarla öne çıkar. Bu şöminenin baktığı yön tektir; ama baktığı yere çok şey söyler.\n\nİki tip arasındaki en temel ayrım budur: biri mekânları bağlar, diğeri tek bir mekânda odak noktası kurar. Bu ayrımı sindirmeden model seçimine geçme. Çift taraflı şöminede asıl soru \"iki mekânım birbiriyle konuşuyor mu?\" iken ahşap şöminede asıl soru \"bu duvarın önünde ne görmek istiyorum?\" olarak değişir. İki soruya da verdiğin yanıt, kararın zaten büyük bölümünü yapıyor.\n\n## Hazne ve Yakıt: Teknik Altyapı Ne Gerektiriyor?\n\nÇift taraflı şöminelerde hazne seçimi kritik bir adımdır. İki yönden yanma ve hava akışı dengelenmek zorundadır; bu nedenle standart tek cepheli hazneler bu tip için kullanılmaz. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) modelinde 120 cm genişliğinde çift taraflı, asansör kapaklı ve yan açılımlı ithal hazne kullanılmıştır. [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) ise aynı özelliklerde 90 cm genişliğinde bir hazneyle üretilmiştir. Bu iki modeli yan yana koyduğunda haznedeki 30 cm'lik fark, mekânın toplam hacmine ve baca kapasitesine göre nasıl farklı bir seçim gerektirdiğini somut olarak gösteriyor. Küçük bir mekâna 120 cm hazne koymak ısıyı dengelemez; büyük bir mekâna 90 cm hazne koymak ise görsel ölçeği bozar.\n\n[YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde ise beyaz Muğla mermer kaplamayla birlikte özel üretim çift taraflı hazne tercih edilmiş; bu hazne projeye özel üretim olduğunu işaret ediyor. Standart katalog haznesi yerine özel üretim hazne tercih edildiğinde mekânın gerçek ölçüleri tasarımı yönlendirir; bu da keşif adımını atlamanın neden mümkün olmadığını açıklıyor.\n\nAhşap şömine kategorisinde hazne yapısı genel olarak klasik odunlu tasarıma dayanır. Yakıt odundur; hazne kapasitesi ve ızgara yapısı projeye göre belirlenir. Her iki tipte de baca bağlantısı zorunludur. Baca yoksa sıfırdan çözüm planlanmalı; bu da keşif aşamasında değerlendirilmesi gereken bir başlık.\n\nBacayı önce kontrol et. Mevcut baca tipi, çapı ve çekiş gücü seçilecek hazneni doğrudan belirler. Çift taraflı haznelerde baca çekişi tek cepheliye kıyasla daha hassas çalışır; baca yetersizse haznenin iki yönlü performansı düşer. Bu teknik detay yerinde keşifle netleşir, tahminle değil.\n\n## Tasarım ve Malzeme: Görsel Dil Nereye Çekiyor?\n\nÇift taraflı şömine modellerinde kaplama malzemesi genellikle kültür taşı ya da mermerdir. YS-155 ve YS-156'da tamamı kültür taşı kaplama görülürken YS-154'te beyaz Muğla mermer kullanılmış. Bu malzeme tercihleri modern bir görsel dil oluşturur; düz hatlar, düşük profil, sade yüzeyler. Kültür taşı dış cephe ve iç mekânda uzun süredir kullanılan dayanıklı bir kaplama malzemesidir; ısıya karşı performansı ve bakım kolaylığı onu şömine yüzeylerinde işlevsel bir tercih hâline getirir.\n\nAhşap şömine kategorisi farklı bir estetik sunar. [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/) modelinde limra taşından el oyması işçilik ve odunluk detayı bir arada görülür. [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/) ise uşak mermerinden el oyması orta boy bir tasarım olarak öne çıkar. [YS-218](https://www.yanarsomine.com.tr/urun/ys-218/) limra taşından köşe konumlama ve alt odunluklu yapısıyla farklı bir yerleşim çözümü sunar. El oyması detaylar makinenin değil ustanın izini taşır; bu farkı mekânda hissedebilirsin.\n\nAhşap şömineler, kaplama malzemesinin dokusu ve el oyması detaylar sayesinde odaya organik bir sıcaklık katar. Çift taraflı şömineler ise mekânlar arası geçişi vurgulayan sade ama etkili bir mimari öğe olarak çalışır. Hangisi sana daha yakın hissettiriyorsa o tipin mekânına uyup uymadığını test et; tersi sırayla gitme.\n\nMalzeme seçimi aynı zamanda uzun vadeli bir karardır. Limra taşı hafif gözenekli yapısıyla sıcak bir doku sunarken uşak mermeri daha yoğun ve yansımalı bir yüzey verir. Çift taraflı modellerdeki kültür taşı ise pürüzlü yüzeyi ve renk çeşitliliğiyle mekânın aydınlatma düzeniyle etkileşime girer. Bu nüansları yerinde görmeden karar vermek güçtür; katalog fotoğrafları başlangıç için yeterlidir ama son karar için değil.\n\n## Mekân ve Ölçü Uyumu: Hangi Ev Planı Hangisine Uyar?\n\nÇift taraflı şömine için doğru mekân; iki bölgenin bir bölme duvarda ya da geçiş açıklığında birleştiği, her iki taraftan da şömineye 2-3 metre mesafenin korunabildiği geniş açık planlı alanlardır. Dar koridorlar, küçük odalar ya da tek cepheli duvarlar bu tip için elverişli değildir. Haznenin iki tarafa eşit ışık ve ısı dağıtması gerektiğinden mekânın simetrik okunması önemlidir.\n\nAhşap şömine daha esnek bir yerleşim sunar. YS-218'de görüldüğü gibi köşeye de konumlanabilir; tek bir odanın duvar önüne de oturabilir. Alt odunluklu tasarımlar, şömineyi günlük kullanımda pratik kılan bir özellik ekler. Orta büyüklükte bir salon, bir kütüphane odası ya da rustik karakterli bir yaşam alanı ahşap şömine için ideal zemin oluşturur.\n\nMekânı ölçmeden model seçme. Çift taraflı şöminede haznenin iki tarafa doğru oturması için duvar kalınlığı ve mekân derinliği hesaba katılmalıdır. Ahşap şöminede ise köşe mi, duvar önü mü, kaç santimetre bacak açıklığı bırakılacak gibi yerleşim soruları önce yanıtlanmalı.\n\nÇift taraflı şöminede duvar kalınlığı da göz ardı edilmemesi gereken bir değişkendir. Haznenin iki tarafa doğru oturabilmesi için duvarın belirli bir kalınlık ve taşıma kapasitesine sahip olması gerekir. Yeni inşaat projelerde bu duvar tasarım aşamasında planlanabilir; mevcut binalarda ise yapısal durum keşifle değerlendirilir. Ahşap şöminede ise duvar önü ya da köşe konumu daha esnek bir yapısal gereksinim anlamına gelir; duvarın taşıyıcı olup olmadığı değil, önünde yeterli serbest alan olup olmadığı önemlidir.\n\n## Kurulum ve Uygulama Süreci: Sahada Ne Olur?\n\nŞömine seçiminde tasarım kadar uygulama süreci de belirleyicidir. İki tip de baca bağlantısı, kaplama montajı, hazne yerleştirme ve bağlantı testleri gerektiren çok aşamalı bir kurulum sürecine sahiptir.\n\nYanar Şömine uygulama yapan şömine markası olarak bu süreci başından sonuna kendi ekibiyle yürütür. Tasarım burada yapılır, üretim burada yapılır, montaj da Yanar Şömine ekibi tarafından yerinde tamamlanır. İş başka bir uygulayıcıya devredilmez; bu önemli bir ayrıntı çünkü uygulamayı farklı bir ekip üstlendiğinde sorumluluk sınırları muğlaklaşır.\n\nÇift taraflı şöminelerde kurulum; duvar açıklığının hazneye uygun biçimde hazırlanmasını, iki taraflı kaplama montajını ve hazne mekanizmasının (asansör kapak, yan açılım gibi) test edilmesini içerir. Ahşap şöminelerde ise el oyması veya işlenmiş taş unsurların sahaya getirilmesi ve yerine uyum sağlayacak biçimde monte edilmesi dikkat ister.\n\nHer iki tip için de süreç ücretsiz keşifle başlar: yerinde ölçüm alınır, baca değerlendirilir, tasarım seçenekleri konuşulur, ardından projeye özel teklif sunulur. Keşif randevusu almak için (0212) 884 13 49 numaralı hattı arayabilirsin; çalışma saatleri Pazartesi-Cumartesi 09:00-19:00.\n\n## Kullanım ve Bakım: Uzun Vadede Ne Beklenmeli?\n\nKullanım kolaylığı açısından iki tip arasında belirgin farklar var. Çift taraflı haznelerde, özellikle asansör kapaklı modellerde, kapak mekanizmasının periyodik kontrolü gerekir. Kül temizliği iki yönden de ulaşılabilir biçimde düşünülmüş olmalı; bunu keşif aşamasında sormayı unutma.\n\nAhşap şömine kategorisinde bakım öncelikle yüzey malzemesine bağlı olarak şekillenir. Limra taşı yüzeyler doğal ve gözenekli bir yapıya sahip olduğundan leke ve rutubet konusunda dikkatli olunmalı; yılda bir yüzey bakımı önerilir. Uşak mermeri daha yoğun bir taş yapısı sunar; bununla birlikte keskin kimyasallardan uzak tutulmalıdır.\n\nHer iki tipte baca bakımı aynı prensiple işler: sezon başında ve gerektiğinde yılda bir baca içi kontrolü ve temizliği ihmal edilmemeli. Baca ihmal edildiğinde hem verim düşer hem de karbon birikimi güvenlik riski oluşturur. Bu bakımı da keşif sürecinde soruabilirsin; Yanar Şömine ekibi bu konuda yönlendirme yapar.\n\nAhşap şömine kullanımında başka bir pratik detay daha var: odunluklu modeller günlük kullanımda doğrudan işlevsel bir kolaylık sağlar. YS-218 ve YS-220'de görülen alt odunluk bölmesi, odunu ayrı bir alanda depolamak yerine şömineyle entegre tutmanı sağlar. Bu küçük detay hem görsel düzeni korur hem de tutuşturma sürecini hızlandırır.\n\nMevsim geçişlerinde her iki şömine tipinde de hazne içi kontrol önerilir. Uzun süreli kullanım dışı kalma; özellikle kışın sonunda şömineyi kapattığında hazne içinde nem birikmesine yol açabilir. Sezonu kapatmadan önce son yakmayı yüksek ateşte yaparak baca ve hazne içini iyice kurutmak uzun vadede bakım yükünü azaltır.\n\n## Hangi Ev Tipine Hangisi Uyar?\n\nŞimdi somutlaştıralım. Eğer evin açık planlıysa, mutfakla salon arasında bir bölme duvar varsa ya da iki oturma bölgesini görsel olarak birbirine bağlamak istiyorsan çift taraflı şömine mantıklı seçenektir. Büyük hacimli modern villalar, dubleks daireler ya da yeni inşa edilen konutlarda baca ve duvar konumu tasarım aşamasında planlanabiliyorsa çift taraflı şömine mekânı ikiye bölen değil, ikisini birleştiren bir öğeye dönüşür.\n\nAhşap şömine ise farklı bir ev profiline hitap eder. Dağ evi, kıyı yazlığı, bahçeli villa ya da geleneksel çizgilerini koruyan bir daire; bu mekânların duvarlarında ahşap şömine çok daha yerinde durur. El oyması limra taşı ya da uşak mermeri, evin kimliğiyle zaten konuşan bir malzeme olduğunda şömine mekâna entegre olur, üzerine eklenmez.\n\nModern bir dairede de ahşap şömine kullanılabilir; bu kararı belirleyen evdeki genel tasarım dili. Eğer evde doğal malzeme, el yapımı detay ve sıcak doku zaten varsa ahşap şömine güçlü bir devam unsurudur. Yoksa çift taraflı modellerin sade ve baskın malzeme yapısı daha uyumlu sonuç verebilir.\n\n## Karar: Hangisini Seçmelisin?\n\nYanar Şömine uygulama yapan şömine markası olarak bu iki kategoriyi de tasarlar, üretir ve kendi ekibiyle yerinde kurar. Dolayısıyla \"hangisi daha iyi\" sorusu burada yanlış soru; doğru soru şu: hangi mekân için, hangi ihtiyaç için?\n\nİki mekânı birbirine görsel ve ısıl olarak bağlamak istiyorsan, açık planın sana izin verdiği bir bölme duvarın varsa ve modern bir dil arıyorsan [çift taraflı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/cift-tarafli-somine/) doğru yanıt. Tek bir odada doku, el emeği ve sıcak bir odak noktası istiyorsan, duvar önü ya da köşe çözümü yeterliyse [ahşap şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/ahsap-somine/) seni doğru yere taşır.\n\nKarar sürecinde aklında tut: çift taraflı şöminede baca konumu ve duvar yapısı kararı teknik olarak kısıtlayabilir. Ahşap şöminede ise mekânın genel tasarım dili kaplama ve form seçimini belirler. İkisinde de doğru başlangıç noktası yerinde keşiftir.\n\nYanar Şömine uygulama yapan şömine markasında her proje keşifle başlar. Mekânına gelinir, baca değerlendirilir, ölçüler alınır. Oradan sonra doğru model sana teklif edilir. Sabit katalog fiyatı yok; sana özel üretim, sana özel teklif.\n\nKarar vermeden önce bir adım at: (0212) 884 13 49 numarasını ara, ücretsiz keşif randevusu al. Çalışma saatleri Pazartesi-Cumartesi 09:00-19:00. Mekânını görünce hangi şömineye uyduğu zaten netleşir.\n\nYanar Şömine uygulama yapan şömine markasının tüm kategorilerini ve modellerini görmek için [yanarsomine.com.tr](https://www.yanarsomine.com.tr) adresini ziyaret edebilirsin."
+}

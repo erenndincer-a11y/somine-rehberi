@@ -67,6 +67,10 @@ YALNIZCA şu JSON'u döndür (başka metin, kod çiti yok):
    {{"tur": "liste", "paragraflar": ["<paragraf 1'in BİREBİR tam metni>", "<paragraf 2>", "..."], "numarali": false}}
    - Yalnızca ARDIŞIK, her biri kısa (1-3 cümle) ve aynı türden öğe sayan 3-7 paragrafı seç (adımlar, uyarılar, kontrol maddeleri).
    - Paragraf metnini kelimesi kelimesine aynen kopyala; değiştirme. Adım sırası anlatıyorsa numarali: true.
+3) Uygun ardışık kısa paragraf YOKSA liste yerine bölüm sonuna özet liste ekle:
+   {{"tur": "ozet_liste", "baslik": "<mevcut ## / ### başlık, BİREBİR>", "giris": "<listeyi tanıtan kısa cümle>",
+     "maddeler": ["...", "..."], "numarali": false}}
+   - 3-6 madde; her madde o bölümde ZATEN yazan bir bilgiyi tek cümleyle özetler. Yeni bilgi, sayı, ürün ya da öneri ekleme.
 
 Kurallar: hiçbir paragrafı silme, kısaltma ya da yeniden yazma. Tablo metni özetler, yerine geçmez.
 Güvenlik konularında (baca içi, gaz, elektrik) tabloya müdahale önerisi koyma; yazının uyarı diliyle uyumlu kal."""
@@ -132,6 +136,22 @@ def uygula(body, islemler):
             maddeler = [(f"{k}. " if num else "- ") + _norm(bloklar[i]) for k, i in enumerate(idx, 1)]
             bloklar[idx[0]: idx[-1] + 1] = ["\n".join(maddeler)]
             body = "\n\n".join(bloklar)
+        elif op.get("tur") == "ozet_liste":
+            maddeler = [_norm(str(x)) for x in op.get("maddeler", []) if str(x).strip()]
+            baslik = _norm(op.get("baslik", "")).lstrip("#").strip()
+            m = next((mm for mm in re.finditer(r"(?m)^(#{2,3}) (.+)$", body) if _norm(mm.group(2)).lower() == baslik.lower()), None)
+            if not m:
+                sorun.append(f"özet liste başlığı yazıda yok: '{baslik[:70]}'")
+                continue
+            if not 3 <= len(maddeler) <= 6:
+                sorun.append("özet liste 3-6 madde olmalı")
+                continue
+            sonraki = re.compile(r"(?m)^#{2,3} ").search(body, m.end())
+            yer = sonraki.start() if sonraki else len(body)
+            num = bool(op.get("numarali"))
+            liste = "\n".join((f"{k}. " if num else "- ") + x for k, x in enumerate(maddeler, 1))
+            giris = _norm(op.get("giris", ""))
+            body = body[:yer].rstrip() + "\n\n" + (giris + "\n\n" if giris else "") + liste + "\n\n" + body[yer:]
         elif op.get("tur") == "tablo":
             satirlar = [[_norm(str(c)) for c in r] for r in op.get("satirlar", [])]
             baslik = _norm(op.get("baslik", "")).lstrip("#").strip()

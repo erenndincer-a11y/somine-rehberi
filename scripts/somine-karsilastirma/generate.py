@@ -545,6 +545,7 @@ def publish_wp(cfg, pair, prods, meta, body, imgs, draft=False):
         cta,
         schema_json(meta, cfg, pair, prods, url, cover["source_url"]),
     ])
+    content = _bd.duzenle_html(content)[0]
     post = wp_json(f"{WP_API}/posts", {
         "title": meta["title"], "slug": slug, "content": content, "excerpt": meta["description"],
         "status": "draft" if draft else "publish", "author": WP_AUTHOR_ID,

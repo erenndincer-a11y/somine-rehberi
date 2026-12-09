@@ -38,6 +38,9 @@ import importlib.util as _ilu, pathlib as _pl
 _bs = _ilu.spec_from_file_location("baslik_duzen", _pl.Path(__file__).resolve().parent.parent / "baslik_duzen.py")
 _bd = _ilu.module_from_spec(_bs); _bs.loader.exec_module(_bd)
 def _baslik(text): return _bd.duzenle_md(text)[0]
+# Tablo / madde işareti kuralları — scripts/bicim_kontrol.py
+_bks = _ilu.spec_from_file_location("bicim_kontrol", _pl.Path(__file__).resolve().parent.parent / "bicim_kontrol.py")
+_bk = _ilu.module_from_spec(_bks); _bks.loader.exec_module(_bk)
 
 
 HERE = Path(__file__).resolve().parent
@@ -175,9 +178,12 @@ ZORUNLU KURALLAR
 6. GÜVENLİK: baca içine girme, çatıya çıkma, gaz hattına/elektrik aksamına müdahale, yanan şöminede işlem önerme.
    Doğalgazlı şöminede tek öneri: kullanmayı bırak, yetkili gaz servisine başvur. Kendin yapılacak kontroller yalnızca
    söndürülmüş ve soğumuş şöminede, alet gerektirmeyen gözlemler olsun. Uzmana başvurulacak durumları ayrıca belirt.
-7. Gövdede görsel, yatay çizgi (---), "## Sık sorulan sorular" ya da tablo KULLANMA (SSS ayrı alanda üretilir).
+7. Gövdede görsel, yatay çizgi (---) ya da "## Sık sorulan sorular" KULLANMA (SSS ayrı alanda üretilir).
 8. Türkçe yazım/ek hatası olmasın; okuyucuya emir/öneri kipiyle seslen, abartı ve ünlem yok.
 9. META geçerli JSON olmalı: yorum satırı ve kod bloğu çiti (```) kullanma.
+
+{_bk.KURAL_MD}
+Önerilen tablo: "Belirti | Olası neden | Evde yapılabilecek güvenli kontrol | Ne zaman uzmana" sütunlarıyla belirti tablosu; adımları numaralı listeyle ver.
 
 ÇIKTI BİÇİMİ — yalnızca şu iki bloğu ver:
 ---META---
@@ -248,6 +254,7 @@ def validate(meta, body, src):
         problems.append("başlık diğer yazıyla aynı; farklı bir başlık kalıbı kullan")
     if any(f.get("q", "").strip().lower() in {q.lower() for q in src["faqs"]} for f in meta.get("faq", [])):
         problems.append("SSS sorularından biri diğer yazıyla aynı; farklı sorular sor")
+    problems += _bk.eksikler_md(body)
     return problems
 
 

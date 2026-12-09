@@ -55,6 +55,14 @@ Zemin korumasını yalnızca güvenlik açısından değil bakım kolaylığı a
 
 ## Yakıt Türü Değişince Risk Profili Nasıl Farklılaşır
 
+Her yakıt türünün kendine özgü risk profili ve öncelikli güvenlik gereksinimleri aşağıda özetlenmiştir.
+
+| Yakıt Türü | Kıvılcım / Kor Riski | Birincil Güvenlik Koşulu | Öne Çıkan Önlem |
+|---|---|---|---|
+| Odunlu | En yüksek (açık alev, kor) | Zemin koruması ve önün boş tutulması | Kapak ve ızgara sistemi kullanımı |
+| Doğalgazlı | Kontrollü yapı | Gaz hattı ve havalandırma sisteminin düzgün çalışması | Gaz kokusu hissedilince kullanımı durdurup yetkili servisi aramak |
+| Elektrikli | Açık alev ve yanma gazı yok | Elektrik tesisatının doğru kurulumu | Temel ısı mesafesi ilkesini gözetmek |
+
 Şömine seçerken yakıt türü genellikle estetik veya kullanım kolaylığı açısından değerlendirilir. Oysa her yakıt türünün kendine özgü bir risk profili vardır ve bu profil güvenlik önlemlerini doğrudan şekillendirir.
 
 **Odunlu şömineler** açık alev ve kor içerdiği için kıvılcım riski en yüksek olan kategoridir. Zemin koruması ve önündeki alanın boş tutulması bu modellerde özellikle kritiktir. Kapak ve ızgara sistemleri bu riski azaltır ama tamamen ortadan kaldırmaz.
@@ -72,6 +80,15 @@ Baca çekişini etkileyen etkenler arasında baca uzunluğu, güzergâhı, dış
 Kullanım öncesinde odayı kısa süre havalandırın. Şömine kapalı ve havasız bir ortamda çalıştırılmamalıdır; yeterli hava sirkülasyonu hem çekişi destekler hem de yanma verimliliğini artırır. Baca içine girme veya çatıya çıkma gerektiren her türlü müdahaleyi yetkili kişilere bırakın. Duman içeri dönmeye başlarsa kullanımı durdurun ve yetkili bir kuruma danışın; bu semptomu önemsemeden kullanmaya devam etmek risk yaratır.
 
 ## Mobilya ve Dekorasyon: Güvenlik ile Estetik Aynı Anda Mümkün
+
+Şömine çevresinde kullanılabilecek ve kaçınılması gereken malzemeler aşağıda karşılaştırılmıştır.
+
+| Malzeme Türü | Isı Alanında Kullanım | Örnekler |
+|---|---|---|
+| Yanmaz / ısıya dayanıklı | Güvenle kullanılabilir | Seramik vazolar, metal çerçeveler, taş objeler |
+| Kumaş | Isı alanının dışında tutulmalı | Kumaş kaplı koltuklar, ince perdeler |
+| İnce ahşap | Isı alanının dışında tutulmalı | Ahşap kitaplıklar, ince ahşap objeler |
+| Kağıt tabanlı | Isı alanının dışında tutulmalı | Kitaplar, kağıt tabanlı dekoratif objeler, fotoğraf çerçeveleri |
 
 Şömine çevresinin düzenlenmesi çoğu zaman estetik bir karar gibi görünür. Oysa mobilya, perde ve dekoratif objelerin konumu, güvenlik açısından da belirleyicidir.
 
@@ -128,3 +145,12 @@ Yanar Şömine uygulama yapan şömine markasının 1986'dan bu yana sürdürdü
 Yanar Şömine'nin aynı konudaki yazısı: [Şömine Güvenliği: Temel Kurallar ve Yanıcı Malzemelere Mesafe](https://www.yanarsomine.com.tr/somine-guvenligi-temel-kurallar/)
 
 *Bu rehberdeki ürün örnekleri Yanar Şömine kataloğundan seçilmiştir; kapakta Yanar Şömine ürün fotoğrafları kullanılmıştır.*
+
+Düzenli kullanımda dikkat edilmesi gereken kontrol noktaları:
+
+- Mekânda yapılan her değişiklikten sonra (yeni mobilya, perde, raf) güvenlik düzenini yeniden gözden geçirin.
+- Çevre kaplama malzemesinde renk değişimi fark ederseniz kullanımı durdurun ve yetkili kişiye danışın.
+- Baca bağlantı noktalarında iz veya cam yüzeyde alışılmadık kararma varsa kullanımı durdurun.
+- Şömine kapalı ve havasız ortamda çalıştırılmamalıdır; kullanım öncesinde odayı kısa süre havalandırın.
+- Duman içeri dönmeye başlarsa kullanımı durdurun ve yetkili bir kuruma danışın.
+

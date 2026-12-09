@@ -61,6 +61,19 @@ Kurutma sürecini anlamak için "neden yarılır?" sorusundan başlamak gerekir.
 
 İstiflemede ise hava sirkülasyonu her şeydir. Odun parçalarını birbirine sıkı sıkıya dayamak, içeride nem hapsolmasına ve zamanla küflenmeye yol açar. Bunun yerine aralarında hava geçişine olanak tanıyan, düzenli ve aralıklı bir istif kur. Kütüklerin yönünü de düşün: kesim yüzeyleri dışarıya, hava akımına bakacak şekilde yerleştirmek kurumayı destekler.
 
+## Doğru Depolama Alanı Bir Bakışta
+
+Aşağıdaki tablo, odunluk seçiminde ve istif düzenlemesinde dikkat edilmesi gereken temel kriterleri karşılaştırmalı olarak göstermektedir.
+
+| Kriter | Önerilen Uygulama | Kaçınılması Gereken |
+|---|---|---|
+| Üst örtü | Üstü kapalı yapı | Tamamen açık alan (yağmur/kar riski) |
+| Yan yüzeyler | Açık veya ızgaralı (hava akımı için) | Her yanı kapalı yapı (nem birikir) |
+| Zemin | Palet veya metal ızgara üzerine yükseltilmiş | Toprak veya nemli zemine doğrudan dayalı |
+| Konum | Güneş gören ve rüzgâr alabilen yer | Gölge ve havasız köşe |
+| İstif düzeni | Aralarında hava geçişi olan aralıklı dizilim | Birbirine sıkı dayalı yığın (küflenme riski) |
+| Kesim yüzeyi yönü | Hava akımına bakacak şekilde dışarıya | İçe dönük, hava almayan yön |
+
 ## Doğru Depolama Alanı Nasıl Olmalı?
 
 Odunluk seçimi ya da tasarımı, kurutma kadar belirleyicidir. Üstü tamamen kapalı ve yanları da kapalı bir alan, içeride nem biriktirir. Tamamen açık bir alan ise odunu yağmura ve kara maruz bırakır. Doğru olan ikisi arasındaki dengedir: üstü kapalı, yanları açık ya da ızgaralı, hava akımının serbestçe geçebildiği bir yapı.
@@ -70,6 +83,16 @@ Zeminden yükseltmek de göz ardı edilemeyecek bir ayrıntıdır. Toprağa veya
 Kullanmadan kısa süre önce birkaç parçayı iç mekâna almak da pratik bir alışkanlıktır. Dışarıdan soğumuş odun, doğrudan ateşe verildiğinde tutuşmakta zorlanır; oda sıcaklığına ısınmış parçalar daha kolay ve daha hızlı yanar.
 
 ## Odunun Kuruyup Kurumadığını Anlamanın Yolları
+
+Aşağıdaki tablo, mevsimlenmiş ve yaş odunu ayırt etmek için kullanılan fiziksel belirtileri özetlemektedir.
+
+| Test Yöntemi | Kuru / Mevsimlenmiş Odun | Yaş / Hazır Olmayan Odun |
+|---|---|---|
+| Ağırlık | Belirgin biçimde daha hafif | Belirgin biçimde daha ağır |
+| Ses (vurma testi) | Tok ve keskin ses | Donuk ve boğuk ses |
+| Kesim yüzeyi | Merkezden dışa ışınsal çatlaklar var | Çatlak yok, yüzey düzgün |
+| Kabuk durumu | Gevşek, kolayca ayrılır; renk soluk | Sıkı yapışık; canlı yeşil veya koyu kahverengi |
+| Yakma sırasında | Sessiz yanma, açık renkli duman, az is | Tıslama sesi, koyu yoğun duman, köpük/sıvı sızıntısı |
 
 Nem ölçer cihazlar bu iş için biçilmiş kaftan olsa da en basit yöntemler hâlâ fiziksel belirtilerdir ve oldukça güvenilirdir.
 
@@ -110,6 +133,15 @@ Odun mevsimlenme ve depolama sürecini bir alışkanlık haline getirmek zor de�
 Odunu kullanım tarihinden yeterince önce temin et; acele alınan yaş odunla başlayan bir şömine sezonu hayal kırıklığıyla geçer. Kütükleri mümkün olan en kısa sürede uygun boyutlarda yar; bekletme süresi yarılmış parçalarda çok daha verimlidir. İstifi hava alacak şekilde ve zeminden yükseltilmiş olarak kur; sonradan bozulmuş bir istifi yeniden düzenlemek zaman kaybıdır. Yakma öncesinde odunu elle tart, vurarak sesini duy ve kesim yüzeyine bak. Bu üç saniye süren kontrol seni hem hayal kırıklığından hem de baca sorunlarından korur.
 
 Odun stokunu mevsim başında değil, bir önceki mevsimin sonunda planlamak en doğru yaklaşımdır. Böylece temin ettiğin odun bir sonraki yakma dönemine kadar yeterince mevsimlenmiş olur ve sezonu yaş odunla açmak zorunda kalmazsın. Stoku kontrol ederken aynı yığında hem ince hem kalın parçalar bulunuyorsa bunları birbirinden ayır; ince parçalar daha erken hazır olacağından önce tüketilmesi daha mantıklıdır.
+
+Her sezon başında hatırlatıcı olarak kullanılabilecek temel kontroller aşağıda listelenmiştir.
+
+- Odunu kullanım tarihinden yeterince önce temin et; acele alınan yaş odunla başlayan bir şömine sezonu hayal kırıklığıyla geçer.
+- Kütükleri mümkün olan en kısa sürede uygun boyutlarda yar; bekletme süresi yarılmış parçalarda çok daha verimlidir.
+- İstifi hava alacak şekilde ve zeminden yükseltilmiş olarak kur; sonradan bozulmuş bir istifi yeniden düzenlemek zaman kaybıdır.
+- Yakma öncesinde odunu elle tart, vurarak sesini duy ve kesim yüzeyine bak.
+- Odun stokunu mevsim başında değil, bir önceki mevsimin sonunda planlamak en doğru yaklaşımdır.
+- Aynı yığında hem ince hem kalın parçalar varsa bunları birbirinden ayır; ince parçalar daha erken hazır olacağından önce tüketilmesi daha mantıklıdır.
 
 ## Sonuç: Ateşe Vermeden Önce Odunu Tanı
 

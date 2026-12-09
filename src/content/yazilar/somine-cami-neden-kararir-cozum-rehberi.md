@@ -39,6 +39,18 @@ Kararmayı yaratan dört ana neden var: nemli ya da reçineli odun, yetersiz hav
 
 **Güvenlik notu:** Cam kararmasıyla birlikte odada duman kokusu, sürekli baş ağrısı veya baygınlık hissi varsa ateşi hemen söndür, mekânı havalandır ve şömineyi tekrar kullanmadan önce yetkili bir kişiye danışarak baca kontrolü yaptır. Cam veya hazne sıcakken hiçbir müdahale yapma, önce tamamen soğumasını bekle.
 
+## Kararma Nedenleri Bir Bakışta
+
+Aşağıdaki tablo, kararmanın ne zaman ve nasıl göründüğüne göre olası nedeni ve kullanıcının yapabileceği ilk adımı özetler.
+
+| Kararma Ne Zaman Oluşuyor? | Olası Neden | Kullanıcının Yapabileceği İlk Adım |
+|---|---|---|
+| İlk tutuşturmada, ilk on dakikada | Nemli / reçineli odun ya da erken hava kısma | Kuru sert odun dene; hava ayarını ateş tam alevlenene kadar açık tut |
+| Alev kararlıyken, yakış ortasında | Yetersiz baca çekişi | Baca ağzını gözle kontrol et; odalarda duman kokusu olup olmadığını not et |
+| Söndükten sonra kalın ve yapışkan iz | Uzun süreli nemli odun veya hazne-baca uyumsuzluğu | Hazne içi kurumla cam kurumunu karşılaştır; orantılıysa uzmana bildir |
+| Rüzgârlı veya soğuk havalarda belirgin artış | Hava koşullarına bağlı baca çekişi zayıflığı | Kararmanın hangi havalarda arttığını not al; uzman değerlendirmesi için kaydet |
+| Doğru odun ve tekniğe rağmen her yakışta | Yapısal proje/kurulum uyumsuzluğu | Uzman yerinde değerlendirmesi gerekir; kendin müdahale etme |
+
 ## Belirtiye Göre Çözüm
 
 ### İlk Tutuşturmada Hemen Kararıyorsa
@@ -113,6 +125,15 @@ Son birkaç yakışta hava ayarını ne kadar erken kıstığını hatırlamaya 
 
 Bu gözlemleri not al. Bir uzmana danışman gerektiğinde, bu notlar değerlendirmeyi hızlandırır.
 
+Şömine tamamen soğumuşken yapabileceğin gözlem adımları şunlardır:
+
+- Kullandığın odunları elle hisset; ağır ve serin hissediyorlarsa nem oranı yüksek olabilir.
+- Odunların depolandığı yeri hatırla; kapalı ve havasız ortamlar kötü depolama koşuludur.
+- Son birkaç yakışta hava ayarını ne kadar erken kıstığını hatırlamaya çalış.
+- Cam üzerindeki kurumun ince ve kolay silinen türden mi yoksa kalın ve yapışkan türden mi olduğuna bak.
+- Baca ağzının görünür kısmına gözle bak ve net bir tıkanıklık olup olmadığını kontrol et.
+- Haznedeki kurum birikimini camdakiyle kıyasla; bu fark nedeni daraltır.
+
 ## Kararma Tekrar Etmemesi İçin Uzun Vadeli Alışkanlıklar
 
 Teşhisi doğru koyup nedeni giderdikten sonra bazı kullanım alışkanlıkları sorunun tekrarlamamasını destekler.
@@ -126,3 +147,11 @@ Yanar Şömine uygulama yapan şömine markasında sabit fiyat yoktur; her proje
 Yanar Şömine'nin aynı konudaki yazısı: [Şömine Camı Neden Kararır ve İslenir? Nedenleri ve Çözümü](https://www.yanarsomine.com.tr/somine-cami-neden-kararir/)
 
 *Bu rehberdeki ürün örnekleri Yanar Şömine kataloğundan seçilmiştir; kapak görseli yapay zekâ ile üretilmiştir.*
+
+Teşhisi doğru koyup nedeni giderdikten sonra şu alışkanlıklar sorunun tekrarlamamasını destekler:
+
+- Odunu en az altı ay boyunca hava alacak, yağmur almayacak şekilde depola.
+- Reçineli odun türlerini mümkün olduğunca az kullan.
+- Ateşi tam alevlenene kadar hava ayarını açık tut.
+- Şöminenin bulunduğu odanın havalandırmasını kontrol et; tüm açıklıkları kapatılmış bir odada şömine yakmak yanma kalitesini düşürür.
+

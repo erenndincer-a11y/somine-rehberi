@@ -39,6 +39,18 @@ Duman geri tepmesi, çoğu insanın düşündüğünden daha ayırt edici bir ö
 
 Önemli güvenlik notu: Odaya duman dolduğunda önce en yakın pencereyi aç, ateşi küçült ve mekânı terk et. Kapalı ortamda biriken duman karbonmonoksit zehirlenmesi riskini doğurur. Doğalgazlı şöminede duman veya gaz kokusu eşlik ediyorsa cihazı hemen kapat ve yetkili gaz servisini ara; başka işlem yapma.
 
+## Duman Belirtileri Bir Bakışta
+
+Şöminenin duman ürettiği ana göre olası neden ve ilk adımı aşağıda karşılaştırabilirsin.
+
+| Duman Ne Zaman Geliyor? | Olası Neden | İlk Adım |
+|---|---|---|
+| İlk tutuşturmada, sonra azalıyor | Soğuk baca etkisi | Ateşi küçük başlat, kademeli büyüt |
+| Rüzgârlı günlerde, rüzgâr dinince geçiyor | Rüzgâr baca çekişini zayıflatıyor; konum veya oran uyumsuzluğu | Rüzgâr yönünü ve şiddetini birkaç yakışta not al |
+| Kapı/pencere açılınca aniden | Oda içi negatif basınç; hava akımı dengesizliği | Küçük bir pencereyi hafifçe aç, dumanın değişip değişmediğini gözlemle |
+| Her koşulda, sürekli ve düzenli | Hazne-baca oran uyumsuzluğu veya baca tıkanıklığı/hasarı | Şömineyi geçici durdur, uzman talep et |
+| Şömine kapalıyken koku geliyor | Baca ters yönde hava çekiyor; baca ağzı açık | Yakma; durumu uzmana aktar; gaz kokusu varsa evi terk et |
+
 ## Belirtiye Göre Çözüm
 
 ### İlk Tutuşturmada Duman Geliyorsa
@@ -104,6 +116,14 @@ Yanar Şömine uygulama yapan şömine markası olarak her projeyi bu üç deği
 Özellikle çatı konumu, çevresindeki yapılar ve bina tipi baca davranışını doğrudan etkilediği için projelendirme aşamasında bu koşullar göz ardı edilemez. Yanar Şömine uygulama yapan şömine markasında bu değerlendirme tasarım sürecinin ayrılmaz bir parçasıdır; baca ölçüsü ve hazne boyutu birbirinden bağımsız kararlar değildir. Sonradan yapılan düzeltmelerin önüne geçmenin en güvenilir yolu baştan bütünlüklü bir planlama yapmaktır.
 
 Yanar Şömine uygulama yapan şömine markasının modern serisi içindeki [YS-120](https://www.yanarsomine.com.tr/urun/ys-120/) ve [YS-119](https://www.yanarsomine.com.tr/urun/ys-119/) modelleri bu yaklaşımın somut örnekleridir. Her iki model de sabit ölçüyle değil, mekâna göre belirlenen hazne ve baca boyutlarıyla üretilir; bu da duman sorunlarının kaynağını oluşturan oran dengesizliğini baştan ortadan kaldırır. Mekânı ölçmeden model seçme; hangi boyutun o odada doğru çalışacağını yerinde değerlendirme belirler.
+
+Duman geri tepmesini baştan önlemek için projelendirme aşamasında gözetilmesi gereken temel noktalar şunlardır.
+
+- Hazne büyüklüğü, baca çapı ve mekân koşulları birlikte değerlendirilmeli; bu üç değişken birbirinden bağımsız kararlar değildir.
+- Çatı konumu, çevresindeki yapılar ve bina tipi baca davranışını doğrudan etkilediği için projelendirme aşamasında göz ardı edilemez.
+- Mekânın boyutları, duvar özellikleri ve bacanın çıkacağı konum yerinde keşif sırasında değerlendirilmeli; ardından hazne ve baca ölçüleri birlikte belirlenmeli.
+- Her proje o mekâna özgü tasarlanmalı; sabit katalog modelini seçip uygulamak bu süreci karşılamaz.
+- Sonradan yapılan düzeltmelerin önüne geçmenin en güvenilir yolu baştan bütünlüklü bir planlama yapmaktır.
 
 ## Keşif Hakkında
 

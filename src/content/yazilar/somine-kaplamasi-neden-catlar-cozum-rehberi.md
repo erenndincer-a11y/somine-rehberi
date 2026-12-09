@@ -39,6 +39,17 @@ draft: false
 
 Bu rehber sorunu dört farklı ana göre ele alıyor: ilk tutuşturma, şömine yanarken, söndükten sonra ve uzun süre kullanılmadan bekleme ya da hava değişimi sonrasında. Her bir durum farklı bir mekanizmayı işaret eder.
 
+## Çatlak Ne Zaman Belirdi? Dört Duruma Hızlı Bakış
+
+Çatlağın hangi anda ortaya çıktığı, olası kaynağı ve önerilen ilk adımı aşağıdaki tablo özetlemektedir.
+
+| Çatlak Ne Zaman Beliriyor | Olası Mekanizma | İlk Yapılacak |
+|---|---|---|
+| İlk tutuşturmalarda | Yetersiz genleşme payı, montaj hatası | Kullanımı durdur, uzmanla iletişime geç |
+| Şömine yanarken / büyüyorsa | Isı farkından kaynaklanan gerilim birikimi | Ateşi söndür, soğumasını bekle, gözlemle |
+| Söndükten birkaç saat sonra | Soğuma hız farkı veya malzeme uyumsuzluğu | Konumu belgele, taş türünü not et |
+| Uzun kullanım arası veya hava değişimi sonrası | Yapısal hareket veya nem etkisi | Çevre duvara uzanıp uzanmadığını kontrol et |
+
 ## İlk Tutuşturmada Çatlak Görüyorsan
 
 Şömineyi ilk birkaç kez yaktıktan sonra kaplamada ince bir çizgi belirdi mi? Bu erken belirtinin kaynağı neredeyse her zaman montajdır.
@@ -96,6 +107,14 @@ Her iki durumda da yüzeye müdahale etme, üzerine dolgu sürme. Çatlağın ş
 Bazı belirtiler kendi kendine geçmez ve erken müdahale her zaman daha az hasara yol açar. Şu durumlarda şömineyi kullanmayı bırak ve uzman desteği al:
 
 Çatlak haftalık gözlemde büyüyorsa ya da yeni çatlaklar ekleniyorsa. Hazne çevresinde çatlaktan parça düşme veya kırılma riski görülüyorsa. Çatlak baca bağlantı noktasına doğru ilerliyorsa. Doğalgazlı bir şöminende kaplama çatlağıyla birlikte gaz kokusu hissediyorsan: şömineyi hemen kullanmayı bırak, gazı kapat ve yetkili gaz servisini ara, bu durumda başka hiçbir işlem yapma. Elektrikli modelde çatlakla birlikte ısınma ya da olağandışı ses varsa cihazı fişten çek ve üreticinin yetkili servisine başvur.
+
+Aşağıdaki belirtilerden herhangi birini gözlemlersen şömineyi kullanmayı bırak ve uzman desteği al.
+
+- Çatlak haftalık gözlemde büyüyorsa ya da yeni çatlaklar ekleniyorsa.
+- Hazne çevresinde çatlaktan parça düşme veya kırılma riski görülüyorsa.
+- Çatlak baca bağlantı noktasına doğru ilerliyorsa.
+- Doğalgazlı modelde kaplama çatlağıyla birlikte gaz kokusu hissediliyorsa gazı kapat ve yetkili gaz servisini ara.
+- Elektrikli modelde çatlakla birlikte ısınma ya da olağandışı ses varsa cihazı fişten çek ve yetkili servise başvur.
 
 ## Çatlamayı Baştan Önlemek: Tasarım Aşamasında Alınan Kararlar
 

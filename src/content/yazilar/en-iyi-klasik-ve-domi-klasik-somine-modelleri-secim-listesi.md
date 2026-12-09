@@ -60,6 +60,20 @@ Aşağıdaki sıralama popülerliğe ya da fiyat kademesine göre değil, **ev t
 
 Yanar Şömine uygulama yapan şömine markası olduğundan bu listede verilen hiçbir model sabit boyutlu değildir. Aşağıdaki tanımlar genel bir çerçeve sunar; kesin ölçüler ve uygulanabilirlik mekânına göre belirlenir. Modeli beğenmek yetmez; o modelin senin duvarına, bacana ve salon hacmine uyup uymadığını ayrıca doğrulamak gerekir. Bu yüzden her seçeneğin altında "seçmeden önce sorulacak soru" kısmına özellikle dikkat et.
 
+## 7 Modele Hızlı Bakış
+
+Aşağıdaki tablo listedeki yedi modeli ev tipi, kaplama ve öne çıkan kısıt açısından tek bakışta karşılaştırır.
+
+| Model | En Uygun Salon Tipi | Kaplama / Malzeme | Öne Çıkan Kısıt |
+|---|---|---|---|
+| Sütun Detaylı Dömi Klasik | Orta büyüklükte salon | Lime stone, bazalt veya mermer | Sütun boyu duvar yüksekliğiyle orantılanmalı |
+| Köşe Tipi Dömi Klasik | Dar veya köşe planlı salon | Klasik taş kaplama | Oturma grubunun köşeyi merkeze alabilmesi gerekir |
+| Traverten Kaplamalı Dömi Klasik | Rustik, toprak tonlu salon | Traverten mermer | Gözenekli yüzey düzenli koruma gerektirir |
+| Mermer-Granit Karışık Klasik | Klasik ile modern arası salon | Açık mermer + koyu granit | Yoğun desenli dekorda fazla öne çıkabilir |
+| El Oyması Taş Klasik | Yüksek tavanlı, geniş salon | Limra (elle işlenmiş) | İşçilik süresi uzun; küçük salonlarda görsel baskı yaratır |
+| Çift Taraflı Camlı Klasik | Açık plan, iki mekânlı ev | Klasik taş kaplama | Her baca ve duvar yapısı uygun değil; keşif zorunlu |
+| Geniş Hazneli Asansör Kapaklı Klasik | Boş duvarı geniş, büyük salon | Açık renkli taşlar | Dar nişe sığmaz; duvar genişliği önceden ölçülmeli |
+
 ## Öne Çıkan Seçenekler
 
 ### 1. Doğal Taş Dömi Klasik Şömine — Sütun Detaylı
@@ -170,7 +184,27 @@ Ulaşmak için: **(0212) 884 13 49** · 09:00–19:00 (Pazartesi–Cumartesi). O
 
 **7. Geniş Hazneli Asansör Kapaklı Klasik Şömine** bölümünün sonundaki kapanış paragrafını ve "Yanar Şömine uygulama yapan şömine markasına ulaşmak için…" ile başlayan son iki paragrafı sil; yerini yukarıdaki **Son Adım** bölümü alır.
 
+Keşif randevusuna gitmeden önce şu bilgileri hazırla:
+
+1. Salonunun uzunluk, genişlik ve tavan yüksekliği ölçülerini not al.
+2. Şöminenin konacağı duvarın tam genişliğini ve pencere, kapı gibi kısıtlayıcı öğelerin yerlerini belirle.
+3. Mevcut baca bağlantısı ya da baca nişi varsa konumunu işaretle.
+4. Evin genel renk ve malzeme paletini özetleyen birkaç fotoğraf hazırla.
+
 ## Karar Akışı: Hangi Modele Yönelmen Gerekiyor
+
+Aşağıdaki beş soruyu sırayla yanıtlayarak hangi modelin senin koşullarına uyduğunu hızla daralt.
+
+| Soru | Yanıtın | Yönelmen Gereken Model |
+|---|---|---|
+| Salon büyüklüğü? | Küçük | Sütun detaylı dömi klasik veya köşe tipi |
+| Salon büyüklüğü? | Orta | Traverten, mermer-granit karışık veya sütun detaylı |
+| Salon büyüklüğü? | Büyük | El oyması taş veya geniş hazneli asansör kapaklı |
+| Duvar düzlemi mi, köşe mi? | Köşe | Köşe tipi dömi klasik |
+| Açık plan var mı? | Evet, iki mekânı birleştirmek istiyorum | Çift taraflı camlı model |
+| Dekorasyon tarzın? | Rustik, toprak tonu | Traverten kaplamalı dömi klasik |
+| Dekorasyon tarzın? | Klasik ağır | El oyması taş klasik |
+| Baca ve duvar yapın netleşti mi? | Hayır | Önce keşif yaptır, sonra model seç |
 
 Seçim yapmadan önce şu soruları sırayla yanıtla:
 

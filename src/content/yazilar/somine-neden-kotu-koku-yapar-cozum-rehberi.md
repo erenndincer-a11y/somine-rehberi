@@ -103,6 +103,18 @@ Elektrikli şöminenin doğası gereği bacası yoktur; koku bacadan değil doğ
 
 ## Uzman Gerektiren Durumları Tanıyın
 
+Aşağıdaki tablo hangi durumda ne yapmanız gerektiğini bir bakışta gösterir.
+
+| Durum | Yapılacak İş | Kendiniz Yapabilir misiniz? |
+|---|---|---|
+| Duman her kullanımda veya birden fazla koşulda odaya doluyorsa | Baca iç durumunu yerinde inceletin | Hayır |
+| Hazne çevresinde çatlak, kararma veya deformasyon varsa | Yetkili uzmanla iletişime geçin | Hayır |
+| Basit önlemlere rağmen koku iki-üç haftada geçmiyorsa | Yerinde değerlendirme yaptırın | Hayır |
+| Doğalgazlı modelde herhangi bir şüphe varsa | Gaz servisine başvurun | Hayır |
+| Soğumuş haznede görsel gözlem | Hazneye el feneriyle bakın | Evet |
+| Yakıt kalitesini değerlendirme | Odunun nemini ve yanma sesini gözlemleyin | Evet |
+| Koşulları not etme | Ne zaman, hangi havada çıktığını kaydedin | Evet |
+
 Bazı koşullarda kendi gözleminiz yetmez ve erteleme riski büyütür. Şu durumlardan biri varsa yetkili bir uzmanla iletişime geçin:
 
 Duman her kullanımda veya birden fazla farklı koşulda odaya doluyorsa baca iç durumunu yerinde inceletin. Hazne çevresinde çatlak, kararma ya da deformasyon fark ettiyseniz kendiniz müdahale etmeyin. Basit önlemlerden sonra koku iki ila üç haftada geçmemişse ya da giderek şiddetleniyorsa yerinde bir değerlendirme gereklidir. Doğalgazlı modelde herhangi bir şüphe anında gaz servisi ilk adımdır.
@@ -110,6 +122,12 @@ Duman her kullanımda veya birden fazla farklı koşulda odaya doluyorsa baca i�
 Kendi yapabileceğiniz kontroller yalnızca şunlardır: soğumuş ve söndürülmüş şöminede haznede görsel gözlem, yakıt kalitesini değerlendirme ve kokunun hangi koşullarda ortaya çıktığını not etme. Baca içine girmek, çatıya çıkmak veya herhangi bir parçayı söküp takmak bu kapsama girmez.
 
 Yeni bir şömine düşünüyorsanız bu noktada Yanar Şömine uygulama yapan şömine markasının ücretsiz keşif hizmetini değerlendirin. Mevcut durumunuzu ve mekânın koşullarını yerinde gören bir uzman, hem doğru baca ölçüsünü hem de hazne boyutunu baştan belirleyebilir; böylece kurulumdan sonra koku sorunuyla karşılaşma olasılığı en başta ortadan kalkar.
+
+Kendi yapabileceğiniz kontroller yalnızca şunlardır:
+
+- Soğumuş ve söndürülmüş şöminede haznede görsel gözlem yapabilirsiniz.
+- Yakıt kalitesini değerlendirebilirsiniz.
+- Kokunun hangi koşullarda ortaya çıktığını not edebilirsiniz.
 
 ## Koku Sorununun Önüne Geçmek: Projelendirme Neden Bu Kadar Belirleyici
 
@@ -122,6 +140,18 @@ Yanar Şömine uygulama yapan şömine markası olarak tüm projeler mekânın �
 Yanar Şömine uygulama yapan şömine markasının ücretsiz keşif hizmetinden yararlanarak mekânınızın baca ve hazne uyumunu değerlendirtebilirsiniz. Bu inceleme yeni bir proje planlıyorsanız doğru başlangıç noktasıdır.
 
 ## Teşhis Sonrası Adımlarınızı Netleştirin
+
+Kokunun ne zaman ortaya çıktığını belirleyip aşağıdaki tablodan ilk adımı bulun.
+
+| Koku Ne Zaman Çıkıyor? | Olası Neden | İlk Adım |
+|---|---|---|
+| İlk tutuşturmada, kısa sürede geçiyor | Baca ön ısıtması veya baskı dengesi sorunu | Deney yapın; tekrarlıyorsa inceletin |
+| Yanarken keskin ve sürekli | Yakıt nemi veya hava ayarı sorunu | Yakıt kalitesini ve hava girişini kontrol edin |
+| Söndükten sonra, ertesi sabah sürüyor | Kreozot veya kurum birikimi | Haznede görsel kontrol; gerekiyorsa uzman |
+| Yalnızca nemli ve yağmurlu havalarda | Baca veya hazne nemi | Havalandırma ve temizlik; devam ediyorsa kaynak araştırması |
+| Doğalgazlı modelde herhangi bir koku | Gaz kaçağı ihtimali | Cihazı kapat, havalandır, gaz servisini ara |
+| Elektrikli modelde yanık veya plastik kokusu | Elektrik aksamı sorunu | Fişten çek, üretici servisini ara |
+| Mevsimden bağımsız, sürekli ve şiddetli | Yapısal baca-hazne uyumsuzluğu | Yerinde inceleme gereklidir |
 
 Kokuyu doğru aşamada tespit ettiyseniz şu tabloyu bir özet olarak kullanın:
 

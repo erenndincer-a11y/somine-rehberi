@@ -37,6 +37,18 @@ draft: false
 
 Duman her zaman aynı anda çıkmaz. Kimi evde yalnızca ilk birkaç dakika sorun olur, kimi evde yalnızca rüzgarlı günlerde, kimi evde ise aspiratör açıkken. Bu farklılıklar önemsiz ayrıntılar değil; her biri sizi farklı bir tanıya götüren birer ipucudur. Aşağıdaki bölümler, dumanın ne zaman ortaya çıktığına bakarak olası nedeni daraltmanıza yardımcı olacak şekilde kuruldu. Bu rehberdeki ürün örnekleri, Yanar Şömine uygulama yapan şömine markasının kataloğundan alınmıştır.
 
+## Duman Ne Zaman Çıkıyor? Tanı Tablosu
+
+Dumanın ne zaman ortaya çıktığı, olası nedeni doğrudan işaret eder; aşağıdaki tablo her durumu özetlemektedir.
+
+| Duman Ne Zaman Çıkıyor? | Olası Neden | İlk Yapılacak |
+|---|---|---|
+| Yalnızca ilk 3–5 dakika, sonra geçiyor | Soğuk baca sendromu | Ateşten önce gazete ile baca ısıt |
+| Yakım boyunca sürekli, hiç geçmiyor | Boğaz oran hatası veya baca tıkanıklığı | Uzman incelemesi talep et |
+| Aspiratör veya fan çalışırken artıyor | Evin iç basınç dengesi bozulmuş | Aspiratörü kapat, pencereyi hafif aç |
+| Yalnızca rüzgarlı günlerde şiddetleniyor | Baca yüksekliği veya başlık tipi yetersiz | Hava–duman ilişkisini günlüğe not et |
+| Söndükten sonra saat içinde koku sürüyor | Damper tam kapanmıyor veya hazne sızıntısı var | Soğumuşken damper kolunu kontrol et |
+
 ## İlk Tutuşturmada Duman Geliyor, Sonra Düzeliyor
 
 Şöminenizi yaktığınızda ilk üç ila beş dakika oda duman kokusuna doluyorsa ama ateş tutunca sorun kendiliğinden geçiyorsa, büyük ihtimalle karşılaştığınız şey soğuk baca sendromudur.
@@ -83,6 +95,14 @@ Yeterince kurutulmamış, yani yaş odun yanarken normalin çok üzerinde nem bu
 
 Yakma tekniği de fark yaratır. Odunları sıkışık dizmek ya da ateşi hazneden büyük tutmak yetersiz hava sirkülasyonuna neden olur ve yanma verimi düşer. Odunları hava alacak biçimde yerleştirin; ateşi hazneni kapasitesine uygun, orta büyüklükte tutun.
 
+Baca sağlıklı olsa bile odun ve yakma alışkanlıkları duman sorununa yol açabilir; bu bölümün temel noktaları şunlardır:
+
+- Yeterince kurutulmamış yaş odun, normalin üzerinde nem buharı ve yoğun siyah duman üretir.
+- Yaş odunun belirtileri: yanarken tısırtı sesi, alevlerin altında köpüksü birikim ve uçlarda duman kabarcıklarıdır.
+- Daha kuru odun kullandığınızda duman belirgin biçimde azalıyorsa sorun odundadır, bacada değil.
+- Odunları sıkışık dizmek ya da ateşi hazneden büyük tutmak yetersiz hava sirkülasyonuna neden olarak yanma verimini düşürür.
+- Odunları hava alacak biçimde yerleştirin; ateşi haznenin kapasitesine uygun, orta büyüklükte tutun.
+
 ## Söndükten Sonra Is veya Duman Kokusu Sürüyor
 
 Şöminyi söndürdünüz, ama oda saatlerce duman ya da is kokusu tutmaya devam ediyor. Bu durum çoğu kişinin normalleştirdiği ama normalleştirmemesi gereken bir belirtidir.
@@ -109,11 +129,9 @@ Duman sorunlarını baştan dışlayan bir tasarımın nasıl göründüğünü 
 
 Bazı durumlar ev içi gözlemle çözülemez ve beklenerek geçmez. Şu koşullarda şöminenin kullanımını durdurun ve yerinde inceleme talep edin.
 
-Duman her yakımda, hava koşulundan bağımsız olarak geliyor ve şiddeti azalmıyorsa; baca veya hazne çevresindeki duvarlarda çatlak, nem izi ya da renk değişimi fark ettiyseniz; önceki sezonlara göre aynı koşullarda duman belirgin biçimde artmışsa beklemeyin. Baca içine kendiniz girmeyin, çatıya çıkmayın ve yanan şöminenin içine herhangi bir müdahalede bulunmayın.
-
-Doğalgazlı bir şöminenizde gaz kokusu ya da beklenmedik bir koku alıyorsanız cihazı hemen kapatın ve yetkili gaz servisine başvurun; başka bir adım atmayın.
-
-Evin hava dengesini veya baca güzergâhını yerinde değerlendirmeden "baca sorunu yok" ya da "hazne uyumsuzluğu yok" sonucuna varmak güvenli değildir. Bu nedenle yukarıdaki belirtilerden birkaçı aynı anda görünüyorsa, şöminede değişiklik yapmayı veya kullanmaya devam etmeyi ertele.
+- Duman her yakımda, hava koşulundan bağımsız olarak geliyor ve şiddeti azalmıyorsa; baca veya hazne çevresindeki duvarlarda çatlak, nem izi ya da renk değişimi fark ettiyseniz; önceki sezonlara göre aynı koşullarda duman belirgin biçimde artmışsa beklemeyin. Baca içine kendiniz girmeyin, çatıya çıkmayın ve yanan şöminenin içine herhangi bir müdahalede bulunmayın.
+- Doğalgazlı bir şöminenizde gaz kokusu ya da beklenmedik bir koku alıyorsanız cihazı hemen kapatın ve yetkili gaz servisine başvurun; başka bir adım atmayın.
+- Evin hava dengesini veya baca güzergâhını yerinde değerlendirmeden "baca sorunu yok" ya da "hazne uyumsuzluğu yok" sonucuna varmak güvenli değildir. Bu nedenle yukarıdaki belirtilerden birkaçı aynı anda görünüyorsa, şöminede değişiklik yapmayı veya kullanmaya devam etmeyi ertele.
 
 ## Yeni Şömine Planlıyorsanız
 

@@ -66,6 +66,20 @@ Listedeki her seçenek şu dört soruyla ölçüldü:
 
 Sıralama koşulsuz bir "birinci en iyidir" mantığıyla değil, en az kısıtlıdan en çok koşula bağlıya doğru oluşturuldu.
 
+## Seçeneklere Hızlı Bakış
+
+Aşağıdaki tablo, yedi seçeneği bina müdahalesi, yönetim süreci, pratiklik ve beklenti uyumu açısından karşılaştırır.
+
+| Seçenek | Bina Müdahalesi | Yönetim Onayı | Pratiklik | Öne Çıkan Beklenti |
+|---|---|---|---|---|
+| 1. Elektrikli Duvara Montaj | Düşük (yüzeysel veya gömme) | Genellikle gerekmez | Yüksek | Görsel odak noktası, modern atmosfer |
+| 2. Elektrikli Askılı | Düşük (tavan bağlantısı) | Genellikle gerekmez | Yüksek | Minimalist, heykelsi tasarım |
+| 3. Elektrikli Mobilya Tipi | Yok (taşınabilir) | Gerekmez | En yüksek | Taşınabilirlik, geçici çözüm |
+| 4. Elektrikli Çift Taraflı | Orta (bölme duvarı gerekir) | Mimari karar gerekebilir | Orta | Açık planda alan tanımlama |
+| 5. Biyoetanol | Yok | Gerekmez | Orta (yakıt yönetimi) | Gerçek alev, baca olmadan |
+| 6. Doğalgazlı Hermetik | Yüksek (dış duvara çıkış) | Zorunlu | Orta | Gerçek alev ve ısıtma katkısı |
+| 7. Odunlu | Çok yüksek (gerçek baca) | Zorunlu | Düşük (yakıt, bakım) | En güçlü duyusal deneyim |
+
 ## Öne Çıkan Seçenekler
 
 ### 1. Elektrikli Duvara Montaj Şömine
@@ -154,15 +168,11 @@ Odunlu şömineler, duyusal deneyim açısından diğer tüm seçeneklerin önü
 
 Hangi seçenekte olursa olsun, şömine kurulumu öncesinde bazı ölçümler ve tespitler yapılmadan model kararına geçmek zaman kaybettirir. Bu bölüm, o ön çalışmanın ana başlıklarını özetliyor.
 
-**Duvar ve alan ölçüsü:** Şöminenin yerleşeceği duvarın genişliği, yüksekliği ve derinliği — özellikle gömme modeller için net ölçü zorunludur. Mekânı ölçmeden model seçme; katalogdaki görsel fikir verir, ama nihai karar yerinde alınan ölçüyle şekillenir. Yanar Şömine uygulama yapan şömine markası olarak tüm ürünler bu ölçümlere göre üretiliyor; standart bir beden yoktur.
-
-**Elektrik altyapısı:** Elektrikli şömineler için mevcut elektrik tesisatının kapasitesi kontrol edilmeli, gerekiyorsa ayrı bir devre hattı planlanmalıdır. Bu adım montaj öncesinde bir elektrik uzmanıyla netleştirilmelidir.
-
-**Dış cephe erişimi ve bina projesi:** Doğalgazlı hermetik seçeneklerde dış duvara yatay çıkış için binanın projesine bakılması gerekir. Cephe kaplama türü, duvar kalınlığı ve komşu dairelerle ilişki bu süreçte değerlendirilen başlıklardır. Kesin bilgi için yetkili kuruma başvurmak gerekir; bu konuda keşif randevusu süreci netleştirmeye yardımcı olur.
-
-**Tavan yüksekliği ve kapasitesi:** Askılı şömineler için tavan yüksekliği ve taşıyıcı kapasitesi öncelikli kontrol noktasıdır. Bu ölçüm atlandığında model seçimi yanlış yapılabilir; sonradan değişiklik hem zaman hem maliyet gerektirir.
-
-**Mekân planı ve yerleşim kararı:** Çift taraflı şömineler için bölme duvarının konumu ve kalınlığı mimari plana işlenmeli, bu karar kesinleşmeden ürün ölçüsü verilmemelidir. Diğer tiplerde de şöminenin salon planındaki yeri — TV ile ilişkisi, kapı ve pencere açılarıyla mesafesi — oturulmadan belirlenmelidir.
+- **Duvar ve alan ölçüsü:** Şöminenin yerleşeceği duvarın genişliği, yüksekliği ve derinliği — özellikle gömme modeller için net ölçü zorunludur. Mekânı ölçmeden model seçme; katalogdaki görsel fikir verir, ama nihai karar yerinde alınan ölçüyle şekillenir. Yanar Şömine uygulama yapan şömine markası olarak tüm ürünler bu ölçümlere göre üretiliyor; standart bir beden yoktur.
+- **Elektrik altyapısı:** Elektrikli şömineler için mevcut elektrik tesisatının kapasitesi kontrol edilmeli, gerekiyorsa ayrı bir devre hattı planlanmalıdır. Bu adım montaj öncesinde bir elektrik uzmanıyla netleştirilmelidir.
+- **Dış cephe erişimi ve bina projesi:** Doğalgazlı hermetik seçeneklerde dış duvara yatay çıkış için binanın projesine bakılması gerekir. Cephe kaplama türü, duvar kalınlığı ve komşu dairelerle ilişki bu süreçte değerlendirilen başlıklardır. Kesin bilgi için yetkili kuruma başvurmak gerekir; bu konuda keşif randevusu süreci netleştirmeye yardımcı olur.
+- **Tavan yüksekliği ve kapasitesi:** Askılı şömineler için tavan yüksekliği ve taşıyıcı kapasitesi öncelikli kontrol noktasıdır. Bu ölçüm atlandığında model seçimi yanlış yapılabilir; sonradan değişiklik hem zaman hem maliyet gerektirir.
+- **Mekân planı ve yerleşim kararı:** Çift taraflı şömineler için bölme duvarının konumu ve kalınlığı mimari plana işlenmeli, bu karar kesinleşmeden ürün ölçüsü verilmemelidir. Diğer tiplerde de şöminenin salon planındaki yeri — TV ile ilişkisi, kapı ve pencere açılarıyla mesafesi — oturulmadan belirlenmelidir.
 
 ## Bu Rehberden Sonra Ne Yapmalısın
 

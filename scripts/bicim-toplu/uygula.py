@@ -91,6 +91,22 @@ def _norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _kaba(s):
+    return " ".join(re.findall(r"\w+", s.lower()))
+
+
+def _bul(bloklar, p):
+    """Paragrafı birebir, olmazsa kelime dizisi benzerliğiyle (>= %90) bulur; yazıdaki ASIL metin kullanılır."""
+    import difflib
+    i = next((i for i, b in enumerate(bloklar) if _norm(b) == _norm(p)), None)
+    if i is not None:
+        return i
+    hedef = _kaba(p)
+    skor = [(difflib.SequenceMatcher(None, _kaba(b), hedef).ratio(), i) for i, b in enumerate(bloklar)]
+    en = max(skor, default=(0, None))
+    return en[1] if en[0] >= 0.9 else None
+
+
 def uygula(body, islemler):
     """İşlemleri uygular; (yeni_body, sorunlar) döndürür."""
     sorun = []
@@ -101,7 +117,10 @@ def uygula(body, islemler):
                 sorun.append("liste işlemi en az 3 paragraf içermeli")
                 continue
             bloklar = re.split(r"\n\s*\n", body)
-            idx = [next((i for i, b in enumerate(bloklar) if _norm(b) == _norm(p)), None) for p in pars]
+            idx = [_bul(bloklar, p) for p in pars]
+            if any(i is not None and re.match(r"\s*(#|\||[-*] |\d+\. )", bloklar[i]) for i in idx):
+                sorun.append("liste işlemi başlık, tablo ya da mevcut liste satırı içeremez")
+                continue
             if None in idx:
                 eksik = pars[idx.index(None)][:70]
                 sorun.append(f"liste işlemindeki paragraf yazıda birebir bulunamadı: '{eksik}…' — metni aynen kopyala")
@@ -150,7 +169,9 @@ def koruma(eski, yeni):
 
 
 def denetle(eski, yeni, op_sorun):
-    s = list(op_sorun) + bk.eksikler_md(yeni)
+    s = bk.eksikler_md(yeni)
+    if s:
+        s = list(op_sorun) + s  # başarısız işlem ancak sonuç kurala uymuyorsa sorun sayılır
     k = koruma(eski, yeni)
     if k < 0.97:
         s.append(f"metin korunmadı (%{k * 100:.0f}); paragrafları değiştirme")
@@ -207,8 +228,8 @@ def main():
         fm, body = bolumle(text)
         if a.slug and f.stem not in a.slug.split(","):
             continue
-        if kategori(fm) not in KATEGORILER or not bk.eksikler_md(body):
-            continue
+        if kategori(fm) not in KATEGORILER or not bk.eksikler_md(body) or bk.say_md(body)[0]:
+            continue  # zaten tablosu olan (ör. orijinal veri tabloları) yazılara dokunma
         hedef[f.stem[:64]] = (f, fm, body)
     if a.limit:
         hedef = dict(list(hedef.items())[:a.limit])

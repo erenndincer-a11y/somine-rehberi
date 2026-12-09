@@ -54,17 +54,37 @@ Bu listeyi şöyle oku: her seçenekte kimin evinde güçlü çalıştığını,
 
 ## Nasıl Değerlendirdik
 
+Her şömine tipi şu dört başlık üzerinden değerlendirildi.
+
+| Değerlendirme Başlığı | Ne Anlama Gelir | Neden Önemli |
+|---|---|---|
+| Isı yoğunlaşması | Hazne kapalı mı açık mı, ısı odaya mı yansıyor bacadan mı kaçıyor | Gerçek ısıtma verimi buradan anlaşılır |
+| Mekân uyumu | Oda büyüklüğü, tavan yüksekliği ve yerleşim planı seçeneği destekliyor mu | Yanlış tiple doğru mekân eşleşmez |
+| Altyapı ihtiyacı | Baca, doğalgaz hattı veya elektrik bağlantısı gibi kurulum öncesi koşullar | Altyapı yoksa seçenek listeden düşer |
+| Günlük kullanım yükü | Yakıt temini, kül temizliği veya bakım açısından gündelik yük ne kadar | Kullanım alışkanlığıyla uyum seçimi netleştirir |
+
 Her şömine tipi şu dört başlıkta değerlendirildi:
 
-**Isı yoğunlaşması:** Hazne kapalı mı açık mı, ısı doğrudan odaya mı yansıyor yoksa bacadan mı kaçıyor?
-
-**Mekân uyumu:** Oda büyüklüğü, tavan yüksekliği ve yerleşim planı seçeneği destekliyor mu?
-
-**Altyapı ihtiyacı:** Baca, doğalgaz hattı veya elektrik bağlantısı gibi kurulum öncesi koşullar neler?
-
-**Günlük kullanım yükü:** Yakıt temini, kül temizliği veya bakım açısından gündelik hayata ne kadar yük bindiriyor?
+- **Isı yoğunlaşması:** Hazne kapalı mı açık mı, ısı doğrudan odaya mı yansıyor yoksa bacadan mı kaçıyor?
+- **Mekân uyumu:** Oda büyüklüğü, tavan yüksekliği ve yerleşim planı seçeneği destekliyor mu?
+- **Altyapı ihtiyacı:** Baca, doğalgaz hattı veya elektrik bağlantısı gibi kurulum öncesi koşullar neler?
+- **Günlük kullanım yükü:** Yakıt temini, kül temizliği veya bakım açısından gündelik hayata ne kadar yük bindiriyor?
 
 Bu ölçütler bir sıralama değil; elinizde ne varsa ona göre hangisinin öne çıktığını anlamanın çerçevesi. Yanar Şömine uygulama yapan şömine markasında her proje bu dört başlık üzerinden yerinde değerlendirilir; katalog bilgileri başlangıç noktasıdır, son karar keşifle netleşir.
+
+## Şömine Tipleri Bir Bakışta
+
+Aşağıdaki tablo her şömine tipini temel kriterler açısından yan yana gösteriyor.
+
+| Şömine Tipi | Kimin Evinde Parlar | Nerede Zorlanır | Temel Altyapı Koşulu | Önce Sorulacak Soru |
+|---|---|---|---|---|
+| Kapalı Hazneli Modern Odunlu | Yeterli bacası olan geniş veya orta büyüklükte salonlar | Bacası olmayan ya da baca güzergâhı sorunlu yapılar | Çalışır durumda baca | Bacam mevcut mu ve yetkili biri kontrol etti mi? |
+| Klasik veya Dömi Klasik Kapalı Hazneli | Yüksek tavanlı geniş salonlar, klasik dekorasyon anlayışı | Küçük odalar veya minimalist dekorasyonlar | Çalışır durumda baca | Şöminenin görsel ağırlığı mekânı tamamlıyor mu, baskılıyor mu? |
+| Doğalgazlı Şömine | Doğalgaz altyapısı olan, rutin kullanan evler | Doğalgaz hattı bulunmayan yapılar | Bağlı doğalgaz hattı ve mevzuat koordinasyonu | Doğalgaz hattım bağlı mı ve tesisat kapasitesi ek yük kaldırır mı? |
+| L Tipi veya Köşe Şömine | Kompakt ya da dikdörtgen salonlar, köşe kullanımı uygun evler | Köşe ile baca güzergâhı arasında açısal sorun olan yapılar | Çalışır durumda baca | Köşe ile baca güzergâhı arasındaki mesafe ve açı kuruluma izin veriyor mu? |
+| Çift Taraflı Şömine | Açık plan anlayışında bitişik iki alanı birlikte gören evler | Tek bir odanın ısınma sorununu çözmek için tercih edenler | Duvar yapısı ve baca konumu eş zamanlı değerlendirmesi | İki odanın ısıtma dengesi kabul edilebilir mi? |
+| Askı veya Serbest Duran Şömine | Açık plan ve yüksek tavanlı, mimari tasarımın parçası olan evler | Taşıyıcı sistemi veya tavan yüksekliği uygun olmayan yapılar | Yapının taşıyıcı sistemi ve tavan yüksekliği | Yapının taşıyıcı sistemi bu konumlandırmayı teknik olarak destekliyor mu? |
+| Elektrikli Şömine | Baca imkânı olmayan daireler, atmosfer odaklı kullanım | Isıtma önceliği güçlü olan veya büyük hacimli mekânlar | Elektrik bağlantısı yeterlidir, baca gerekmez | Beklentim gerçekten ısıtma mı, yoksa görsel sıcaklık ve atmosfer mi? |
 
 ## Öne Çıkan Seçenekler
 

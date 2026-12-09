@@ -51,6 +51,17 @@ Bunu bir süngere benzetebilirsiniz. Sıkıştırılmış, yoğun bir sünger su
 
 Bir başka açıdan bakarsak, odunun yoğunluğu doğrudan ağırlığına yansır. Aynı boyuttaki iki odun parçasını elinize aldığınızda meşenin gürgenin belirgin biçimde daha ağır geldiğini fark edersiniz. Bu ağırlık farkı, içindeki hücre duvarlarının ne kadar sıkı paketlendiğinin göstergesidir ve yanma süresini belirleyen de tam olarak bu sıkılıktır. Hafif gelen odun parçası hızlı yanar; ağır gelen uzun süre kor tutar. Odun satın alırken bu basit testi alışkanlık haline getirin.
 
+## Odun Türleri Bir Bakışta
+
+Aşağıdaki tablo yazıda ele alınan dört odun türünü temel yanma özelliklerine göre karşılaştırır.
+
+| Odun Türü | Hücre Yapısı | Tutuşma Hızı | Yanma Süresi | En Uygun Kullanım |
+|---|---|---|---|---|
+| Meşe | Yoğun, sıkı hücreli | Yavaş | Uzun, saatlerce kor tutar | Uzun gecelerde düzenli ısıtma |
+| Gürgen | Yoğun, sıkı hücreli | Yavaş | Uzun, az kıvılcım | Uzun gecelerde düzenli ısıtma |
+| Kayın | Orta yoğunlukta | Orta | Orta | Günde birkaç kısa oturum |
+| Meyve ağaçları (elma, kiraz, erik) | Gevşek, gözenekli | Hızlı | Kısa, çabuk tükenir | Kısa oturumlar ve atmosfer |
+
 ## Meşe ve Gürgen: Uzun Geceler İçin
 
 Meşe ve gürgen, Türkiye'de kolayca bulunan odun türleri arasında en yoğun yapıya sahip olanlardır. Bu iki türü bir arada ele almak mantıklıdır çünkü pratikte birbirine çok benzer bir yanma karakteri gösterirler.
@@ -89,15 +100,21 @@ Meyve ağaçlarını diğer türlerden ayıran bir diğer nokta da alevlerinin g
 
 Buraya kadar anlattıklarımızın hepsi kuru odun varsayımıyla geçerlidir. Yaş ya da yetersiz kurutulmuş odun, türü ne olursa olsun, iyi yanmaz.
 
-Taze kesilmiş bir odun parçasının içinde ciddi miktarda su bulunur. Şömine haznesinde bu su önce buharlaşmak zorundadır; ısının önemli bir kısmı bu işe gider. Geriye kalan enerji hem alevle hem de dumanla boşa çıkar. Sonuç: az ısı, fazla duman, hızla karartan cam.
-
-Odununuzun kuru olup olmadığını anlamanın en basit yolu görsel ve dokunsal ipuçlarıdır. Kurumuş odunun kesim yüzeyinde çatlaklar belirir, rengi solar ve sesi tok çıkar — iki odunu birbirine vurduğunuzda çıkan ses yoğun değil, dolu ve sert olmalıdır. Nem ölçüm cihazları da bu kontrolü birkaç saniyede yapmanızı sağlar.
-
-Odunu doğru koşullarda bekletmek de en az seçimi kadar önemlidir. Odunları yerden yükseğe, havalandırmalı ve üstü kapalı bir alanda istifleyin. Plastik örtüyle sıkıca sarmak nemli havayı içeride hapseder; hava sirkülasyonuna izin vermek, kurumasına yardımcı olur.
+- Taze kesilmiş bir odun parçasının içinde ciddi miktarda su bulunur. Şömine haznesinde bu su önce buharlaşmak zorundadır; ısının önemli bir kısmı bu işe gider. Geriye kalan enerji hem alevle hem de dumanla boşa çıkar. Sonuç: az ısı, fazla duman, hızla karartan cam.
+- Odununuzun kuru olup olmadığını anlamanın en basit yolu görsel ve dokunsal ipuçlarıdır. Kurumuş odunun kesim yüzeyinde çatlaklar belirir, rengi solar ve sesi tok çıkar — iki odunu birbirine vurduğunuzda çıkan ses yoğun değil, dolu ve sert olmalıdır. Nem ölçüm cihazları da bu kontrolü birkaç saniyede yapmanızı sağlar.
+- Odunu doğru koşullarda bekletmek de en az seçimi kadar önemlidir. Odunları yerden yükseğe, havalandırmalı ve üstü kapalı bir alanda istifleyin. Plastik örtüyle sıkıca sarmak nemli havayı içeride hapseder; hava sirkülasyonuna izin vermek, kurumasına yardımcı olur.
 
 Peki odununuzun kuru olup olmadığından gerçekten emin misiniz? Satın aldığınız odunun ne kadar süre önce kesildiğini bilmiyorsanız, kullanmadan önce birkaç hafta havalandırmalı bir alanda bekleterek süreci destekleyebilirsiniz. Acele eden için ince yarılmış parçalar daha kısa sürede kurur; kalın kütükler daha uzun bekler. Bu nedenle ilk kez odun alıyorsanız satıcıya ne zaman kesildiğini sormak iyi bir alışkanlıktır.
 
 ## Odun Boyutu: Karıştırın, Kolaylaştırın
+
+Farklı kalınlıklardaki odun parçaları yanma sürecinde farklı roller üstlenir; bunları birlikte kullanmak ateşi hem kolay hem verimli kılar.
+
+| Odun Boyutu | Tutuşma Hızı | Yanma Süresi | Kullanım Rolü |
+|---|---|---|---|
+| İnce yarılmış parça | Hızlı | Kısa | Ateşi başlatmak için |
+| Orta kalınlıkta parça | Orta | Orta | Alevi büyütmek için |
+| Kalın kütük | Yavaş | Uzun, kor tutar | Ateşi uzun süre sürdürmek için |
 
 Aynı türden iki odun parçası, sadece kalınlıkları farklı olduğu için çok farklı davranabilir.
 

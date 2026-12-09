@@ -61,6 +61,16 @@ Bir başka açıdan bakıldığında, şöminede yanlış malzeme yakmak çoğu 
 
 ## Kimyasal Kaplamalar Neden Sorun Yaratır?
 
+Aşağıdaki malzemeler boya, vernik veya kaplama içerdiğinden şöminede yakılmamalıdır.
+
+| Malzeme | Neden Sorun Yaratır? | Doğru Yöntem |
+|---|---|---|
+| Boyalı mobilya parçaları | Yanma sırasında kimyasal duman ve baca birikimi oluşturur | Ayrı atık kanalına yönlendirin |
+| Laminat parke artıkları | Laminat kaplama ayrışarak zararlı bileşik bırakır | Ayrı atık kanalına yönlendirin |
+| MDF ve sunta kırıntıları | Yapıştırıcı ve katkı maddeleri duman kalitesini bozar | Ayrı atık kanalına yönlendirin |
+| Emprenye edilmiş bahçe ahşabı | Dış mekân kimyasalları yanma sırasında çıkar | Ayrı atık kanalına yönlendirin |
+| Yapıştırıcılı ve bantlı karton | Cam ve hazne tavanında kalıcı koyu leke bırakır | Ayrı atık kanalına yönlendirin |
+
 Evde biriken eski mobilya parçaları, sökülen parke tahtaları, dış kapı çerçeveleri ya da bahçede çürümeye yüz tutmuş ahşap malzeme, bakışta masum görünür. Hepsi ahşap, hepsi yanabilir. Ancak bu yüzeylerin çoğu boya, vernik, laminat ya da emprenye maddesi taşır.
 
 Bu kaplamalar yanma sırasında ayrışır. Ortaya çıkan duman, doğal odunun dumanından çok farklı bir kimyasal karışım içerir. Bu karışım bacadan dışarı çıkarken bir kısmı baca duvarlarına yapışır; bir kısmı ise kapalı bir haznede yaşam alanına karışabilir.
@@ -111,17 +121,23 @@ Yakıt seçimini şömine planlamasının ayrılmaz bir parçası olarak ele alm
 
 ## Günlük Kullanımda Yakıt Seçimi İçin Somut Adımlar
 
+Alev ve kül görünümü, yakıt kalitenizi değerlendirmek için kolay bir kılavuz sunar.
+
+| Gözlem | Ne Anlama Gelir? | Yapılması Gereken |
+|---|---|---|
+| Alev sarı ve duman yoğun | Odun yeterince kuru değil | Daha kuru odun kullan |
+| Alev mavi ya da turuncu ve kararlı | Odun kuru ve yanma kaliteli | Kullanımı sürdür |
+| Cam hızla kararıyor | Nemli ya da yanlış malzeme yakılıyor | Malzeme seçimini gözden geçir |
+| Kül ince ve açık renkli | İyi yanmanın göstergesi | Kullanımı sürdür |
+| Kül koyu ve yapışkan artık | Yanlış malzeme ya da nemli odun yakıldı | Malzeme ve odun kuruluğunu kontrol et |
+
 Şöminede doğru yakıtı kullanmak, bir kez öğrenildiğinde neredeyse otomatik bir alışkanlığa dönüşür. Aşağıdaki adımları günlük kullanımınıza dahil edin:
 
-Odunu yakmadan önce eline al ve ağırlığını kontrol et. Aynı boyuttaki yaş oduna kıyasla hafif hissettiren, kuru odundur. Kesit yüzeyinde çatlaklar varsa bu iyiye işarettir.
-
-Elde biriken boyalı veya kaplamalı ahşap parçalarına "nasıl olsa odun" diye bakma. Bu malzemeleri şömineden uzak tut, ayrı atık kanalına yönlendir.
-
-Plastik, ambalaj veya baskılı kağıt gibi malzemeleri ateşi canlandırmak amacıyla bile olsa kullanma. Kısa vadeli alev artışı uzun vadeli hazne ve baca sorunuyla öder.
-
-Kömür ya da alternatif yakıt kullanmayı düşünüyorsan, önce şöminenin üretici belgelerine bak ya da yetkili bir kaynakla teyit et.
-
-Yakıt konusunda belirsiz kaldığın her durumda üretici veya montaj uzmanına danış. Tahmin yürütmek yerine sormak, çoğu durumda çok daha kısa sürer.
+1. Odunu yakmadan önce eline al ve ağırlığını kontrol et. Aynı boyuttaki yaş oduna kıyasla hafif hissettiren, kuru odundur. Kesit yüzeyinde çatlaklar varsa bu iyiye işarettir.
+2. Elde biriken boyalı veya kaplamalı ahşap parçalarına "nasıl olsa odun" diye bakma. Bu malzemeleri şömineden uzak tut, ayrı atık kanalına yönlendir.
+3. Plastik, ambalaj veya baskılı kağıt gibi malzemeleri ateşi canlandırmak amacıyla bile olsa kullanma. Kısa vadeli alev artışı uzun vadeli hazne ve baca sorunuyla öder.
+4. Kömür ya da alternatif yakıt kullanmayı düşünüyorsan, önce şöminenin üretici belgelerine bak ya da yetkili bir kaynakla teyit et.
+5. Yakıt konusunda belirsiz kaldığın her durumda üretici veya montaj uzmanına danış. Tahmin yürütmek yerine sormak, çoğu durumda çok daha kısa sürer.
 
 Şömineni düzenli aralıklarla gözlemle. Cam hızla kararıyorsa, bu çoğunlukla nemli ya da yanlış malzemenin yakıldığına işaret eder. Alev sarı ve duman yoğunsa odun yeterince kuru değil demektir; mavi ya da turuncu, kararlı bir alev kuru odunun göstergesidir. Bu görsel ipuçları, yakıt seçimini iyileştirmek için kolay bir kılavuz sunar.
 

@@ -39,6 +39,19 @@ Bacanda katran biriktiğini ilk kez şömineni yakarken değil, genellikle sönd
 
 Bu rehber, belirtinin hangi anda ortaya çıktığına bakarak seni olası nedene götürür. Önce belirtini bul, sonra arka plandaki nedeni anla; ardından güvenle ne yapacağına karar ver. Bu sayfadaki ürün örnekleri, Yanar Şömine uygulama yapan şömine markasının kataloğundan seçilmiştir.
 
+## Belirti ve Olası Neden: Bir Bakışta
+
+Şikâyetini aşağıdaki tablodan bul; olası nedeni ve ilk adımı hızlıca gör.
+
+| Belirti | Olası Neden | İlk Adım | Uzman Gerekir mi? |
+|---|---|---|---|
+| İlk tutuşturmada duman odaya dolup kısa sürede geçiyor | Soğuk baca, hava direnci | Kâğıt testi ile çekişi kontrol et | Geçmiyorsa evet |
+| İlk tutuşturmada duman odaya dolup cam da hızla kararıyor | Nemli veya yetersiz kurumuş odun | Odunu kontrol et; ağır ve serin hissettiriyorsa değiştir | Belirgin birikimde evet |
+| Ateş cılız, odada keskin veya kimyasal koku var | Hava girişi kısık, bacada birikmiş kreozot ısınıyor | Ateşi söndür, mekânı havalandır, camı gözle incele | Evet |
+| Söndürdükten saatler sonra odada kalıcı yanık koku | Kreozot buharı baca duvarına işlemiş veya çekiş tam değil | Soğumuş camı ve baca ağzını gözle incele | Gözlem olumsuzsa evet |
+| Mevsim başında belirtiler artıyor, birkaç yakımda geçmiyor | Uzun aranın ardından nem ve birikmiş katran tabakası | Birkaç yakım sonra geçip geçmediğini izle | Geçmiyorsa evet |
+| Doğru alışkanlığa rağmen cam kararıyor, çekiş tutarsız | Hazne–baca uyumsuzluğu, yapısal tasarım sorunu | Gözlemini uzmana aktar | Evet |
+
 ## Belirtiye Göre Çözüm
 
 ### Şömineni İlk Tutuşturduğunda Duman Odaya Doluyorsa
@@ -55,11 +68,9 @@ Bacanın soğuk olup olmadığını anlamanın basit bir yolu var: ateşi yakmad
 
 Şömine yanıyor ama ateş bir türlü güçlenmiyor, alevler kısa ve soluk görünüyor, üstelik odada keskin ya da kimyasal benzeri bir koku var — bu tablo sana birden fazla şey söylüyor.
 
-Birincisi, hava girişi. Hava kanalını aşırı kısmışsan ya da kapalı bırakmışsan yanma tamamlanamaz; yarı yanmış duman gazları bacaya ulaşır ve kreozot birikimini doğrudan artırır. Özellikle geceyi közle geçirmeye çalışmak amacıyla hava girişini neredeyse tamamen kapamak bu riski önemli ölçüde yükseltir. Ateşi başlangıçta canlı ve sıcak tut; uzun süreli düşük ateş yerine daha kısa ve güçlü yakımları tercih et.
-
-İkincisi, keskin kimyasal koku. Yanma sırasında bu koku belirgin biçimde ortaya çıkıyorsa bacada zaten birikmiş kreozotun ısınarak gaz yaydığına işaret ediyor olabilir. Bu noktada ateşi söndür ve mekânı havalandır. Söndürülmüş ve soğumuş şöminenin iç yüzeyini ve camını gözle incele; yağlı görünümlü, koyu, tabaka halinde bir is varsa durumu bir uzman değerlendirmelidir.
-
-Uzun süre düşük ısıda yanan bir şöminede baca iç yüzeyi hiçbir zaman yeterli sıcaklığa ulaşamaz. Bu demektir ki birikmiş katran tabakası bir sonraki yakımda da ısınıp yanmaz, aksine üstüne yeni bir tabaka eklenir. Alışkanlığı ne zaman değiştirirsen değiştir, önceki birikimin izini ancak bir uzman temizleyebilir; sen yalnızca yeni birikimleri önleyebilirsin.
+- Birincisi, hava girişi. Hava kanalını aşırı kısmışsan ya da kapalı bırakmışsan yanma tamamlanamaz; yarı yanmış duman gazları bacaya ulaşır ve kreozot birikimini doğrudan artırır. Özellikle geceyi közle geçirmeye çalışmak amacıyla hava girişini neredeyse tamamen kapamak bu riski önemli ölçüde yükseltir. Ateşi başlangıçta canlı ve sıcak tut; uzun süreli düşük ateş yerine daha kısa ve güçlü yakımları tercih et.
+- İkincisi, keskin kimyasal koku. Yanma sırasında bu koku belirgin biçimde ortaya çıkıyorsa bacada zaten birikmiş kreozotun ısınarak gaz yaydığına işaret ediyor olabilir. Bu noktada ateşi söndür ve mekânı havalandır. Söndürülmüş ve soğumuş şöminenin iç yüzeyini ve camını gözle incele; yağlı görünümlü, koyu, tabaka halinde bir is varsa durumu bir uzman değerlendirmelidir.
+- Uzun süre düşük ısıda yanan bir şöminede baca iç yüzeyi hiçbir zaman yeterli sıcaklığa ulaşamaz. Bu demektir ki birikmiş katran tabakası bir sonraki yakımda da ısınıp yanmaz, aksine üstüne yeni bir tabaka eklenir. Alışkanlığı ne zaman değiştirirsen değiştir, önceki birikimin izini ancak bir uzman temizleyebilir; sen yalnızca yeni birikimleri önleyebilirsin.
 
 ### Söndürdükten Sonra Mekânda Kalıcı Koku Kalıyorsa
 
@@ -88,6 +99,18 @@ Bu tür yapısal uyumsuzluğun belirtisi şudur: doğru odun kullanıyorsun, hav
 Bu noktada artık kullanım alışkanlığını değil şöminenin mekânla uyumunu sorgulamak gerekir. Baca kesitinin görünür şekilde hazneye oranla çok dar ya da çok geniş göründüğünü fark edersen bu gözlemi de uzmana ilet.
 
 ## Güvenle Yapabileceğin Kontroller ve Durup Uzman Çağırman Gereken An
+
+Aşağıdaki tablo, kendin yapabileceğin gözlemleri ve mutlaka uzman gerektiren durumları yan yana gösterir.
+
+| Durum | Kendin Yapabilirsin | Uzman Çağır |
+|---|---|---|
+| Cam yüzeyi | İç yüzeyi gözle incele: yağlı veya tabaka tabaka mı? | Tabaka halinde, sürüklü değil kumlu hissediyorsa |
+| Baca ağzı / temizleme kapağı | Çevresinde yapışkan siyah iz var mı diye bak | Belirgin yapışkan katran izi görüldüğünde |
+| Kullanılan odun | Son yakımdaki odunu hatırla: nemli, ağır veya yeni kesilmiş miydi? | Nemli odun alışkanlığı sürdüyse ve birikim başladıysa |
+| Çekiş durumu | Son yakımda dumanın kısa süre için odaya girip girmediğini düşün | Duman her yakımda odaya giriyorsa |
+| Odun deposu | Deponun kuru ve havadar olup olmadığını kontrol et | — |
+| Ses ve ısı | — | Çatırtı, tıslama veya aşırı ısınma gözemlendiğinde |
+| Gaz kokusu (doğalgazlı şömine) | — | Hemen kullanımı bırak, havalandır, yetkili gaz servisini ara |
 
 Şu kontrolleri yalnızca şömine tamamen söndükten ve soğuduktan sonra, herhangi bir alet kullanmadan yapabilirsin:
 

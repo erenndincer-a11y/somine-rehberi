@@ -52,15 +52,26 @@ Açık planlı yaşam alanları, şömine yerleşimi söz konusu olduğunda hem 
 
 Her şömine tipini aynı dört soruyla süzdük:
 
-**Mekânı nasıl etkiler?** Bölücü gibi mi çalışır, yoksa alanı bütünleşik mi tutar? Mutfak ve salon her ikisine de ısı ve görsel bağlantı sunuyor mu?
-
-**Altyapı ne gerektirir?** Baca hattı, tavan taşıyıcısı, duvar kalınlığı ya da elektrik bağlantısı gibi kurulum koşulları mekânda var mı?
-
-**Mekân ölçüsüne uyum:** Küçük, orta ve büyük planlarda oran bozuluyor mu, dolaşım daralıyor mu?
-
-**Günlük kullanım rahatlığı:** Mutfak tarafında kül, duman veya yakıt depolama gibi ek yük oluşuyor mu?
+- **Mekânı nasıl etkiler?** Bölücü gibi mi çalışır, yoksa alanı bütünleşik mi tutar? Mutfak ve salon her ikisine de ısı ve görsel bağlantı sunuyor mu?
+- **Altyapı ne gerektirir?** Baca hattı, tavan taşıyıcısı, duvar kalınlığı ya da elektrik bağlantısı gibi kurulum koşulları mekânda var mı?
+- **Mekân ölçüsüne uyum:** Küçük, orta ve büyük planlarda oran bozuluyor mu, dolaşım daralıyor mu?
+- **Günlük kullanım rahatlığı:** Mutfak tarafında kül, duman veya yakıt depolama gibi ek yük oluşuyor mu?
 
 Yanar Şömine uygulama yapan şömine markası olduğu için aşağıdaki örnekler standart bir katalog boyutunu değil, referans tasarımı temsil eder. Kendi eviniz için ölçü ve tasarım ayrıca belirlenir. Her seçenek değerlendirilirken mekânın gerçek koşulları belirleyici rol oynar; bu yüzden listeyi okurken kendi planını ve baca durumunu aklında tut.
+
+## Şömine Seçenekleri Bir Bakışta
+
+Aşağıdaki tablo her şömine tipini dört temel ölçüte göre özetler; ayrıntılar için ilgili bölümü inceleyin.
+
+| Şömine Tipi | İdeal Mekân | Temel Altyapı Koşulu | Öncelikli Avantaj |
+|---|---|---|---|
+| Çift Taraflı | Orta ve büyük ölçekli açık plan | Bölücü duvar/ada + baca hattı | Mutfak ve salona eşzamanlı görsel bağlantı |
+| Tek Cepheli Modern (Gömülü) | Açık planı bütünleşik tutmak isteyen salonlar | Salon duvarına baca hattı | Salon tarafında güçlü odak noktası |
+| L Tipi Köşe | Orta metrekareli, köşe boşluğu olan planlar | Teknik açıdan uygun köşe + baca | Kullanılmayan köşeyi işlevsel alana dönüştürür |
+| Askı Şömine | Yüksek tavanlı, minimalist/loft mekânlar | Taşıyıcı tavan sistemi + baca bağlantısı | Dolaşımı kesmeden güçlü tasarım nesnesi |
+| Doğalgazlı | Gaz altyapısı olan, günlük kullanım öncelikli evler | Gaz hattı + baca bağlantısı | Yakıt depolama ve kül yönetimi gerektirmez |
+| U Tipi | Geniş metrekareli, ada mutfaklı açık planlar | Geniş alan + karmaşık baca planlaması | Her yönden izlenebilen merkezi tasarım referansı |
+| Elektrikli | Baca hattı olmayan apartman daireleri | Yalnızca elektrik bağlantısı | Yerleşim esnekliği, kül/duman yönetimi yok |
 
 ## Öne Çıkan Seçenekler
 

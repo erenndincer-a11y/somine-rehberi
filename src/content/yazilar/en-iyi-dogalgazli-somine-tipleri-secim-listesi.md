@@ -46,17 +46,37 @@ Bu liste bir katalog değil. Yedi farklı doğalgazlı şömine tipini ele aldı
 
 ## Nasıl Değerlendirdik?
 
+Her tip aşağıdaki dört pratik ölçüte göre incelendi; bu ölçütleri kendi evinizin koşullarıyla birlikte okuyun.
+
+| Ölçüt | Ele Alınan Soru | Neden Önemli |
+|---|---|---|
+| Mekân ve plan uyumu | Şömine oturma grubunun odak yönüne ve duvar uzunluğuna uyuyor mu? | Yanlış yerleşim evin genel akışını bozar |
+| Altyapı gerekliliği | Mevcut baca ve gaz hattı bu tipi gerçekçi kılıyor mu? | Bazı tipler daha fazla yapısal hazırlık ister |
+| Görsel etki ve ölçek | Şöminenin salon büyüklüğüyle orantısı yerinde mi? | Küçük salonda büyük cepheli tip görsel huzursuzluk yaratır |
+| Günlük kullanım kolaylığı | Karmaşık yerleşim bakımı ve erişimi güçleştiriyor mu? | Bunu baştan hesaba katmak gerekir |
+
 Her tipi dört pratik başlıkta inceledik. Sıralama popülerliğe göre değil, farklı ev profillerine uygunluk açısından yapıldı.
 
-**Mekân ve plan uyumu:** Şömine, oturma grubunun konumuna, duvar uzunluğuna ve evin genel akışına uyuyor mu?
-
-**Altyapı gerekliliği:** Mevcut baca ve gaz hattı durumu bu tipi gerçekçi kılıyor mu? Bazı tipler daha fazla yapısal hazırlık ister.
-
-**Görsel etki ve ölçek:** Şöminenin salon büyüklüğüyle orantısı yerinde mi? Küçük bir salona büyük cepheli bir tip seçmek görsel huzursuzluk yaratır.
-
-**Günlük kullanım kolaylığı:** Karmaşık yerleşimler bakımı ve erişimi de güçleştirebilir; bunu baştan hesaba katmak gerekir.
+- **Mekân ve plan uyumu:** Şömine, oturma grubunun konumuna, duvar uzunluğuna ve evin genel akışına uyuyor mu?
+- **Altyapı gerekliliği:** Mevcut baca ve gaz hattı durumu bu tipi gerçekçi kılıyor mu? Bazı tipler daha fazla yapısal hazırlık ister.
+- **Görsel etki ve ölçek:** Şöminenin salon büyüklüğüyle orantısı yerinde mi? Küçük bir salona büyük cepheli bir tip seçmek görsel huzursuzluk yaratır.
+- **Günlük kullanım kolaylığı:** Karmaşık yerleşimler bakımı ve erişimi de güçleştirebilir; bunu baştan hesaba katmak gerekir.
 
 Yanar Şömine uygulama yapan şömine markası tüm bu parametreleri yerinde keşifle değerlendiriyor; sizi standart bir listeyle değil, mekânınıza özgü bir öneriyle karşılıyor. Ölçütleri okuduktan sonra aşağıdaki tipleri kendi evinizin koşullarıyla karşılaştırın.
+
+## Yedi Tip Bir Bakışta
+
+Aşağıdaki tablo yedi doğalgazlı şömine tipini dört temel ölçüte göre karşılaştırır; hangi tipin evinize yakın düştüğünü bir bakışta görmenizi sağlar.
+
+| Tip | En Uygun Mekân | Öne Çıkan Avantaj | Nerede Zorlanır |
+|---|---|---|---|
+| Tek Yüzlü Modern | Standart planlı, tek düz duvarlı salon | Minimal ve sıcak dekorlarla bütünleşir | Çok geniş açık planda yeterli görsel ağırlık oluşturmayabilir |
+| Köşe Tipi | L planlı veya kullanılmayan köşesi olan salon | Birden fazla noktadan alev izlenebilir | Köşe geometrisi ve ölçüsü yerinde doğrulanmalı |
+| Çift Taraflı | İki mekânı görsel olarak bağlamak isteyen açık plan | İki yönden alev görünümü, güçlü derinlik hissi | Duvar yapısı ve her iki mekânın planı birlikte kurgulanmalı |
+| Rustik Kaplamalı | Ahşap ve doğal malzeme ağırlıklı, kır evi temalı mekân | Şömine mimari karakterin parçası haline gelir | Modern minimal dekorla doğrudan çelişir |
+| Klasik / Dömi Klasik | Geleneksel veya sıcak dekor tercih eden salon | Şömineyi mobilya kalitesinde mimari öğeye dönüştürür | Modern mekânlarla ciddi kontrast oluşturabilir |
+| L Tipi | Geniş köşe duvarlı, tavan yüksekliği fazla büyük salon | İki yönden geniş alev görünümü | Küçük salonlarda orantısız durur |
+| U Tipi | Büyük, açık planlı, çok oturma gruplu salon | Üç yönlü görünürlük, duvar bağımlılığı yok | En kapsamlı planlama ve metraj gerektirir |
 
 ## Öne Çıkan Seçenekler
 

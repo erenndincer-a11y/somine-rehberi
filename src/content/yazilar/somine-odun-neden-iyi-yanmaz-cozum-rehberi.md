@@ -41,6 +41,18 @@ draft: false
 
 Bu rehberde ürün örnekleri, Yanar Şömine uygulama yapan şömine markasının kataloğundan alınmıştır. Rehber sizi sorunun ortaya çıktığı ana göre yönlendirir; "şunu görüyorsan büyük ihtimalle şu" düzeninde ilerler ve gereksiz adımları atlamana izin verir.
 
+## Sahne Teşhis Tablosu: Hangi Anda Sorun Çıkıyor?
+
+Sorununuzun hangi sahneye girdiğini bulmak için aşağıdaki tabloyu kullanın.
+
+| Gözlemlediğiniz durum | Sorunun ortaya çıktığı an | İlgili sahne |
+|---|---|---|
+| Ateş hiç tutmuyor ya da birkaç dakikada sönüyor | Tutuşma anı | Sahne 1 |
+| Ateş var ama alev cansız, duman yoğun ve ısı zayıf | Yanma ortası | Sahne 2 |
+| İlk 15 dakika iyi yanıyor, yeni odun ekleyince sönüyor | Sönme anı | Sahne 3 |
+| Rüzgarlı veya mevsim başı günlerde duman odaya doluyor | Hava ve mevsim değişimi | Sahne 4 |
+| Her şey denendi, sorun her koşulda sürüyor | Sürekli ve yapısal | Sahne 5 |
+
 ## Sahne 1 — Tutuşma Anı: Ateş Hiç Tutmuyor ya da Hemen Sönüyor
 
 Çakmağı çakıyorsun, kağıt ve çıra tutuşuyor, ama oduna geçmiyor. Ya da geçiyor gibi görünüyor; birkaç dakika sonra sönüyor.
@@ -134,6 +146,17 @@ Birçok şömine sorunu yerinde görülmeden kesin olarak teşhis edilemez. Yana
 Keşif randevusu için (0212) 884 13 49 numaralı hattı arayabilirsin. Çalışma saatleri Pazartesi–Cumartesi 09:00–19:00.
 
 ## Evde Güvenle Yapabileceğin Kontrol Listesi
+
+Şömine tamamen söndükten ve soğuduktan sonra herhangi bir alet gerektirmeden yapabileceğiniz kontroller aşağıda özetlenmiştir.
+
+| Kontrol adımı | Neye bakılır | Ne anlama gelir |
+|---|---|---|
+| Odun geçmişi | Kurutma süresi ve depolama yeri | Nem kaynağı olup olmadığını gösterir |
+| Kül birikimi | Hava giriş kapakları önünde yoğun kül var mı | Hava akışının engellenip engellenmediğini gösterir |
+| Damper konumu | Tam açık, kısmen açık ya da kapalı mı | Yetersiz çekişin nedenini daraltır |
+| Baca ağzı gözlemi | Hazne içinden görünür tıkanıklık ya da yabancı cisim var mı | Mekanik engel olup olmadığını gösterir |
+| Sorun anı karşılaştırması | Tutuşmada mı, ortada mı, yeni odun ekleyince mi | Teşhisi doğru sahneye yönlendirir |
+| Farklı odun partisi denemesi | Aynı sorun yeni partiyle de sürüyor mu | Odun neminin etken olup olmadığını doğrular |
 
 Şömine tamamen söndükten ve soğuduktan sonra, herhangi bir alet gerektirmeden yapabileceğin gözlemler şunlardır:
 

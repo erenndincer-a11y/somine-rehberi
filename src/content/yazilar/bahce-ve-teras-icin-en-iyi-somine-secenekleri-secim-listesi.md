@@ -54,17 +54,27 @@ Yanar Şömine uygulama yapan şömine markası olduğu için bu rehberdeki seç
 
 Dış mekân şöminesi, iç mekân şöminesiyle aynı mantıkla değerlendirilmez. Hava koşulları, zemin tipi, baca güzergâhı ve alanın gerçek kullanım biçimi seçimi doğrudan etkiler. Bu listeyi hazırlarken her seçeneği şu beş açıdan inceledik:
 
-**Mekâna uyum:** Dar teras, geniş bahçe ya da kapalı kış bahçesi — her tip her alan için uygun değil.
-
-**Isıtma etkisi:** Bazı seçenekler ısıtmadan çok pişirme işlevi sunar; bu farkı görmezden gelmek beklenti kırıklığı yaratır.
-
-**Malzeme dayanıklılığı:** Dış hava koşullarına uzun süre dayanan taş, bazalt ve granit yüzeyler açık alanlarda avantajlıdır.
-
-**Altyapı ve kurulum gereklilikleri:** Baca yönü, gaz hattı uygunluğu, taşıyıcı yapı — bunlar sonradan çözülmesi güç detaylardır.
-
-**Çok fonksiyonluluk:** Sınırlı dış mekân alanında tek yapıdan birden fazla işlev beklemek mantıklı; ancak her kombinasyon her kullanıma uymaz.
+- **Mekâna uyum:** Dar teras, geniş bahçe ya da kapalı kış bahçesi — her tip her alan için uygun değil.
+- **Isıtma etkisi:** Bazı seçenekler ısıtmadan çok pişirme işlevi sunar; bu farkı görmezden gelmek beklenti kırıklığı yaratır.
+- **Malzeme dayanıklılığı:** Dış hava koşullarına uzun süre dayanan taş, bazalt ve granit yüzeyler açık alanlarda avantajlıdır.
+- **Altyapı ve kurulum gereklilikleri:** Baca yönü, gaz hattı uygunluğu, taşıyıcı yapı — bunlar sonradan çözülmesi güç detaylardır.
+- **Çok fonksiyonluluk:** Sınırlı dış mekân alanında tek yapıdan birden fazla işlev beklemek mantıklı; ancak her kombinasyon her kullanıma uymaz.
 
 Yanar Şömine uygulama yapan şömine markası, her projeye ücretsiz yerinde keşifle başladığı için yukarıdaki ölçütlerin tamamını mekânda değerlendirme imkânı bulunuyor. Bu, özellikle baca güzergâhı ve malzeme seçimi gibi yerinde görülmeden netleştirilemeyen konularda ciddi bir fark yaratıyor.
+
+## Seçenekler Bir Bakışta
+
+Aşağıdaki tablo, yedi seçeneği temel ölçütler açısından karşılaştırmalı olarak özetlemektedir.
+
+| Şömine Tipi | İdeal Mekân | Öncelikli İşlev | Dikkat Edilecek Nokta |
+|---|---|---|---|
+| Barbekülü Kombine Şömine | Orta ya da dar teras | Isınma + pişirme | Baca yönü ve barbekü kapak mekanizması baştan planlanmalı |
+| Oturma Alanlı Taş ve Mermer Şömine | Geniş bahçe | Isınma + sosyal toplanma noktası | Zemin alanı en yüksek bu seçenekte; dar terasta bunaltıcı kalabilir |
+| Köşe Tipi Şömine | L biçimli ya da köşeli teras | Isınma + ölü alanı değerlendirme | Köşe ölçüsü ve baca güzergâhı önceden netleştirilmeli |
+| Bağımsız Taş Barbekü Yapısı | Pişirmenin ön planda olduğu bahçe | Pişirme | Isınma hedefliyorsa tek başına yeterli değil |
+| Askı Tipi Şömine | Modern teras, zemin alanı kısıtlı | Isınma + görsel hafiflik | Üst yapının yük taşıma kapasitesi uzman onayına tabi |
+| Kış Bahçesi İçin Mermer Şömine | Kapalı ya da yarı kapalı kış bahçesi | Dört mevsim ısınma | Tamamen açık alanlarda nem ve don döngüsüne karşı ihtiyatlı olunmalı |
+| Doğalgazlı Dış Mekân Şöminesi | Altyapısı uygun teras, depolama alanı kısıtlı bahçe | Pratik ve anında ısınma | Yetkili kurum onayı alınmadan kesinlikle ilerlenmemeli |
 
 ## Öne Çıkan Seçenekler
 
@@ -145,6 +155,18 @@ Dış mekân şöminesi, bir iç mekân mobilyasından çok farklı bir kararı 
 Bu yüzden listedeki seçenekleri bir çerçeve olarak kullanın; nihai kararı mekânı gördükten sonra verin. Yanar Şömine uygulama yapan şömine markası, 1986'dan bu yana her projeye yerinde keşifle başlıyor; tasarım, üretim ve uygulama aynı ekip tarafından, aynı sorumluluğuyla yürütülüyor. Detaylı bilgi için yanarsomine.com.tr adresini ziyaret edebilir ya da (0212) 884 13 49 numaralı hattı Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayabilirsin.
 
 ## Karar Akışı: Hangi Bilgiyle Başlayacaksın?
+
+Bu dört soruyu sırayla yanıtlamak, sizi büyük olasılıkla bir ya da en fazla iki seçeneğe götürecektir.
+
+| Soru | Yönlendirici Yanıt | Öne Çıkan Seçenek(ler) |
+|---|---|---|
+| 1. Mekânın büyüklüğü ve şekli ne? | Dar ve L biçimli teras | Köşe tipi ya da barbekülü kombine |
+| 1. Mekânın büyüklüğü ve şekli ne? | Geniş bahçe | Oturma alanlı taş yapı |
+| 2. Önceliğin ısınma mı, pişirme mi, ikisi birden mi? | Yalnızca pişirme | Bağımsız taş barbekü |
+| 2. Önceliğin ısınma mı, pişirme mi, ikisi birden mi? | İkisi birden | Kombine yapı ya da iki ayrı yapı planı |
+| 3. Mekânın kapalılık derecesi ne? | Kapalı ya da yarı kapalı | Kış bahçesi mermer şöminesi |
+| 3. Mekânın kapalılık derecesi ne? | Tam açık alan | Dayanıklı malzeme öncelikli seçenekler |
+| 4. Altyapın hazır mı? | Doğalgaz hattı uygun ve onaylı | Doğalgazlı dış mekân şöminesi |
 
 Seçeneği belirlemeden önce şu dört soruyu sırayla yanıtla:
 

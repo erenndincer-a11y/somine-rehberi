@@ -48,17 +48,28 @@ Bahçenize uygun barbekü tipi, büyük ölçüde üç sorunun cevabında gizlid
 
 Her tipi dört ölçüte göre ele aldık:
 
-**Mekân uyumu:** Bahçenin ölçüsü ve zeminle ilişki. Küçük bir terasta çalışan bir tip, açık bir kır bahçesinde gereğinden mütevazı kalabilir.
-
-**Duman yönetimi:** Komşu mesafesi ve baca olanağı, özellikle şehir içi bahçelerde belirleyici hale geliyor. Bacasız bir çözümde duman yönetimi tamamen rüzgâra bırakılır.
-
-**Kullanım sıklığı ve amacı:** Ara sıra mangal mı, düzenli aile yemeği mi, misafir ağırlama mı? Kullanım biçimi, ne kadar işlevsel bir kurulum gerektirdiğini doğrudan etkiler.
-
-**Kurulum ve zemin gereksinimi:** Bazı tipler sağlam bir beton temel, bazıları baca için yeterli yükseklik, bazıları ise yalnızca düz ve uygun bir zemin ister.
+- **Mekân uyumu:** Bahçenin ölçüsü ve zeminle ilişki. Küçük bir terasta çalışan bir tip, açık bir kır bahçesinde gereğinden mütevazı kalabilir.
+- **Duman yönetimi:** Komşu mesafesi ve baca olanağı, özellikle şehir içi bahçelerde belirleyici hale geliyor. Bacasız bir çözümde duman yönetimi tamamen rüzgâra bırakılır.
+- **Kullanım sıklığı ve amacı:** Ara sıra mangal mı, düzenli aile yemeği mi, misafir ağırlama mı? Kullanım biçimi, ne kadar işlevsel bir kurulum gerektirdiğini doğrudan etkiler.
+- **Kurulum ve zemin gereksinimi:** Bazı tipler sağlam bir beton temel, bazıları baca için yeterli yükseklik, bazıları ise yalnızca düz ve uygun bir zemin ister.
 
 Yanar Şömine uygulama yapan şömine markası olduğu için aşağıdaki tiplerin hiçbirinde standart bir boyuttan söz edemeyiz — her uygulama bahçenin gerçek koşullarına göre şekillenir.
 
 Bir diğer kriter ise **tasarım esnekliği**dir. Yanar Şömine uygulama yapan şömine markasında hiçbir tip standart bir kalıba sıkıştırılmaz; ocak ağzının formu, gövde yüksekliği, kaplama malzemesi ve ek bölümler bahçenin gerçek koşullarına göre şekillendirilir. Bu nedenle aşağıdaki karşılaştırmayı yaparken her tipin kendi bahçenizde nasıl bir boyutta ve malzemeyle hayata geçebileceğini de ayrıca düşünmenizi öneririz.
+
+## 7 Tip Bir Bakışta
+
+Aşağıdaki tablo yedi barbekü tipini dört temel ölçüte göre karşılaştırır; ayrıntılar için ilgili bölüme geçin.
+
+| Tip | Mekân Uyumu | Duman Yönetimi | Kullanım Amacı | Öne Çıkan Gereksinim |
+|---|---|---|---|---|
+| 1. Taş Gövdeli | Orta–büyük bahçe, peyzajla bütünleşik | Açık ocak, rüzgâra bağlı | Kalıcı peyzaj unsuru | Sağlam zemin ve temel |
+| 2. Bacalı Kapalı Ocaklı | Dar veya çevrili bahçe | Baca ile yönlendirme | Duman kontrolü öncelikli kullanım | Yeterli baca yüksekliği ve konumu |
+| 3. Tezgâhlı Ada Tipi | Geniş, düz zemin gerektiren | Açık ocak, rüzgâra bağlı | Düzenli misafir ağırlama | Yeterli düz zemin ve servis yönü planı |
+| 4. Tuğla Örgü | Kır evi veya eski dokulu bahçe | Açık ocak, rüzgâra bağlı | Rustik atmosfer, kalıcı yapı | Nem koruması planlanmalı |
+| 5. Fırınlı Kombinasyon | Orta–büyük bahçe | Baca gerektirebilir | Büyük aile buluşmaları, çift fonksiyon | Geniş gövde alanı ve hareket konforu |
+| 6. Duvara Bitişik / Gömme | Küçük şehir bahçesi, dar teras | Duman çıkışı tasarımda netleştirilmeli | Yer tasarrufu öncelikli kullanım | Duvarın yapısal uygunluğu |
+| 7. Sade Açık Ocaklı | Her ölçekte bahçe, sınırlı alan | Kontrolsüz, rüzgâra bağlı | Seyrek, yalın mangal kullanımı | Çevre boşluğu (ileride genişleme için) |
 
 ## Öne Çıkan Seçenekler
 

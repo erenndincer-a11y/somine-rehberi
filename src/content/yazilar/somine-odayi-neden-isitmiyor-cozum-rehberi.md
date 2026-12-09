@@ -81,27 +81,20 @@ Buna ek olarak mevsim geçişlerinde odun stoğunuzun durumuna da dikkat edin. Y
 
 Aşağıdaki kontrollerin tamamı yalnızca şömine tamamen söndürülmüş ve soğumuş haldeyken yapılmalıdır. Hiçbiri alet gerektirmez; hepsi gözlem ve kullanım alışkanlığı üzerinden değerlendirmedir.
 
-**Odun kalitesini elle ve gözle kontrol et.** Odun kesilmiş ve üzeri çatlamışsa büyük olasılıkla kuru ve kullanıma hazırdır. Yeni kesilmiş ya da ağır görünen odun hâlâ nem içeriyordur. Kuru odun kullanmak en hızlı ve en ucuz iyileştirmedir.
-
-**Kapı ve pencerelerin sızdırmazlığına bak.** Şömine yanarken bu alanlarda hava hareketi hissediyorsan odanın genel yalıtımı zayıf demektir; bu durum yanma için gereken havanın odadan çekilmesini kolaylaştırır.
-
-**Haznenin önündeki ve çevresindeki eşyaları gözden geçir.** Kanepe, raf, perde — bunların herhangi biri ısı yayılımını kısıtlıyorsa yerini değiştirmek küçük ama somut bir etkiye sahiptir.
-
-**Şöminenin konumunu ve odadaki hava akışını gözlemle.** Şömine köşede, odanın ana oturma alanından kopuk bir noktada mı? Üretilen ısı yalnızca o yönde mi yoğunlaşıyor? Bu bir kurulum sorununudur; eşya değişikliğiyle kısmen yumuşatılabilir ama temelden çözülmez.
-
-Şöminenin önceki yanma seanslarında ne kadar süre yandığını ve odanın ne zaman ısınmaya başladığını not edin. Bu basit gözlem, teşhis sürecinde somut bir başlangıç noktası oluşturur. Örneğin şömine her yaktığınızda bir saat sonra bile oda hâlâ serin kalıyorsa bu sürenin bir uzmana aktarılması yerinde değerlendirme için yol gösterici olacaktır.
+- **Odun kalitesini elle ve gözle kontrol et.** Odun kesilmiş ve üzeri çatlamışsa büyük olasılıkla kuru ve kullanıma hazırdır. Yeni kesilmiş ya da ağır görünen odun hâlâ nem içeriyordur. Kuru odun kullanmak en hızlı ve en ucuz iyileştirmedir.
+- **Kapı ve pencerelerin sızdırmazlığına bak.** Şömine yanarken bu alanlarda hava hareketi hissediyorsan odanın genel yalıtımı zayıf demektir; bu durum yanma için gereken havanın odadan çekilmesini kolaylaştırır.
+- **Haznenin önündeki ve çevresindeki eşyaları gözden geçir.** Kanepe, raf, perde — bunların herhangi biri ısı yayılımını kısıtlıyorsa yerini değiştirmek küçük ama somut bir etkiye sahiptir.
+- **Şöminenin konumunu ve odadaki hava akışını gözlemle.** Şömine köşede, odanın ana oturma alanından kopuk bir noktada mı? Üretilen ısı yalnızca o yönde mi yoğunlaşıyor? Bu bir kurulum sorununudur; eşya değişikliğiyle kısmen yumuşatılabilir ama temelden çözülmez.
+- Şöminenin önceki yanma seanslarında ne kadar süre yandığını ve odanın ne zaman ısınmaya başladığını not edin. Bu basit gözlem, teşhis sürecinde somut bir başlangıç noktası oluşturur. Örneğin şömine her yaktığınızda bir saat sonra bile oda hâlâ serin kalıyorsa bu sürenin bir uzmana aktarılması yerinde değerlendirme için yol gösterici olacaktır.
 
 ## Uzman Gerektiren Durumlar
 
 Bazı belirtiler evde kendi başınıza değerlendirilebilecek durumun ötesindedir. Şu koşullarda kullanmayı bırakıp yetkili biriyle görüşün:
 
-Baca çekişinde düzensizlik, geri tepme ya da dumanın odaya girmesi varsa — ateşi söndürün, havalandırın, baca içine kendiniz bakmaya ya da müdahale etmeye kalkışmayın.
-
-Şömine gövdesinde veya baca bağlantı noktasında görünür bir çatlak ya da ayrışma fark ederseniz tekrar kullanmadan önce yetkili inceleme isteyin.
-
-Doğalgazlı bir şömineyde ısıtma sorununun yanı sıra koku veya düzensiz yanma fark ederseniz şöminenizi kapatın ve yetkili gaz servisini arayın; bu tür cihazlarda kendiniz işlem yapmayın.
-
-Sorun düzenli aralıklarla tekrarlıyorsa ve yukarıdaki ev kontrolleri hiçbir değişiklik yaratmıyorsa yerinde değerlendirme gerekiyordur.
+- Baca çekişinde düzensizlik, geri tepme ya da dumanın odaya girmesi varsa — ateşi söndürün, havalandırın, baca içine kendiniz bakmaya ya da müdahale etmeye kalkışmayın.
+- Şömine gövdesinde veya baca bağlantı noktasında görünür bir çatlak ya da ayrışma fark ederseniz tekrar kullanmadan önce yetkili inceleme isteyin.
+- Doğalgazlı bir şömineyde ısıtma sorununun yanı sıra koku veya düzensiz yanma fark ederseniz şöminenizi kapatın ve yetkili gaz servisini arayın; bu tür cihazlarda kendiniz işlem yapmayın.
+- Sorun düzenli aralıklarla tekrarlıyorsa ve yukarıdaki ev kontrolleri hiçbir değişiklik yaratmıyorsa yerinde değerlendirme gerekiyordur.
 
 ## Sorun Baştan Önlenebilirdi: Doğru Projelendirme
 
@@ -122,6 +115,17 @@ Keşif ziyareti sırasında mekânın ölçüleri, baca durumu ve kullanım bekl
 Yeni bir proje için Yanar Şömine uygulama yapan şömine markasına ulaşmak istiyorsanız (0212) 884 13 49 numaralı hattı Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayabilirsiniz. Modellere ve proje örneklerine yanarsomine.com.tr adresinden ulaşabilirsiniz.
 
 ## Özet: Hangi Belirti Neye İşaret Eder
+
+Belirtiyi tanıyın, olası sebebi ve önerilen ilk adımı bir bakışta görün.
+
+| Belirti | Olası Sebep | İlk Adım | Uzman Gerekir mi? |
+|---|---|---|---|
+| İlk tutuşturmada duman odaya dolması | Zayıf baca çekişi | Ateşi söndür, odayı havalandır | Evet — baca değerlendirmesi |
+| Alev güçlü, oda ısınmıyor | Hazne-oda orantısızlığı veya aşırı baca çekişi | Hazne önündeki eşyaları uzaklaştır | Gerekirse — çekiş şüphesinde evet |
+| Söndükten sonra oda hızlı soğuyor | Kapı-pencere sızdırmazlığı zayıf, baca açıklığı | Kapı-pencere kenarlarını gözlemle | Hayır — önce ev kontrolü |
+| Sorun yalnızca ılık havalarda yaşanıyor | Baca çekişi mevsimsel zayıflama | Baca yapısını uzmanla değerlendir | Evet |
+| Alev tutmakta zorlanıyor, ıslak ses | Nemli veya yetersiz kuru odun | Odunu elle ve gözle kontrol et | Hayır |
+| Oda köşesi ısınmıyor, önü sıcak | Mekân planı ve şömine konumu uyumsuz | Hava akışını gözlemle, mobilya düzenle | Proje aşamasında evet |
 
 İlk tutuşturmada duman odaya doluyorsa önce baca çekişi. Alev güçlü ama oda ısınmıyorsa hazne-oda orantısı veya aşırı baca çekişi. Söndükten sonra oda hızlı soğuyorsa kapı-pencere sızdırmazlığı ve baca açıklığı. Sorun yalnızca ılık havalarda yaşanıyorsa baca yapısı.
 

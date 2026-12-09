@@ -49,6 +49,14 @@ Karbonmonoksit solunduğunda kana karışır ve vücudun oksijen taşıma kapasi
 
 ## Üç Faktörün Bir Araya Gelmesi: Riski Yükselten Koşullar
 
+Karbonmonoksit riskini yükselten üç temel faktör ve her birinde dikkat edilmesi gereken noktalar aşağıda özetlenmiştir.
+
+| Faktör | Riski Artıran Durum | Dikkat Edilmesi Gereken |
+|---|---|---|
+| Yakıt kalitesi | Yeterince kurutulmamış odun kullanımı | Alev soluk, duman yoğun ve koyu görünüyorsa odun kuru değildir |
+| Hava girişi | Sızdırmaz modern yapılarda taze hava yetersizliği | Hava giriş noktaları mobilya veya perdelerle kapatılmamalı |
+| Baca çekişi | Yanlış boyutlandırma, tıkanıklık veya hatalı montaj | Herhangi bir anormallikte şömineyi yetkisiz kullanmaya devam etme |
+
 Karbonmonoksit sorunu tek bir nedenden kaynaklanmaz. Çoğu zaman üç faktörün aynı anda zayıflaması gerekir: **yakıt kalitesi**, **hava girişi** ve **baca çekişi**. Bunlardan yalnızca biri bozulduğunda bile risk başlar; üçü birden zayıflarsa tehlike belirgin şekilde artar.
 
 **Yakıt kalitesi:** Yeterince kurutulmamış odun, yanma sırasında enerjisinin önemli bir bölümünü bünyesindeki nemi buharlaştırmak için harcar. Bu hem alevin canlılığını azaltır hem de yanmayı bütünüyle tamamlamasını zorlaştırır. Alevin rengi soluk, dumanı yoğun ve koyu görünüyorsa odunun yeterince kuru olmadığına işaret sayılabilir.
@@ -75,15 +83,11 @@ Piyasada hem duman hem CO algılayan kombine cihazlar bulunur; ancak her iki iş
 
 Şömine kullanımındaki alışkanlıklar, tasarım kadar belirleyicidir. Birkaç somut öneri:
 
-**Odunu iyi kuru seç.** Fırsat buldukça odununu önceden hazırla ve kuru, havadar bir alanda beklet. Yeni kesilmiş odun hemen kullanılmamalıdır.
-
-**Hazneyi aşırı doldurma.** Yakıtın fazla olması yanmayı hızlandırmaz; aksine havanın dolaşımını kısıtlayarak eksik yanmaya zemin hazırlar. Orta miktarda yakıt, dengeli bir alev üretir.
-
-**Hava kapaklarını gereğinden fazla kısma.** Daha az hava girişinin daha uzun yanma süresi anlamına geldiği doğru; ama oksijeni tamamen kısmak alevin sönük ve verimsiz yanmasına yol açar. Kapakları tamamen kapatmak bir seçenek değil, bir hata.
-
-**Mekânı havalandır.** Şömine çalışırken odanın tamamen hava geçirmez olmamasına dikkat et. Özellikle yüksek yalıtımlı yeni binalarda bu konu ayrıca değerlendirilmelidir; gerekirse küçük bir hava giriş açıklığı bırakmak fark yaratır.
-
-**Bacayı düzenli gözlemle.** Duman odaya doluyor, alev sarımsı ve halsiz görünüyor ya da gözlerin yanıyorsa bunlar çekiş sorununa işaret edebilir. Bu belirtilerde şömineyi kullanmayı bırak.
+- **Odunu iyi kuru seç.** Fırsat buldukça odununu önceden hazırla ve kuru, havadar bir alanda beklet. Yeni kesilmiş odun hemen kullanılmamalıdır.
+- **Hazneyi aşırı doldurma.** Yakıtın fazla olması yanmayı hızlandırmaz; aksine havanın dolaşımını kısıtlayarak eksik yanmaya zemin hazırlar. Orta miktarda yakıt, dengeli bir alev üretir.
+- **Hava kapaklarını gereğinden fazla kısma.** Daha az hava girişinin daha uzun yanma süresi anlamına geldiği doğru; ama oksijeni tamamen kısmak alevin sönük ve verimsiz yanmasına yol açar. Kapakları tamamen kapatmak bir seçenek değil, bir hata.
+- **Mekânı havalandır.** Şömine çalışırken odanın tamamen hava geçirmez olmamasına dikkat et. Özellikle yüksek yalıtımlı yeni binalarda bu konu ayrıca değerlendirilmelidir; gerekirse küçük bir hava giriş açıklığı bırakmak fark yaratır.
+- **Bacayı düzenli gözlemle.** Duman odaya doluyor, alev sarımsı ve halsiz görünüyor ya da gözlerin yanıyorsa bunlar çekiş sorununa işaret edebilir. Bu belirtilerde şömineyi kullanmayı bırak.
 
 ## Şömine Tasarımında Güvenlik Hesaba Katılır mı?
 
@@ -98,6 +102,14 @@ Baca güzergâhı da tasarım aşamasında netleşmesi gereken bir detaydır. Uz
 Montaj sürecinin tek elden yürütülmesi de güvenlik açısından önem taşır. Tasarımı yapan ekip kurulumu da gerçekleştirdiğinde, projede öngörülen hava ve baca koşullarının uygulamaya eksiksiz yansıyıp yansımadığı denetlenmiş olur. Aradaki bilgi kopukluğu ortadan kalkar. Yanar Şömine uygulama yapan şömine markasının çalışma biçimi bu mantığa dayanır: tasarım, üretim ve montaj aynı ekip tarafından tamamlanır.
 
 ## Doğalgazlı Şöminelerde Durum Farklı mı?
+
+Odun ve doğalgazlı şöminelerin karbonmonoksit riski açısından temel farklılıkları aşağıda karşılaştırılmıştır.
+
+| Karşılaştırma Kriteri | Odun Şöminesi | Doğalgazlı Şömine |
+|---|---|---|
+| Riski belirleyen başlıca etken | Yakıt nem oranı ve hava kısma alışkanlıkları | Gaz basıncının doğruluğu ve baca sisteminin uygunluğu |
+| Baca gereksinimi | Odun yanmasına uygun kesit ve malzeme | Gaz yakıtlı sisteme özgü kesit, malzeme ve çekiş hesabı |
+| Ortak zorunluluk | Yeterli baca çekişi ve odaya taze hava girişi | Yeterli baca çekişi ve odaya taze hava girişi |
 
 Temel süreç aynıdır: yetersiz oksijen, eksik yanma, karbonmonoksit. Ama doğalgazlı şöminelerde belirleyici faktörler biraz farklıdır.
 

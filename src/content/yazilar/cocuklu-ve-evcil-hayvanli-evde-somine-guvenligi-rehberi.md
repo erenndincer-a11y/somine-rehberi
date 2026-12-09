@@ -91,11 +91,9 @@ Ayrıca baca kontrolünü ve temizliğini düzenli aralıklarla yaptır. Tıkal�
 
 Şömine önündeki alan genellikle en rahat köşe olduğu için oyun matları, hayvan yatakları ve koltuklar buraya toplanır. Ancak bu eşyaların hazneye olan mesafesi kasıtlı olarak belirlenmeli; şans eseri değil.
 
-Halı ve tekstil ürünlerini hazne önünden yeterli mesafede tut. Yangın sıçraması riski dışında, yoğun ısıya uzun süre maruz kalan tekstiller zamanla bozulabilir. Hayvanın yatağını şömineye yakın ama hazne önüne değil, oda düzeninin izin verdiği en güvenli konuma yerleştir. Oyuncakları ve oyun matlarını şömine bölgesinin dışında tut.
-
-Bu mesafe hesabını yaparken mobilyaların günlük hareketini de düşün. Koltuk çekildiğinde, yatak kaydırıldığında hazneye yaklaşıyor mu? Bu sorular mekânı planlarken cevaplanmalıdır.
-
-Şömine çevresindeki zemin kaplaması da göz ardı edilmemesi gereken bir ayrıntıdır. Yüksek yığılmalı halılar veya uzun saçaklı kilimler, hem temizlik açısından hem de hazneye yakın konumlandırıldığında ısı birikimi açısından dikkat gerektiren malzemelerdir. Zeminle seviyeli veya hafif yükseltilmiş bir şömine önlüğü, hem görsel bütünlüğü korur hem de çocuğun ya da hayvanın hazne yönündeki hareketini daha belirgin kılar.
+- Halı ve tekstil ürünlerini hazne önünden yeterli mesafede tut. Yangın sıçraması riski dışında, yoğun ısıya uzun süre maruz kalan tekstiller zamanla bozulabilir. Hayvanın yatağını şömineye yakın ama hazne önüne değil, oda düzeninin izin verdiği en güvenli konuma yerleştir. Oyuncakları ve oyun matlarını şömine bölgesinin dışında tut.
+- Bu mesafe hesabını yaparken mobilyaların günlük hareketini de düşün. Koltuk çekildiğinde, yatak kaydırıldığında hazneye yaklaşıyor mu? Bu sorular mekânı planlarken cevaplanmalıdır.
+- Şömine çevresindeki zemin kaplaması da göz ardı edilmemesi gereken bir ayrıntıdır. Yüksek yığılmalı halılar veya uzun saçaklı kilimler, hem temizlik açısından hem de hazneye yakın konumlandırıldığında ısı birikimi açısından dikkat gerektiren malzemelerdir. Zeminle seviyeli veya hafif yükseltilmiş bir şömine önlüğü, hem görsel bütünlüğü korur hem de çocuğun ya da hayvanın hazne yönündeki hareketini daha belirgin kılar.
 
 ## Yeni Şömine Planlarken Güvenliği Baştan Konuşmak
 
@@ -105,6 +103,17 @@ Yanar Şömine uygulama yapan şömine markası olduğundan her proje bağımsı
 
 Türkiye'nin her yerine proje hizmeti ve montaj veren Yanar Şömine uygulama yapan şömine markasına ulaşmak için (0212) 884 13 49 numaralı hattı arayabilirsin; hafta içi ve cumartesi 09:00–19:00 saatleri arasında hizmet verilmektedir.
 
+## Şömine Tiplerine Hızlı Bakış
+
+Çocuklu ve evcil hayvanlı evlerde sık değerlendirilen şömine tiplerinin temel farkları aşağıda özetlenmiştir.
+
+| Şömine Tipi | Alev ve Isı Riski | Bariyer Gerekliliği | Dikkat Edilecek Nokta |
+|---|---|---|---|
+| Elektrikli şömine | Gerçek yanma yok; bazı modellerin yüzeyi ısınabilir | Model bağımlı; genellikle düşük | Her modelin ısı üretim kapasitesi farklıdır |
+| Kapalı hazneli (camlı) şömine | Cam yüzey söndükten sonra da sıcak kalabilir | Zorunlu; cam tehlikesi devam eder | Cam yüzey görsel ipucu vermez; çocuklar sıcaklığı okuyamaz |
+| Odunlu klasik şömine | Alev ve kor riski yüksek | Zorunlu ve sabit olmalı | Hazne önündeki serbest alan tasarım aşamasında planlanmalıdır |
+| Gazlı şömine | Alev riski mevcut | Zorunlu | Gaz kokusu algılandığında kendin müdahale etme; yetkili servisi ara |
+
 ## Hangi Şömine Tipleri Bu Ortama Daha Uygun Olabilir
 
 Çocuklu ve evcil hayvanlı evlerde hazne tipinin seçimi, güvenlik önlemlerinin tasarıma entegrasyonunu doğrudan etkiler. Kapalı hazneli modeller, bariyer gerekliliğini tamamen ortadan kaldırmaz; ama alev ile yaşayanlar arasına ekstra bir cam katmanı koyar.
@@ -112,6 +121,18 @@ Türkiye'nin her yerine proje hizmeti ve montaj veren Yanar Şömine uygulama ya
 Elektrikli şömineler, bu konuda en sık sorulan alternatiflerden biridir. Gerçek yanma olmadığından alev ve ısı riski sınırlıdır; ama her modelin ısı üretim kapasitesi farklıdır ve bazı modellerin yüzeyleri de ısınabilir. Yanar Şömine kataloğundaki [YS-254](https://www.yanarsomine.com.tr/urun/ys-254/) ve [YS-253](https://www.yanarsomine.com.tr/urun/ys-253/) gibi elektrikli modeller, gerçek ateşin görsel etkisini sunarken yanma sürecini devre dışı bırakır. Bu tür modellerin çocuklu ya da evcil hayvanlı evlerde nasıl konumlandırılması gerektiğini yerinde keşif sırasında Yanar Şömine ekibiyle konuşmak, ihtiyaca göre doğru seçimi yapmanın en sağlıklı yoludur.
 
 Odun ya da gazlı klasik şömine tercih ediyorsan, [YS-120](https://www.yanarsomine.com.tr/urun/ys-120/) gibi modern hazneli modellerde hazne önündeki açık alanın yeterliliği tasarım aşamasında planlanabilir. Hazne boyutu, kapı tipi ve önündeki serbest alan, bariyer yerleşimini doğrudan etkiler; bu nedenle model seçimini güvenlik ihtiyacından bağımsız düşünmemek gerekir.
+
+## Her Kullanım Öncesi ve Sonrası Kontrol Listesi
+
+Şömine güvenliğini rutine taşımak için her kullanımda gözden geçirilmesi gereken adımlar aşağıda listelenmiştir.
+
+| Kontrol Adımı | Ne Zaman | Dikkat Noktası |
+|---|---|---|
+| Bariyer yerinde mi? | Kullanım öncesi ve sonrası | Sabit ve devrilmez konumda olmalı |
+| Odun ve aletler kapalı alanda mı? | Her kullanım öncesi | Şömine kapalıyken de aynı yerde durmalı |
+| Şömine yanarken oda gözetim altında mı? | Yanma süresince | Çocuk veya hayvanı gözetimsiz bırakma |
+| Olağandışı koku ya da duman var mı? | Kullanım başında ve süresince | Varsa kullanımı durdur, havalandır, gerekirse yetkili servisi ara |
+| Cam yüzey soğudu mu? | Söndükten sonra | El tersiyle test etmeden bariyeri kaldırma |
 
 ## Alışkanlık Olmadan Önlem Olmaz
 

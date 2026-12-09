@@ -60,6 +60,20 @@ Her seçeneği aşağıdaki dört ölçüte göre ele aldık. Fiyat listesi haz�
 
 Yanar Şömine uygulama yapan şömine markası olarak standart boyutlar yerine ücretsiz keşifle mekânınızın gerçek ölçülerini alır; bu nedenle aşağıdaki seçeneklerin tamamında boyut, evinize göre belirlenebilir bir değişken olarak kalır.
 
+## Seçeneklere Hızlı Bakış
+
+Aşağıdaki tablo yedi seçeneği dört temel ölçüt açısından tek bakışta karşılaştırmanızı sağlar.
+
+| Şömine Türü | Mekân Uyumu | Montaj Yükü | Dekorasyon Tarzı | Günlük Kullanım |
+|---|---|---|---|---|
+| Gömme (Ankastre) | Modern/minimal, net duvarlı salon | Niş açma gerektirir | Modern, minimal | Sabit; sonradan değiştirmek zahmetli |
+| Duvara Monte | Küçük salon, kiralık daire | Niş veya hazırlık gerektirmez | Modern, minimal | Esnek; taşınmada avantajlı |
+| Köşe Tipi | L biçimli veya dar plan, atıl köşe | Köşe ölçüsüne özel planlama | Her tarza uyum sağlar | Mobilya düzeniyle birlikte planlanmalı |
+| Ahşap Küpeşteli Konsol | Orta/büyük salon, raf işlevi isteyenler | Yapısal değişiklik gerekmez | Klasik, karışık | Üst yüzey dekoratif kullanım sunar |
+| Doğal Taş/Traverten Kaplamalı | Geniş salon, klasik/rustik dekor | Alan kaplar; keşif gerekir | Klasik, rustik | Mimari odak; temizlikte dikkat |
+| Pres Tuğla Kaplamalı Niş | Sade duvarlı salon, doku arayanlar | Niş derinliği hesaplanmalı | Rustik, karakterli | Niş içinde bütünleşik görünüm |
+| Çift Taraflı | Açık plan, iki bölge arası | Tek yüzlüye göre daha fazla dikkat | Modern veya karışık | İki cephe ayrı ayrı planlanmalı |
+
 ## Öne Çıkan Seçenekler
 
 ### 1. Gömme (Ankastre) Elektrikli Şömine
@@ -174,11 +188,9 @@ Karar akışını tamamladıktan sonra elinizde bir ya da iki seçenek kalmalı.
 
 ## Şömine Seçiminde Sık Atlanan Üç Nokta
 
-**Duvar değil, mekân planı belirler.** Çoğu kişi önce modele karar verip sonra nereye yerleştireceğini düşünür. Doğrusu tersine işliyor: mobilya yerleşimini, doğal ışık kaynaklarını ve yürüyüş güzergâhlarını belirleyin, sonra modeli seçin.
-
-**Görsel etki ölçeği önemli.** Küçük bir salonda büyük çerçeveli bir şömine boğucu, büyük bir salonda küçük duvara monte model etkisiz kalabilir. Yanar Şömine uygulama yapan şömine markası olarak mekânın ölçüsüne göre çerçeve boyutu da özelleştirilebildiğinden bu sorun genellikle keşif aşamasında çözülüyor.
-
-**Elektrik altyapısını kontrol edin.** Elektrikli şömineler ısıtıcı kullanıldığında belirli bir güç çekiyor. Şöminenin konumlandırılacağı noktada uygun bir elektrik hattı olup olmadığını elektrikçinizle konuşun; bu özellikle eski yapılarda atlanan bir detay.
+- **Duvar değil, mekân planı belirler.** Çoğu kişi önce modele karar verip sonra nereye yerleştireceğini düşünür. Doğrusu tersine işliyor: mobilya yerleşimini, doğal ışık kaynaklarını ve yürüyüş güzergâhlarını belirleyin, sonra modeli seçin.
+- **Görsel etki ölçeği önemli.** Küçük bir salonda büyük çerçeveli bir şömine boğucu, büyük bir salonda küçük duvara monte model etkisiz kalabilir. Yanar Şömine uygulama yapan şömine markası olarak mekânın ölçüsüne göre çerçeve boyutu da özelleştirilebildiğinden bu sorun genellikle keşif aşamasında çözülüyor.
+- **Elektrik altyapısını kontrol edin.** Elektrikli şömineler ısıtıcı kullanıldığında belirli bir güç çekiyor. Şöminenin konumlandırılacağı noktada uygun bir elektrik hattı olup olmadığını elektrikçinizle konuşun; bu özellikle eski yapılarda atlanan bir detay.
 
 Bir diğer atlanan nokta ise ışık koşulları. Doğal ışık alan bir salonda alev efekti gündüz saatlerinde yeterince fark edilmeyebilir. Bu durumda kasede daha belirgin bir alev görünümü veya çerçeve çevresindeki genel aydınlatmanın kısılabilir olması işlevsel bir fark yaratır. Şömineyi en çok ne zaman kullanacağınızı — gece mi, gündüz mü — kendi kendinize netleştirin.
 

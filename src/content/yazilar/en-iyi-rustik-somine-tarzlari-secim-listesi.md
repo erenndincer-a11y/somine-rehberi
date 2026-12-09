@@ -48,15 +48,26 @@ Rustik tarz geniş bir yelpazeyi kapsıyor: kaba dokusuyla ağır duran bir limr
 
 Listeyi belirleyen dört ölçüt var. Bunları okumadan seçeneklere atlama; sıralama bu ölçütlere göre kurulu.
 
-**Baca ve kurulum gerekliliği.** Gerçek alev yakıt gerektiriyor, yakıt baca gerektiriyor. Baca yoksa bu durum seçeneği otomatik olarak daraltır. Her seçenekte baca bağımlılığını açıkça belirttik.
-
-**Mekâna uyum.** Köşe mi, düz duvar mı, açık planlı alan mı? Şöminenin fiziksel yerleşimi görsel etkisinden önce geliyor. Yanlış yerleşim hem işlevsel hem estetik kayıp yaratır.
-
-**Malzeme ve doku dengesi.** Rustik tarz kaba dokudan zarif oymaya uzanıyor. Mevcut mobilyanızla ve duvar renginizdeki tona göre bu denge kişiden kişiye farklılaşıyor.
-
-**Kullanım ve bakım yükü.** Odun taşımak, kül temizlemek, cam silmek istiyor musunuz? Yoksa elektrik düğmesiyle başlayan bir ateş mi daha gerçekçi? Bu sorunun cevabı seçeneği belirler.
+- **Baca ve kurulum gerekliliği.** Gerçek alev yakıt gerektiriyor, yakıt baca gerektiriyor. Baca yoksa bu durum seçeneği otomatik olarak daraltır. Her seçenekte baca bağımlılığını açıkça belirttik.
+- **Mekâna uyum.** Köşe mi, düz duvar mı, açık planlı alan mı? Şöminenin fiziksel yerleşimi görsel etkisinden önce geliyor. Yanlış yerleşim hem işlevsel hem estetik kayıp yaratır.
+- **Malzeme ve doku dengesi.** Rustik tarz kaba dokudan zarif oymaya uzanıyor. Mevcut mobilyanızla ve duvar renginizdeki tona göre bu denge kişiden kişiye farklılaşıyor.
+- **Kullanım ve bakım yükü.** Odun taşımak, kül temizlemek, cam silmek istiyor musunuz? Yoksa elektrik düğmesiyle başlayan bir ateş mi daha gerçekçi? Bu sorunun cevabı seçeneği belirler.
 
 Yanar Şömine uygulama yapan şömine markası olduğundan aşağıdaki seçeneklerin hiçbiri "raftan alınmış" standart bir ürün değil. Her biri bir başlangıç noktası; kesin ölçü ve tasarım keşifle şekilleniyor.
+
+## Rustik Şömine Seçenekleri Bir Bakışta
+
+Aşağıdaki tablo yedi seçeneği dört temel ölçüt açısından karşılaştırarak ilk elemeyi kolaylaştırır.
+
+| Seçenek | Malzeme | Baca Gereksinimi | Kullanım Tipi | En Uygun Mekân |
+|---|---|---|---|---|
+| 1. Taş ve Siyah Granit Çerçeveli | Limra taşı + siyah granit | Odunlu için gerekli, elektrikli için gerekmez | Odunlu veya elektrikli | Geleneksel ya da temiz çizgili salon |
+| 2. Limra Taşı El Oyması | Limra taşı | Odunlu için gerekli, elektrikli için gerekmez | Odunlu veya elektrikli | Geniş salon, kırsal tarzlı ev |
+| 3. Odunlu Taş Köşe Şömine | Taş ve granit kombinasyonu | Zorunlu | Yalnızca odunlu | Bağımsız ev, bahçeli yapı |
+| 4. Traverten Mermeri | Traverten | Elektrikli ile gerekmez | Genellikle elektrikli | Küçük-orta, aydınlık salon |
+| 5. Elektrikli Rustik Şömine | Taş veya mermer kaplama | Gerekmiyor | Yalnızca elektrikli | Apartman dairesi, bacasız yapı |
+| 6. Uşak Mermeri El Oyması | Uşak mermeri | Odunlu için gerekli, elektrikli için gerekmez | Odunlu veya elektrikli | Karma tarzlı, dengeli salon |
+| 7. Çift Taraflı Camlı Şömine | Limra taşı + cam panel | Gerekli | Odunlu | Geniş, açık planlı salon |
 
 ## Öne Çıkan Seçenekler
 
@@ -149,6 +160,20 @@ Yanar Şömine uygulama yapan şömine markası bu tür projeleri keşif aşamas
 **Seçmeden önce sorun:** "Şöminenin duracağı noktada en az kaç metre derinlik ve yükseklik var?" Bu ölçüyü bilmeden keşif randevusu almak süreci uzatır.
 
 ## Kısa Karar Akışı
+
+Seçeneğinizi daraltmak için aşağıdaki dört soruyu sırayla yanıtlayın.
+
+| Karar Adımı | Koşul | Önerilen Seçenek(ler) |
+|---|---|---|
+| 1. Bacayı kontrol et | Baca mevcut | 1, 2, 3, 6, 7 |
+| 1. Bacayı kontrol et | Baca yok | 4 veya 5 |
+| 2. Mekânı ölç | Köşe boşluğu var | 3 |
+| 2. Mekânı ölç | Geniş, açık planlı salon | 7 |
+| 2. Mekânı ölç | Standart düz duvar | 1, 2 veya 6 |
+| 3. Dokuyu seç | Ağır ve kaba rustik his | 1 veya 2 (limra taşı) |
+| 3. Dokuyu seç | Ferah ve açık görünüm | 4 (traverten) veya 6 (Uşak mermeri) |
+| 4. Kullanım beklentini netleştir | Gerçek ateş ve ısı | 2 veya 3 (odunlu) |
+| 4. Kullanım beklentini netleştir | Görsel etki ve pratiklik | 5 (elektrikli) |
 
 Seçeneğinizi daraltmak için şu sırayı takip edin.
 

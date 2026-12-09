@@ -51,6 +51,17 @@ Hazırlık aşamasında göz ardı edilen bir başka nokta, haznedeki ızgara ya
 
 ## İki Farklı Teknik, Tek Amaç
 
+İki yakma yönteminin temel farkları bir bakışta aşağıda özetlenmiştir.
+
+| Özellik | Üstten Yakma | Alttan Yakma |
+|---|---|---|
+| Odun dizimi | Kalın kütük alta, ince çıra üste | İnce çıra alta, kalın kütük üste |
+| Ateş başlangıç noktası | En üstteki ince katman | En alttaki ince malzeme |
+| Alev hızı | Yavaş ve kademeli | Hızlı ve güçlü |
+| Duman miktarı | Az | Görece fazla (başlangıçta) |
+| Müdahale sıklığı | Az | Birkaç kez gerekebilir |
+| Avantaj | Uzun, düşük müdahaleli yanma | Odayı çabuk ısıtma |
+
 Odun şöminenizi yakmanın iki temel yöntemi vardır. Hangisini seçeceğiniz, ne kadar hızlı alev istediğinize ve ne sıklıkla müdahale etmek istediğinize göre değişir.
 
 **Üstten yakma:** En kalın odun kütükleri tabana paralel şekilde dizilir. Üzerine bir kat daha ince odun gelir. En üste ince çıralar ve tutuşturucu malzeme konur. Ateş yalnızca en üstteki bu ince katmandan tutuşturulur; alev zamanla aşağı iner ve büyük kütükleri sırayla kavrar. Sistemin çalışma mantığını anlamak için odunları bir çay demleme ritüeli gibi düşünebilirsiniz: sabırlısınız, acele etmiyorsunuz ve sonuç buna göre çok daha uzun sürüyor. Duman az, is az, müdahale az.
@@ -64,6 +75,16 @@ Her iki yöntemde de geçerli olan kural şudur: odunları sıkışık dizmeyece
 Alttan yakmada ise en kritik ayrıntı, piramit ya da çapraz dizimin korunmasıdır. Odunları üst üste yığmak yerine aralarında hava geçişine olanak tanıyacak biçimde çapraz istifleyin. Bu dizim, alevin yönlendirilmesini ve yukarı doğru ilerlemesini kolaylaştırır. Alev tutunduktan sonra gerekiyorsa maşayla hafifçe düzeltme yapabilirsiniz; ancak kor oluşmadan önce büyük müdahalelerden kaçının.
 
 ## Odun Seçimi: Yöntemden Daha Belirleyici
+
+Yakacak odun türlerinin yanma özellikleri aşağıdaki tabloda karşılaştırılmıştır.
+
+| Odun Türü | Yanma Süresi | Köz Kalitesi | Ek Özellik |
+|---|---|---|---|
+| Meşe, kayın, gürgen | Uzun | Yoğun ve kalıcı | Yüksek ısı üretir |
+| Çam (yumuşak ağaç) | Kısa | Zayıf | İnce çıra olarak kullanılabilir, is bırakır |
+| Meyve ağaçları | Uzun | İyi | Hafif hoş koku bırakır |
+| Taze kesilmiş odun | Güç tutuşur | Düşük | Yoğun duman, baca isi biriktirir |
+| Boyalı veya kimyasal işlemli ahşap | Kullanılmamalı | Yok | Sağlık riski ve kalıcı baca hasarı |
 
 Hangi tekniği uygularsanız uygulayın, nemli odunla sonuç almak güçtür.
 
@@ -101,13 +122,10 @@ Damperi kor tamamen soğumadan kapatmayın. Görsel ateş söndükten sonra bile
 
 Şömine kullanıcılarının büyük bölümü birkaç ortak hatayı tekrar eder. Bunların farkında olmak, her seferinde aynı sorunla karşılaşmaktan kurtarır.
 
-Damperi açmadan ya da yarı açık bırakarak yakma girişimi, en sık karşılaşılan hatanın başında gelir. Duman odaya doluyor ve neden anlaşılamıyor; neden genellikle damperdedir.
-
-Hazneye kapasitesinin üzerinde odun yüklemek, hava akışını keser ve yanmayı bozar. İki üç büyük kütük yeterlidir; "daha fazla odun daha uzun yanar" mantığı her zaman doğru sonuç vermez.
-
-Odunu ilk andan büyük kütüklerle başlatmaya çalışmak da sık görülen bir yanılgıdır. Önce çıra, sonra orta boy odun, en son kalın kütük sıralaması hem alttan hem üstten yakma için geçerlidir.
-
-Son olarak: ateş söndü diye damperi hemen kapatmak. Kor söndükten ve kül soğuduktan sonra kapatın.
+- Damperi açmadan ya da yarı açık bırakarak yakma girişimi, en sık karşılaşılan hatanın başında gelir. Duman odaya doluyor ve neden anlaşılamıyor; neden genellikle damperdedir.
+- Hazneye kapasitesinin üzerinde odun yüklemek, hava akışını keser ve yanmayı bozar. İki üç büyük kütük yeterlidir; "daha fazla odun daha uzun yanar" mantığı her zaman doğru sonuç vermez.
+- Odunu ilk andan büyük kütüklerle başlatmaya çalışmak da sık görülen bir yanılgıdır. Önce çıra, sonra orta boy odun, en son kalın kütük sıralaması hem alttan hem üstten yakma için geçerlidir.
+- Son olarak: ateş söndü diye damperi hemen kapatmak. Kor söndükten ve kül soğuduktan sonra kapatın.
 
 ## Yeni Şömine Planlıyorsanız: Teknik Önce Gelir
 

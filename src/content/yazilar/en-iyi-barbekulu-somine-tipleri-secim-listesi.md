@@ -50,21 +50,41 @@ Aşağıdaki liste 7 farklı barbekülü şömine tipini, gerçek ev senaryolar�
 
 ## Nasıl Değerlendirdik?
 
+Seçenekleri değerlendirirken beş temel ölçütü esas aldık.
+
+| Ölçüt | Neyi Etkiler | Neden Önemli |
+|---|---|---|
+| Mekân uyumu | Tip seçimini belirler | Dar teras, geniş bahçe ve kış bahçesi farklı mantıkla çalışır |
+| İşlev dengesi | Isınma-pişirme önceliğini netleştirir | Beklentini bilmeden model seçme |
+| Kurulum yükü | Baca, zemin ve yapısal müdahale | Montaj sonrası sürprizle karşılaşmamak için erkenden öğren |
+| Sosyal kullanım yoğunluğu | Gövde boyutunu ve hazne kapasitesini etkiler | Gündelik kullanım ile sık misafir ağırlama farklı tipler gerektirir |
+| Uzun vadeli estetik | Malzeme ve bakım gereksinimi | On yıl sonra da aynı görünmesini istiyorsan malzeme seçimine şimdiden dikkat et |
+
 Bu liste bir satış sıralaması değil. Yanar Şömine uygulama yapan şömine markasının ürün gamı üzerinden yola çıkarak, farklı ev tiplerinin gerçek ihtiyaçlarını karşılaştıran editoryal bir rehber.
 
 Seçenekleri değerlendirirken şu ölçütlere baktık:
 
-**Mekân uyumu:** Dar teras, geniş bahçe, kapalı kış bahçesi veya iç-dış geçiş alanı — her tip farklı bir metrekare ve yerleşim mantığıyla çalışır.
-
-**İşlev dengesi:** Bazı tipler ısınmayı öne çıkarır, bazıları pişirmeyi; bazıları ikisini eşit ağırlıkta sunar. Beklentin ne olduğunu bilmeden model seçme.
-
-**Kurulum yükü:** Baca gereksinimi, zemin taşıma kapasitesi ve yapısal müdahale seviyesi tipten tipe önemli ölçüde değişir. Montaj sonrası sürprizle karşılaşmamak için bu farkları erkenden öğren.
-
-**Sosyal kullanım yoğunluğu:** Aileyle gündelik kullanım başka, her hafta sonu onlu gruplarla misafir ağırlama başkadır. Kullanım yoğunluğu hem gövde boyutunu hem hazne kapasitesini etkiler.
-
-**Uzun vadeli estetik:** Traverten, granit, kültür taşı ve ahşap kombinasyonları farklı bakım gereksinimleri doğurur. On yıl sonra da aynı şekilde durmasını istiyorsan malzeme seçimine şimdiden dikkat et.
+- **Mekân uyumu:** Dar teras, geniş bahçe, kapalı kış bahçesi veya iç-dış geçiş alanı — her tip farklı bir metrekare ve yerleşim mantığıyla çalışır.
+- **İşlev dengesi:** Bazı tipler ısınmayı öne çıkarır, bazıları pişirmeyi; bazıları ikisini eşit ağırlıkta sunar. Beklentin ne olduğunu bilmeden model seçme.
+- **Kurulum yükü:** Baca gereksinimi, zemin taşıma kapasitesi ve yapısal müdahale seviyesi tipten tipe önemli ölçüde değişir. Montaj sonrası sürprizle karşılaşmamak için bu farkları erkenden öğren.
+- **Sosyal kullanım yoğunluğu:** Aileyle gündelik kullanım başka, her hafta sonu onlu gruplarla misafir ağırlama başkadır. Kullanım yoğunluğu hem gövde boyutunu hem hazne kapasitesini etkiler.
+- **Uzun vadeli estetik:** Traverten, granit, kültür taşı ve ahşap kombinasyonları farklı bakım gereksinimleri doğurur. On yıl sonra da aynı şekilde durmasını istiyorsan malzeme seçimine şimdiden dikkat et.
 
 Yanar Şömine uygulama yapan şömine markasında hiçbir model standart ölçüde üretilmez; bu yüzden aşağıdaki karşılaştırma somut fiyat veya boyut rakamı içermiyor. Her seçenek için "bu mekâna uyan mantık" anlatılıyor; nihai ölçü ve tasarım yerinde keşifle şekilleniyor.
+
+## 7 Tip Bir Bakışta
+
+Aşağıdaki tablo 7 barbekülü şömine tipini dört temel ölçüte göre karşılaştırıyor.
+
+| Tip | Öne Çıktığı Mekân | Birincil İşlev | Dikkat Edilecek Nokta |
+|---|---|---|---|
+| Dikey Set Üstü | Küçük-orta teras, balkon köşesi | Isınma + kompakt pişirme | Pişirme kapasitesi sınırlı |
+| Ada Tipi | Geniş villa terası, bahçe | Sosyal kullanım + pişirme | Küçük terasa sığmaz; statik plan şart |
+| Kış Bahçesi | Kapalı veya yarı kapalı kış bahçesi | Dört mevsim ısınma + estetik | Havalandırma ve baca planı kritik |
+| Gömme Tip | Özenle tasarlanmış teras, yeni yapı | Görsel odak + ısınma | Pişirme işlevi ikincil kalabilir |
+| Traverten-Ahşap Küpeşteli | Klasik konut, ticari teras | Isınma + geleneksel atmosfer | Ahşap detay düzenli bakım ister |
+| Alt Odunluklu | Düzenli yakım yapılan her dış mekân | Pratik depolama + ısınma | Zemin yük kapasitesi önceden netleştirilmeli |
+| Ortak Teras / Paylaşımlı Bahçe | Site bahçesi, villa topluluğu, ticari alan | Çoklu kullanıcı + geniş pişirme | Bakım sorumluluğu önceden planlanmalı |
 
 ## Öne Çıkan Seçenekler
 

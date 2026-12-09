@@ -58,15 +58,26 @@ Listeyi okurken şunu aklında tut: küçük salon tek tip değildir. Dar ama uz
 
 Küçük salonlarda şömine seçimi büyük salonlardan farklı öncelikler gerektirir. Bu listeyi hazırlarken şu dört soruya odaklandık:
 
-**Fiziksel yer kaplama:** Şömine, salonun oturma alanını fiilen ne kadar daraltıyor? Duvardan taşma, zemin kaplama, yan genişleme — bunların hepsi küçük mekânda hissedilir.
-
-**Altyapı ve baca gereksinimi:** Bazı seçenekler baca olmadan çalışır, bazıları baca olmadan mümkün değildir. Bu bilgi, seçeneğin gerçekten uygulanabilir olup olmadığını belirler. Baca durumunu keşif öncesinde bile kabaca bilmek listeyi ikiye indirger.
-
-**Görsel ağırlık:** Küçük salonlarda şömine mekânı görsel olarak da etkileyebilir. Çıkıntılı, hacimli ya da yoğun süslü modeller dar alanda daha baskın durabilir; bu yüzden yalnızca fiziksel ölçü değil, görsel etki de değerlendirme kapsamına alındı.
-
-**Özelleştirme esnekliği:** Şömine ölçüsü salona göre uyarlanabiliyor mu? Küçük mekânlarda standart ölçü çoğu zaman yetmez; özel tasarım esnekliği bu yüzden listedeki her seçenek için ayrıca belirtildi.
+- **Fiziksel yer kaplama:** Şömine, salonun oturma alanını fiilen ne kadar daraltıyor? Duvardan taşma, zemin kaplama, yan genişleme — bunların hepsi küçük mekânda hissedilir.
+- **Altyapı ve baca gereksinimi:** Bazı seçenekler baca olmadan çalışır, bazıları baca olmadan mümkün değildir. Bu bilgi, seçeneğin gerçekten uygulanabilir olup olmadığını belirler. Baca durumunu keşif öncesinde bile kabaca bilmek listeyi ikiye indirger.
+- **Görsel ağırlık:** Küçük salonlarda şömine mekânı görsel olarak da etkileyebilir. Çıkıntılı, hacimli ya da yoğun süslü modeller dar alanda daha baskın durabilir; bu yüzden yalnızca fiziksel ölçü değil, görsel etki de değerlendirme kapsamına alındı.
+- **Özelleştirme esnekliği:** Şömine ölçüsü salona göre uyarlanabiliyor mu? Küçük mekânlarda standart ölçü çoğu zaman yetmez; özel tasarım esnekliği bu yüzden listedeki her seçenek için ayrıca belirtildi.
 
 Yanar Şömine uygulama yapan şömine markası olarak bu ölçütlerin tamamını keşif aşamasında yerinde değerlendiriyor. Listedeki seçenekler bu yaklaşımla kuruldu.
+
+## Seçenekler Bir Bakışta
+
+Aşağıdaki tablo, yedi seçeneği kimin evinde işe yaradığı, nerede zorlandığı ve baca gerektirip gerektirmediği açısından karşılaştırır.
+
+| Şömine Tipi | İdeal Ev/Salon Tipi | Temel Avantaj | Temel Kısıt | Baca Gereksinimi |
+|---|---|---|---|---|
+| Duvar Nişi Gömme | Kalın duvarlı, niş açmaya yapısal olarak uygun salon | Hiç taşmaz, salon hacminden çalmaz | Taşıyıcı veya ince bölme duvarlarda uygulanamaz | Gerekli |
+| Elektrikli Gömme | Baca çıkışı olmayan veya baca açılamayan salon | En hızlı uygulanabilir çözüm | Gerçek ateş ve yüksek ısıtma kapasitesi sunmaz | Gerekli değil |
+| İnce Profilli Modern | Dar ama uzun, modern çizgi isteyen salon | Belirgin çıkıntı oluşturmaz, yan alanları serbest bırakır | Küçük hazne derinliği ısı kapasitesini sınırlar | Odunlu versiyonda gerekli |
+| Köşe Şömine | Boş köşesi olan, kare planlı salon | Ölü alanı değerlendirir, oturma alanını kısıtlamaz | Mobilya düzeninin köşeye göre önceden planlanmasını gerektirir | Gerekli |
+| Askı Şömine | Tavan yüksekliği yeterli, minimal dekorasyonlu salon | Zemin alanını tamamen serbest bırakır | Tavan yapısı ve taşıyıcı nokta önceden ayrıntılı planlanmalı | Gerekli |
+| Dömi Klasik Kompakt | Klasik stil isteyen ama hacimli modele yer açamayan salon | Klasik detay korunur, kompakt ölçüye uyarlanır | Ölçü-süsleme dengesi kurulmazsa ağır durabilir | Gerekli |
+| Rustik Kompakt | Doğal taş dokusu ve sıcak atmosfer öncelikli, alan ayırabilecek salon | Salona belirgin kimlik katar | Listede en fazla fiziksel alan gerektirendir | Gerekli |
 
 ## Öne Çıkan Seçenekler
 
@@ -143,6 +154,15 @@ Askı şöminenin görsel etkisi büyük ölçüde konumlandırmaya bağlıdır.
 **Seçmeden önce sorulacak soru:** "Salonumun ölçüsü bu şöminenin fiziksel kütlesini gerçekten kaldırır mı, yoksa hayal ettiğim görsel etkiyi aslında daha ince bir modelle de yakalayabilir miyim?"
 
 ## Son Adım: Keşiften Önce Ne Hazırlarsın?
+
+Keşif randevusu almadan önce aşağıdaki bilgileri bir araya getir; bu veriler önerinin daha hızlı ve isabetli çıkmasını sağlar.
+
+| Hazırlanacak Bilgi | Kapsam | Neden Önemli |
+|---|---|---|
+| Salon ölçüleri | Uzunluk, genişlik ve tavan yüksekliği | Şömine tipini ve ölçüsünü doğrudan belirler |
+| Şömine kurulacak duvar | Duvarın boyutları ve yapısal durumu | Niş, gömme veya askı uygulanabilirliğini gösterir |
+| Duvardaki tesisat | Elektrik, priz veya boru hatlarının konumu | Kurulum planını ve sürecini etkiler |
+| Baca durumu | Mevcut baca çıkışı ya da yeni baca açılabilirliği | Odunlu/gazlı ile elektrikli seçenekler arasındaki tercihi belirler |
 
 Listeyi okudun ve bir ya da iki seçenek sana uygun göründü. Keşif randevusu almadan önce şu bilgileri bir araya getir: salonun uzunluk, genişlik ve tavan yüksekliği ölçüleri; şömine kurmayı düşündüğün duvarın boyutları ve o duvarda varsa elektrik, priz veya tesisat hatlarının konumu; baca çıkışının olup olmadığı ya da yeni baca açılmasının mümkün olup olmadığı. Bu bilgileri keşif sırasında yanında bulundurmak, önerinin çok daha hızlı ve isabetli çıkmasını sağlar.
 

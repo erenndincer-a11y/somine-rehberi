@@ -56,15 +56,26 @@ Bu rehberi okurken şunu aklınızda tutun: listedeki her seçenek farklı bir e
 
 Her şömine tipini dört temel soruyla süzdük:
 
-**Mekân uyumu:** Kaç metrekarelik bir salona, hangi plan tipine uygun? Köşe mi, duvar önü mü, dış mekân mı?
-
-**Kullanım yükü:** Haftalık yoğun kullanım mı, sezonluk seyrek kullanım mı? Odun ve baca gerektiriyor mu?
-
-**Kurulum önkoşulları:** Baca altyapısı zorunlu mu? Zeminin taşıma kapasitesi önemli mi? Bu sorular keşifle netleşir; rehberde genel çerçeveyi çiziyoruz, kesin hüküm vermiyoruz.
-
-**Görsel öncelik:** Doğal taş, ahşap, mermer yoksa minimalist? Evin genel karakteriyle örtüşüyor mu?
+- **Mekân uyumu:** Kaç metrekarelik bir salona, hangi plan tipine uygun? Köşe mi, duvar önü mü, dış mekân mı?
+- **Kullanım yükü:** Haftalık yoğun kullanım mı, sezonluk seyrek kullanım mı? Odun ve baca gerektiriyor mu?
+- **Kurulum önkoşulları:** Baca altyapısı zorunlu mu? Zeminin taşıma kapasitesi önemli mi? Bu sorular keşifle netleşir; rehberde genel çerçeveyi çiziyoruz, kesin hüküm vermiyoruz.
+- **Görsel öncelik:** Doğal taş, ahşap, mermer yoksa minimalist? Evin genel karakteriyle örtüşüyor mu?
 
 Bir seçenek bu sorulardan birinde güçlüyse onu o profile öneriyoruz; sizi zorlayacağı koşulları da gizlemiyoruz.
+
+## Şömine Tipleri Bir Bakışta
+
+Aşağıdaki tablo yedi şömine tipini ev profili, güçlü yön ve temel önkoşul açısından karşılaştırır.
+
+| Şömine Tipi | En Uygun Ev Profili | Öne Çıkan Yön | Dikkat Edilecek Nokta |
+|---|---|---|---|
+| Rustik Taş Şömine | Yıl boyu veya uzun kış sezonu kullanılan dağ evi | Doğal malzeme dokusu, kalıcı atmosfer | Zemin taşıma kapasitesi keşifle netleşmeli |
+| Alt Odunluklu Şömine | Haftalar boyu kesintisiz kullanan dağ evi sahipleri | Odun lojistiğini kolaylaştırır, görsel düzen sağlar | Odun nişi ile hazne arası güvenli mesafe planlanmalı |
+| Ahşap Detaylı Niş Oturaklı Şömine | Şömine etrafında oturmayı alışkanlık haline getirenler | Şömineyi sosyal toplanma köşesine dönüştürür | Ahşap detayların ateşe güvenli mesafesi keşifle belirlenmeli |
+| Klasik Mermer Çerçeveli Şömine | 40 m² ve üzeri salona sahip yazlık veya dağ evi | Salonun odak noktası, iç mimari ağırlık merkezi | Dar veya alçak tavanlı mekânda orantısız görünebilir |
+| L Tipi Köşe Şömine | Küçük veya orta ölçekli tek mekânlı yazlıklar | Yer kaybetmeden iki açıdan ateş görülebilir | Köşeden baca yönlendirmesi keşifle netleştirilmeli |
+| Barbekülü Dış Mekân Şöminesi | Geniş bahçeli veya teraslı yazlık sahipleri | Yemek pişirme ve toplanma alanı tek yapıda birleşir | İç mekânı ısıtmaz; iki ihtiyaç ayrı çözüm gerektirir |
+| Elektrikli Şömine | Baca yapılamayan veya yılda birkaç kez kullanılan evler | Yapı değişikliği gerekmez, pratik kurulum | Gerçek ateş ısısı, sesi ve kokusu sağlamaz |
 
 ## Öne Çıkan Seçenekler
 

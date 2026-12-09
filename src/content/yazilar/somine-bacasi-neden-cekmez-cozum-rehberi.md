@@ -41,6 +41,19 @@ Baca çekmeme sorununu doğru teşhis etmenin en kısa yolu, sorunun tam olarak 
 
 Çoğu şömine sahibi "baca çekmiyor" derken aynı tabloyu tanımlamıyor. Kimi zaten ilk kibrit çakışında duman odaya dolduğunu söyler, kimi ateş iyice oturmuşken sorun başladığını, kimi de soğuk veya rüzgârlı günlerde şikâyetinin arttığını fark eder. Bu fark küçük görünür ama altta yatan nedeni ve yapılacak ilk adımı doğrudan değiştirir. Aşağıdaki bölümler, sorunu yaşadığın ana ve koşula göre ele alıyor; "şunu görüyorsan, büyük ihtimalle şu" düzeninde ilerliyor. Bu rehberdeki ürün örnekleri, Yanar Şömine uygulama yapan şömine markasının kataloğundan derlendi.
 
+## Belirtiye Göre Çözüm: Hızlı Tanı
+
+Şikâyetini aşağıdaki tabloda bul; büyük ihtimalle nedenini ve ilk adımı bir satırda göreceksin.
+
+| Belirti / Durum | Büyük İhtimalle Neden | İlk Yapılacak |
+|---|---|---|
+| Yalnızca ilk 3–5 dakikada duman gelir, ateş büyüyünce düzelir | Soğuk baca etkisi | Küçük alev yakıp kademeli büyüt; bacaya ısınma fırsatı tanı |
+| Her yakışta ve her hava koşulunda duman odaya gelir | Hazne–baca ölçü uyumsuzluğu | Uzman ölçü değerlendirmesi al; alışkanlık değiştirmek kalıcı çözüm vermez |
+| Daha önce iyi çalışırdı, zaman içinde kötüleşti | Baca tıkanıklığı | Baca ağzını gözle kontrol et; iç müdahale için uzman çağır |
+| Pencereyi aralayınca çekiş hemen düzelir | Ev içi negatif basınç | Şömine yanarken davlumbaz/aspiratörü kapat, havalandırma noktası aç |
+| Yalnızca belirli rüzgâr yönlerinde ya da soğuk günlerde sorun çıkar | Çevresel ters basınç veya soğuk baca + dış basınç birlikteliği | Hangi rüzgâr yönü ve hava koşulunda tekrarlandığını not et |
+| Duman görünmese de kalıcı is/yanık koku veya cam hızla kararır | Yetersiz yanma havası ya da zayıf çekiş | Önce yakıt nemini kontrol et; sorun devam ediyorsa hazne–baca uyumunu değerlendirt |
+
 ## Belirtiye Göre Çözüm
 
 ### İlk Tutuşturmada Sorun Çıkıyorsa
@@ -91,11 +104,9 @@ Kalıcı is kokusu ise ayrı bir dikkat gerektirir. Bu bazen baca iç yüzeyinde
 
 ## Güvenlik: Bu Durumda Ne Yapmalısın
 
-Duman odaya dolmaya başlarsa tek yapman gereken şey şömineyi söndürmek, pencereleri açmak ve ortamı havalandırmaktır. Dumanlanma devam ederken şömineni yakmaya çalışma. Karbonmonoksit renksiz ve kokusuz bir gazdır; hafif bir duman bile uzun süre solunduğunda ciddi risk yaratır.
-
-Doğalgazlı bir şöminende anormal bir koku ya da duman fark ediyorsan cihazı hemen kapat ve yetkili gaz servisini ara. Gaz hattına veya cihaz aksamına kendin müdahale etme.
-
-Şömine söndürüldükten ve tamamen soğuduktan sonra güvenle yapabileceğin kontroller şunlardır: baca ağzının gözle görülebilen kısmında belirgin bir engel olup olmadığına bak, camın is bağlama hızını önceki kullanımlarla karşılaştır, sorunun hangi koşullarda tekrarlandığını not et. Bu gözlemler sorunu çözmez ama doğru teşhis için zemin hazırlar.
+- Duman odaya dolmaya başlarsa tek yapman gereken şey şömineyi söndürmek, pencereleri açmak ve ortamı havalandırmaktır. Dumanlanma devam ederken şömineni yakmaya çalışma. Karbonmonoksit renksiz ve kokusuz bir gazdır; hafif bir duman bile uzun süre solunduğunda ciddi risk yaratır.
+- Doğalgazlı bir şöminende anormal bir koku ya da duman fark ediyorsan cihazı hemen kapat ve yetkili gaz servisini ara. Gaz hattına veya cihaz aksamına kendin müdahale etme.
+- Şömine söndürüldükten ve tamamen soğuduktan sonra güvenle yapabileceğin kontroller şunlardır: baca ağzının gözle görülebilen kısmında belirgin bir engel olup olmadığına bak, camın is bağlama hızını önceki kullanımlarla karşılaştır, sorunun hangi koşullarda tekrarlandığını not et. Bu gözlemler sorunu çözmez ama doğru teşhis için zemin hazırlar.
 
 ## Sorun Tekrarlıyorsa: Uzmana Başvurulacak Durumlar
 

@@ -60,15 +60,26 @@ Bu listeyi görsele hayran kalıp sonra kurulum aşamasında hayal kırıklığ�
 
 Her seçeneği dört soruyla süzdük:
 
-**Mekâna oturma:** Şömine tipi, odanın mevcut geometrisini kullanıyor mu, yoksa ek yapısal müdahale mi gerektiriyor?
-
-**Alev görünürlüğü:** Alev kaç yönden görünür? Bu, odanın oturma akışını nasıl etkiler?
-
-**Kurulum yükü:** Taşıyıcı sistem, ara bölme, özel tavan bağlantısı gibi ek gereksinimler var mı?
-
-**Günlük kullanım:** Mobilya yerleşimi, dolaşım alanı ve pratik kullanım nasıl etkilenir?
+- **Mekâna oturma:** Şömine tipi, odanın mevcut geometrisini kullanıyor mu, yoksa ek yapısal müdahale mi gerektiriyor?
+- **Alev görünürlüğü:** Alev kaç yönden görünür? Bu, odanın oturma akışını nasıl etkiler?
+- **Kurulum yükü:** Taşıyıcı sistem, ara bölme, özel tavan bağlantısı gibi ek gereksinimler var mı?
+- **Günlük kullanım:** Mobilya yerleşimi, dolaşım alanı ve pratik kullanım nasıl etkilenir?
 
 Her seçenek için gerçek Yanar Şömine uygulama yapan şömine markası ürünlerine bağlantı verdik; fiyat değil, tasarım anlayışını görmek için bakabilirsiniz.
+
+## 7 Modern Şömine Tipi: Bir Bakışta Karşılaştırma
+
+Aşağıdaki tablo yedi şömine tipini mekân uyumu, alev görünürlüğü, kurulum yükü ve günlük kullanım açısından özetler.
+
+| Şömine Tipi | İdeal Mekân | Alev Görünürlüğü | Öne Çıkan Avantaj | Dikkat Edilecek Nokta |
+|---|---|---|---|---|
+| Tek Yüzlü Duvar | Düz, uzun duvarlı salon | 1 yön | Kaplama esnekliği en geniş tip | Duvar derinliği ve baca konumu önceden netleşmeli |
+| TV Entegreli | Ana duvarı tek kompozisyonda toplayan salonlar | 1 yön | Depolama ve şömine tek çözümde birleşir | TV boyutu ve hazne genişliği eş zamanlı planlanmalı |
+| L Tipi Köşe | Boş ya da dekoratif eşyayla dolu köşeli salonlar | 2 yön | L koltuk düzenleriyle çok iyi örtüşür | Köşe derinliği, genişliği ve 90° açı önceden ölçülmeli |
+| Çift Taraflı Ara Bölme | Açık planlı, iki bölgeli yaşam alanları | 2 yön | Duvar koymadan iki bölgeyi ayırır | Her iki odanın dolaşım akışı birlikte değerlendirilmeli |
+| U Tipi Üç Yüzlü | Geniş ve yüksek tavanlı mekânlar | 3 yön | Odayı her açıdan saran sıcaklık hissi | Küçük-orta salonlarda orantı bozulabilir |
+| Askı (Asma) | Farklı tasarım dili arayan, zemini serbest bırakmak isteyenler | 1 yön | Dolaşım alanına dokunmaz | Tavan taşıma kapasitesi ve baca konumu kritik |
+| Rustik Görünümlü Modern | Kır evi, dağ evi veya karma üsluplu salonlar | 1 yön | Modern altyapıda sıcak, doğal atmosfer | Kaplama, mekânın renk-doku şemasıyla örtüşmeli |
 
 ## Öne Çıkan Seçenekler
 
@@ -147,6 +158,21 @@ Askı şöminede tasarım özgürlüğü diğer tiplere kıyasla daha geniş gö
 **Seçmeden önce sorulacak soru:** "Duvarların, zeminin ve mobilyaların renk-doku skalası doğal taş ya da kaba yüzeyi taşıyabilecek mi?"
 
 ## Karar Akışı: Hangi Sorudan Başlayacaksın?
+
+Modele bakmadan önce aşağıdaki dört soruyu yanıtlayarak hangi şömine tipinin size uygun olduğunu daraltabilirsiniz.
+
+| Soru | Koşul | Önerilen Tip(ler) |
+|---|---|---|
+| 1. Mekânın geometrisi ne? | Düz, uzun duvar | Tek yüzlü veya TV entegreli |
+| 1. Mekânın geometrisi ne? | Boş köşe | L tipi |
+| 1. Mekânın geometrisi ne? | Açık planlı, iki bölgeli salon | Çift taraflı |
+| 1. Mekânın geometrisi ne? | Geniş, yüksek tavanlı alan | U tipi |
+| 2. Şömineye ne kadar alan ayırabilirsin? | Az alan, az müdahale | Tek yüzlü veya TV entegreli |
+| 2. Şömineye ne kadar alan ayırabilirsin? | Köşeyi dönüştürmek | L tipi |
+| 2. Şömineye ne kadar alan ayırabilirsin? | Zemini serbest bırakmak | Askı |
+| 4. Tasarım önceliğin ne? | İşlev ağırlıklı | Tek yüzlü veya TV entegreli |
+| 4. Tasarım önceliğin ne? | Estetik ağırlıklı | Askı veya U tipi |
+| 4. Tasarım önceliğin ne? | İkisi birden | Çift taraflı veya L tipi |
 
 Modele bakmadan önce şu dört soruyu sırayla yanıtla:
 

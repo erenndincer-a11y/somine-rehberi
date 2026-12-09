@@ -71,6 +71,16 @@ Baca başlığı veya çatı birleşim noktaları gibi yapısal unsurların kont
 
 ## Hazne ve Cam: Gözle Görülür Belirtiler
 
+Hazne ve cam kontrolünde karşılaşılan durumlar, nedenleri ve önerilen yaklaşımlar aşağıda özetlenmiştir.
+
+| Kontrol Noktası | Karşılaşılan Durum | Önerilen Yaklaşım |
+|---|---|---|
+| Kül birikimi | Hava akışı kısıtlanması, yanma kalitesi düşüşü | Şömine soğuduktan sonra makul aralıklarla temizle |
+| Metal aksam | Renk değişimi, deformasyon, çatlak | Uzmana aktar; kendiniz müdahale etmeyin |
+| Cam yüzeyi | Kararma; yakıt nemi veya yanma kalitesiyle ilgili | Üretici önerisine uygun, aşındırıcı olmayan ürünle sil |
+| Kapak contası | Yıpranma, sızdırmazlık kaybı, verim düşüşü | Uzman görüşü al; parça seçimi teknik bir iştir |
+| İç yüzey malzemesi | Derin çatlak, parça kopması, renk homojenliği bozukluğu | Yapısal bozulma şüphesinde uzmana aktar |
+
 Hazne, yanmanın gerçekleştiği iç bölümdür ve düzenli gözden geçirilmesi gerekir.
 
 Kül birikiminden başlayın. Aşırı kül, haznedeki hava akışını kısıtlayarak yanma kalitesini düşürebilir. Makul aralıklarla temizlenmesi önerilir. Temizliği soğumuş şöminede, kül tamamen soğuduktan sonra yapın. Metal aksamda renk değişimi, deformasyon ya da çatlak görürseniz, bu durumu bir uzmana aktarın.
@@ -87,17 +97,22 @@ Haznede dikkat edilmesi gereken bir diğer konu, ateş tuğlası ya da döküm m
 
 Şöminenin dış kaplaması sadece estetik değil, aynı zamanda bir koruma katmanıdır.
 
-Mermer ya da doğal taş kaplamalar nötr pH'lı, aşındırıcı olmayan ürünlerle temizlenmelidir. Asit içeren temizleyiciler yüzeyde matlaşmaya, leke izine ve zamanla yapısal bozulmaya yol açar. Yumuşak bir bezle silin, ovuşturmayın.
-
-Kaplamada fark ettiğiniz ince çatlaklar çoğunlukla malzemenin doğal yapısından kaynaklanan kozmetik farklılıklardır. Ancak bir çatlağın yapısal bir soruna mı yoksa yüzeysel bir görünüm farkına mı işaret ettiğini anlamak için görsel takip önemlidir. Emin olamadığınız durumlarda malzemeyi uygulayan ekibi ya da ilgili uzmanı arayın.
-
-Ahşap detay içeren şömine çevrelerinde nem ve sıcaklık farkları zaman içinde küçük boyut oynamalarına yol açabilir. Bu tür parçaları da düzenli gözle kontrol altında tutun.
-
-Özellikle ısıtma amaçlı sık kullanılan şöminelerde dış kaplama yüzeyi çevre ısısından etkilenebilir. Mermer ya da taş kaplamada uzun süreli ısı etkisi yüzey renginde hafif tona kaymasına yol açabilir; bu kozmetik bir değişimdir. Ancak kaplamada kabarma ya da bağlantı noktasında ayrılma gibi belirtiler yapısal bir değerlendirme gerektirir.
+- Mermer ya da doğal taş kaplamalar nötr pH'lı, aşındırıcı olmayan ürünlerle temizlenmelidir. Asit içeren temizleyiciler yüzeyde matlaşmaya, leke izine ve zamanla yapısal bozulmaya yol açar. Yumuşak bir bezle silin, ovuşturmayın.
+- Kaplamada fark ettiğiniz ince çatlaklar çoğunlukla malzemenin doğal yapısından kaynaklanan kozmetik farklılıklardır. Ancak bir çatlağın yapısal bir soruna mı yoksa yüzeysel bir görünüm farkına mı işaret ettiğini anlamak için görsel takip önemlidir. Emin olamadığınız durumlarda malzemeyi uygulayan ekibi ya da ilgili uzmanı arayın.
+- Ahşap detay içeren şömine çevrelerinde nem ve sıcaklık farkları zaman içinde küçük boyut oynamalarına yol açabilir. Bu tür parçaları da düzenli gözle kontrol altında tutun.
+- Özellikle ısıtma amaçlı sık kullanılan şöminelerde dış kaplama yüzeyi çevre ısısından etkilenebilir. Mermer ya da taş kaplamada uzun süreli ısı etkisi yüzey renginde hafif tona kaymasına yol açabilir; bu kozmetik bir değişimdir. Ancak kaplamada kabarma ya da bağlantı noktasında ayrılma gibi belirtiler yapısal bir değerlendirme gerektirir.
 
 Kaplamayı korumak için temizlik sırasında kullandığınız bezin lif bırakmayan türden olmasına dikkat edin. Taş yüzeyine sıvı bırakmadan önce küçük ve görünmez bir köşede deneme yapın; reaksiyon vermiyorsa tüm yüzeye uygulayın. Özellikle parlak yüzeyli mermerlerde beklenmedik bir mat leke, yanlış ürün kullanımından kaynaklanır ve geri döndürülmesi güçtür.
 
 ## Yakıt Türüne Göre Farklılaşan Kontrol Noktaları
+
+Kullandığınız yakıt türü, hangi noktalara öncelik vereceğinizi doğrudan belirler.
+
+| Yakıt Türü | Öncelikli Kontrol Alanı | Dikkat Edilecek Belirti | Müdahale Yaklaşımı |
+|---|---|---|---|
+| Odunlu şömine | Baca, kül birikimi, hazne temizliği | Kurum ve kreozot birikimi, duman odaya dönüşü | Görsel ön kontrol ev sahibi; baca temizliği uzmana |
+| Doğalgazlı şömine | Gaz bağlantıları, tahliye sistemi | Gaz kokusu, alev hareketlerinde anormallik | Koku varsa kapat, havalandır, yetkili servisi ara |
+| Elektrikli şömine | Kablo ve fiş bağlantıları | Aşınma, hasar, anormal ısınma | Kullanımı bırak, elektrikçiye danış; akasama dokunma |
 
 Her şömine aynı değildir; kullandığınız yakıt, neye dikkat edeceğinizi belirler.
 

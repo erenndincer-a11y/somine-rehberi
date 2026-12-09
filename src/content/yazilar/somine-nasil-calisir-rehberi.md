@@ -67,13 +67,19 @@ Yanmanın sürekli olabilmesi için haznenin yeterli miktarda temiz hava alması
 
 Bunu şöyle düşün: bir mumu elinle çevreleyip hava girişini kesersen alev söner. Şöminede de aynı şey olur, yalnızca çok daha büyük ölçekte. Hava akışı dengesini bozan etkenler çoğunlukla bina kaynaklıdır. Modern yapılarda yalıtımın sıkılaştırılması, zaman zaman şömine için gereken hava akışını istemeden kısıtlar. Bu tür mekânlarda dışarıdan kontrollü hava girişi sağlayan bir çözüme ihtiyaç duyulabilir.
 
-Hava akışı dengesi bozulduğunda en sık görülen belirtiler şunlardır: dumanın odaya geri tepmesi, zayıf ya da düzensiz alev ve bacada is birikimi. Şömine kullanımdayken bu belirtilerden biriyle karşılaşırsan hemen bir uzman çağır; yanan şöminede baca veya hava girişi üzerinde kendin işlem yapma.
-
-Hava akışı yalnızca yanma anında değil, şömine kullanım dışındayken de düşünülmesi gereken bir konudur. Özellikle soğuk havalarda baca hattı içindeki hava ters yönde hareket edebilir; bu durum genellikle baca yüksekliği ve binanın çevresindeki hava akımlarıyla ilişkilidir. Böyle bir belirtiyle karşılaştığında baca yapısını yetkili biri aracılığıyla değerlendirt.
-
-Hava akışı dengesinin bir diğer boyutu, kapı ve pencere kullanımıyla doğrudan ilişkilidir. Şömine yanıyorken odanın kapısını kapatmak ya da tüm pencereleri sıkıca kapatmak mevcut hava rezervini tüketebilir ve çekişi olumsuz etkileyebilir. Özellikle küçük hacimlerde şömine kullanım sırasında odanın ufak bir havalandırma açıklığına sahip olması yanma kalitesini destekler. Bu basit alışkanlık, karmaşık teknik sorunların önüne geçebilir.
+- Hava akışı dengesi bozulduğunda en sık görülen belirtiler şunlardır: dumanın odaya geri tepmesi, zayıf ya da düzensiz alev ve bacada is birikimi. Şömine kullanımdayken bu belirtilerden biriyle karşılaşırsan hemen bir uzman çağır; yanan şöminede baca veya hava girişi üzerinde kendin işlem yapma.
+- Hava akışı yalnızca yanma anında değil, şömine kullanım dışındayken de düşünülmesi gereken bir konudur. Özellikle soğuk havalarda baca hattı içindeki hava ters yönde hareket edebilir; bu durum genellikle baca yüksekliği ve binanın çevresindeki hava akımlarıyla ilişkilidir. Böyle bir belirtiyle karşılaştığında baca yapısını yetkili biri aracılığıyla değerlendirt.
+- Hava akışı dengesinin bir diğer boyutu, kapı ve pencere kullanımıyla doğrudan ilişkilidir. Şömine yanıyorken odanın kapısını kapatmak ya da tüm pencereleri sıkıca kapatmak mevcut hava rezervini tüketebilir ve çekişi olumsuz etkileyebilir. Özellikle küçük hacimlerde şömine kullanım sırasında odanın ufak bir havalandırma açıklığına sahip olması yanma kalitesini destekler. Bu basit alışkanlık, karmaşık teknik sorunların önüne geçebilir.
 
 ## Yakıt Türü Değişince Sistem Mantığı Da Değişir
+
+Üç yakıt türünün çalışma mantığı, baca ve hava akışı gereksinimleri aşağıda karşılaştırılmıştır.
+
+| Yakıt Türü | Yanma Biçimi | Baca Gereksinimi | Hava Akışı İhtiyacı | Öne Çıkan Avantaj |
+|---|---|---|---|---|
+| Odunlu | Katı yakıt üzerinden doğrudan yanma | Zorunlu; çekiş ve çap kritik | En yüksek; hava girişi belirleyici | Gerçek alev ve ısı deneyimi |
+| Doğalgazlı | Kontrollü yakıt besleme sistemiyle yanma | Gerekli; uygun tahliye çıkışı şart | Daha istikrarlı ve öngörülebilir | Ayarlanabilir alev ve kullanım kolaylığı |
+| Elektrikli | Yanma yok; elektrikle ısı ve alev görünümü | Gerekmiyor | Düzenleme gerekmiyor | Baca hattı olmayan mekânlara uygun kurulum esnekliği |
 
 Odunlu, doğalgazlı ve elektrikli şömineler benzer bir görünüme sahip olabilir; ama her birinin çalışma mantığı farklıdır ve bu fark, planlama aşamasında belirleyici rol oynar.
 
@@ -94,6 +100,18 @@ Hazneyi çevreleyen taş, mermer ya da benzeri doğal malzemeler ısıyı bir s�
 Ancak kaplama tasarımı yapılırken hava akışı ve bakım erişimi hiçbir zaman göz ardı edilmemelidir. Görsel açıdan çarpıcı ama baca girişini daraltan ya da hazneye ulaşmayı güçleştiren bir kaplama çözümü, uzun vadede sistemin verimini olumsuz etkiler. Kaplama ve iç sistem bütünsel bir proje anlayışıyla ele alınmalıdır; birini diğerinden bağımsız planlamak sorun yaratır.
 
 Kaplama yüzeyinin ısıya dayanıklılığı da göz önünde bulundurulması gereken bir faktördür. Hazneye yakın bölgelerde kullanılan malzemenin yüksek ısıya karşı davranışı, hem uzun dönem görünümü hem de güvenlik açısından belirleyicidir. Bu nedenle kaplama malzemesi seçimini yalnızca renk ve doku üzerinden değil, teknik uygunluk açısından da değerlendirmek gerekir.
+
+## Planlama Adımları Bir Bakışta
+
+Şömine planlamasında birbiriyle ilişkili temel değerlendirme alanları aşağıda özetlenmiştir.
+
+| Değerlendirme Alanı | Dikkat Edilecek Konu | Etkisi |
+|---|---|---|
+| Mekân ölçüsü | Odanın büyüklüğü ve mevcut baca yapısı | Hazne kapasitesi ve model seçimini belirler |
+| Yakıt türü | Kullanım alışkanlığı ve mekân koşulları | Baca tasarımını ve kaplama seçeneklerini şekillendirir |
+| Yalıtım seviyesi | Binanın sıkı yalıtımlı olup olmadığı | Ek hava girişi gerekip gerekmediğini belirler |
+| Baca hattı | Mümkün olduğunca düz ve uygun yükseklikte kurulum | Çekiş gücünü doğrudan etkiler |
+| Duvar ve altyapı | Taşıyıcı/dolgu duvar, elektrik ve gaz hatlarının yeri | Konumlandırma ve güvenli uygulama için ön koşul |
 
 ## Şömine Planlarken Dikkat Edilmesi Gereken Noktalar
 

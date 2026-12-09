@@ -58,15 +58,26 @@ Evinize uygun şömine, estetik beğeniden önce evinizin fiziksel koşullarıyl
 
 Her seçeneği dört temel soruyla değerlendirdik:
 
-**Altyapı bağımlılığı:** Bu seçenek baca veya özel bir tesisat gerektiriyor mu?
-
-**Mekân uyumu:** Dar, küçük veya standart bir salonda sorunsuz çalışıyor mu?
-
-**İşçilik yoğunluğu:** Kaplama ve hazne seçimi, uygulama süresini nasıl etkiliyor?
-
-**Günlük kullanım:** Kullanımı ve bakımı pratikte ne kadar kolay?
+- **Altyapı bağımlılığı:** Bu seçenek baca veya özel bir tesisat gerektiriyor mu?
+- **Mekân uyumu:** Dar, küçük veya standart bir salonda sorunsuz çalışıyor mu?
+- **İşçilik yoğunluğu:** Kaplama ve hazne seçimi, uygulama süresini nasıl etkiliyor?
+- **Günlük kullanım:** Kullanımı ve bakımı pratikte ne kadar kolay?
 
 Bu ölçütlerin hiçbiri tek başına karar verici değil. Baca mevcut olan bir ev için "elektrikli şömine daha ucuzdur" demek anlamlı olmayabilir; tam tersi durumda odunlu şömine önermek ise doğrudan uygulanamaz hale gelir. Liste, bu gerçekçi değerlendirme üzerine kurulu. Yanar Şömine uygulama yapan şömine markasında her proje bu ölçütlerin yerinde değerlendirilmesiyle başlar; ücretsiz keşif hizmeti de tam bu yüzden sürecin ayrılmaz bir parçası.
+
+## 7 Seçeneğe Hızlı Bakış
+
+Aşağıdaki tablo yedi seçeneği dört temel ölçüt üzerinden bir arada görmenizi sağlar.
+
+| Seçenek | Altyapı Bağımlılığı | Mekân Uyumu | Birincil İşlev |
+|---|---|---|---|
+| 1. Elektrikli Şömine | Baca veya gaz hattı gerektirmez | Bacasız daire, kira mülkü | Görsel sıcaklık |
+| 2. Sade Modern Tasarım | Hazneye göre değişir | Minimal/modern salon | Görsel etki |
+| 3. Standart Hazneli Odunlu | Mevcut baca zorunlu | Orta büyüklükte salon | Gerçek ısı ve atmosfer |
+| 4. Doğalgazlı Şömine | Doğalgaz altyapısı zorunlu | Şehir merkezi, altyapılı site | Konfor ve estetik |
+| 5. Niş Tipi Duvara Yarı Gömme | Duvar derinliği ve statik kapasite gerekli | Dar veya küçük salon | Hacim kaybetmeden odak noktası |
+| 6. Kültür Taşı / Tuğla Kaplamalı | Hazneye göre değişir | Rustik/ahşap ağırlıklı mekân | Doğal doku ve atmosfer |
+| 7. Tek Malzeme Kaplamalı Klasik | Hazneye göre değişir | Klasik veya dömi klasik iç mekân | Klasik çizgi, sade uygulama |
 
 ## Öne Çıkan Seçenekler
 
@@ -171,6 +182,17 @@ Bacayı önce kontrol et, mekânı ölçmeden nihai kararı verme — geri kalan
 Karar akışını tamamladıktan sonra elinde kalan seçenekleri mekânın gerçek ölçüleriyle bir kez daha süz. Kağıt üzerinde uygun görünen bir model, yerinde bakıldığında orantısız kalabilir; ya da tam tersi, küçük göründüğünü düşündüğün bir hazne mekânla mükemmel uyum sağlayabilir. Bu yüzden listedeki adımlar bir başlangıç noktası; nihai kararı yerinde keşiften sonra vermek, hem zaman hem kaynak açısından en güvenli yol.
 
 ## Karar Akışı: Hangi Sorudan Başlayacaksın?
+
+Şu dört soruyu sırayla yanıtlayarak evinize uygun seçeneği kolayca daraltabilirsiniz.
+
+| Soru | Durum | Yönlendirme |
+|---|---|---|
+| 1. Baca var mı? | Yok ve yapılamıyor | Elektrikli (1) veya doğalgazlı (4) |
+| 2. Salon büyüklüğü nedir? | Dar veya küçük | Niş tipi (5) ya da sade modern (2) |
+| 2. Salon büyüklüğü nedir? | Orta büyüklük | Standart hazneli odunlu (3) |
+| 3. Birincil işlev ne? | Görsel | Elektrikli (1) veya sade modern (2) |
+| 3. Birincil işlev ne? | Isıtma | Odunlu (3) veya doğalgazlı (4) |
+| 4. Stil tercihin ne? | Rustik / Klasik / Minimal | Kültür taşı (6) / Klasik (7) / Sade modern (2) |
 
 Mekânını ölçmeden model seçme. Şu sırayla ilerle:
 

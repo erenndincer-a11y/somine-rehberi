@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Çift Taraflı Şömine mi Rustik Şömine mi? Hangisi Sizin Evinize Uyar?",
+  "description": "Çift taraflı ve rustik şömine arasındaki farkları keşfedin: hazne, baca, malzeme, kurulum ve hangi ev tipine hangisi uyar?",
+  "keyPoints": [
+   "Çift taraflı şömine iki mekânı aynı anda ısıtır ve görsel bağ kurar; rustik şömine ise tek bir mekânda yoğun bir atmosfer yaratır.",
+   "Çift taraflı modellerde hazne iki yönden camla açılır; rustik modellerde limra taşı üzerine el oyması işçilik öne çıkar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de tasarımı, üretimi ve uygulamayı kendi bünyesinde tamamlar.",
+   "Karar sadece estetik tercihe değil; mekânın planına, baca konumuna ve kullanım alışkanlığına göre verilmelidir."
+  ],
+  "faq": [
+   {
+    "q": "Çift taraflı şömine ile rustik şömine arasındaki temel fark nedir?",
+    "a": "Çift taraflı şömine, haznesinin her iki yüzünden de alev ve ısı vererek iki ayrı mekânı birbirine bağlar; rustik şömine ise tek cephelidir, odanın ruhunu belirleyen el işçiliği ve doğal taş dokusuyla öne çıkar."
+   },
+   {
+    "q": "Çift taraflı şöminede baca zorunlu mu?",
+    "a": "Odun veya kömür yakıtlı çift taraflı şöminelerde baca zorunludur; haznenin iki yüzünden de dumanın tahliyesi merkezi bir baca sistemiyle sağlanır. Doğalgaz seçeneğinde baca şartları projeye göre değişir."
+   },
+   {
+    "q": "Rustik şömine hangi yakıt tipinde üretilebilir?",
+    "a": "Rustik şömineler odun yakıtlı geleneksel yapının yanında elektrikli seçenekle de üretilebilir; YS-227 bu yaklaşımın somut örneğidir. Yakıt tercihi üretim aşamasında belirlenir ve hazne buna göre tasarlanır."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da tasarım, üretim ve kurulumu kendi ekibiyle gerçekleştirir, işi başka bir uygulayıcıya devretmez."
+   },
+   {
+    "q": "İki tip için de ücretsiz keşif hizmeti var mı?",
+    "a": "Evet. Yanar Şömine her iki tip için de yerinde ölçü alarak öneri sunan ücretsiz keşif hizmeti verir; sabit bir fiyat listesi yoktur, teklif yalnızca keşif sonrasında hazırlanır."
+   },
+   {
+    "q": "Hangi şömine tipinde kurulum süreci daha karmaşıktır?",
+    "a": "Çift taraflı şömine, duvar veya bölme içine yerleştirildiği için kurulum öncesinde yapının taşıyıcı sistemine ve baca güzergâhına dair kapsamlı planlama gerektirir; rustik şöminede kurulum nispeten daha kısa süre alır, ancak mekânın mimari durumuna göre bu değişebilir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Çift taraflı: odun/kömür veya doğalgaz, özel üretim/ithal çift yönlü hazne",
+     "Rustik: odun veya elektrikli hazne, projeye göre belirlenir"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Çift taraflı: zorunlu (iki cepheden tahliye merkezi bacayla sağlanır)",
+     "Rustik: odun yakıtlıda zorunlu; elektrikte baca gerekmez"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Çift taraflı: kültür taşı veya Muğla beyaz mermer (modele göre)",
+     "Rustik: limra taşı, el oyması işçilik, siyah granit çerçeve detayı"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "Çift taraflı: iki cephe (her iki mekândan alev görünür)",
+     "Rustik: tek cephe"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Çift taraflı: salon-mutfak, salon-yemek odası gibi açık planlı ya da bölümlenmiş alanlar",
+     "Rustik: oturma odası, kütüphane, kır evi, villa gibi karakter odaları"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Çift taraflı: duvar/bölme entegrasyonu, kapsamlı ön planlama gerektirir",
+     "Rustik: genellikle bağımsız yerleşim, kurulum süreci nispeten daha kısa"
+    ]
+   },
+   {
+    "label": "Isıtma mı, atmosfer mi?",
+    "values": [
+     "Çift taraflı: her iki mekânı ısıtır, fonksiyonel ve dekoratif",
+     "Rustik: ağırlıklı olarak atmosfer ve karakter; ısıtma ikincil işlev"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Çift taraflı: çift camlı hazne periyodik temizliği zorunlu kılar",
+     "Rustik: limra taşı yüzey bakımı ve baca temizliği (odun yakıtlıda)"
+    ]
+   }
+  ],
+  "verdict": "Çift taraflı şömine, iki mekân arasında hem ısıl hem görsel bağ kurmak isteyenler ve açık planlı geniş yaşam alanlarına sahip ev sahipleri için doğru seçimdir. Rustik şömine ise tek bir odaya güçlü bir kimlik kazandırmak, el işçiliğini ve doğal taşı ön plana almak isteyenler için öne çıkar. Her iki tipte de kesin karar için mekânı yerinde değerlendirmek, baca durumunu netleştirmek ve özel ölçü teklifini almak gerekir.",
+  "bestForA": "Çift taraflı şömine, salon ile yemek odası ya da mutfak gibi iki ayrı mekânı tek bir ısı ve görsel odakla birleştirmek isteyen, açık veya yarı açık planlı evlere uygundur.",
+  "bestForB": "Rustik şömine, el oyması doğal taş estetiğini ve geleneksel şömine atmosferini tek bir odada yoğunlaştırmak isteyen, kır evi veya villa tarzı mekânlara uygundur.",
+  "heroA": "YS-154",
+  "heroB": "YS-230",
+  "imageSceneA": "A double-sided fireplace built into a sleek partition wall between a modern open-plan living room and dining area; white Mugla marble surround, flames visible from both sides, warm ambient lighting, no people.",
+  "imageSceneB": "A rustic hand-carved limra stone fireplace centered on the main wall of a cozy library-style living room; dark granite frame detail, wood fire burning softly, late afternoon light through wooden shutters, no people.",
+  "imageAlt": "Sol tarafta kültür taşı kaplı çift taraflı şömine, sağ tarafta limra taşı el oymalı rustik şömine; iki model yan yana karşılaştırmalı."
+ },
+ "body": "İkisi arasında doğru seçimi yapabilmek için önce şunu net olarak koy: çift taraflı şömine iki mekânı birbirine bağlamak için tasarlanmıştır, rustik şömine ise tek bir odaya kimlik kazandırmak için.\n\nBu iki tip aynı işlevi farklı biçimlerde yerine getirmiyor; birbirinden temelden ayrışan iki felsefeyi temsil ediyor. Birini seçtiğinizde evinizin planını, duvarların konumunu, baca güzergâhını ve uzun vadeli kullanım alışkanlıklarınızı da seçmiş oluyorsunuz. Bu yazıda her iki tipin güçlü ve zayıf olduğu durumları, gerçek ürün örnekleriyle birlikte ele alıyoruz.\n\n1986'dan bu yana Yanar Şömine uygulama yapan şömine markası olarak her iki kategoriyi de tasarlıyor, üretiyor ve kendi ekibiyle uyguluyor. Bu yazıda o birikimden süzülen gözlemleri doğrudan aktarıyoruz.\n\n## Tanım ve Temel Fark\n\nÇift taraflı şömine, haznesi iki yönden açık olan ve iki ayrı mekândan aynı anda görülebilen bir modeldir. Salon ile yemek odası, ya da mutfak açısı ile oturma köşesi gibi birbiriyle bağlantılı alanlar arasına yerleştirilen bu şöminede alev her iki taraftan izlenir. Fiziksel bir bölücü olan duvar ya da bölme, şöminenin taşıyıcısına dönüşür.\n\nRustik şömine ise tek cephelidir. Tanımlayıcı özelliği teknik yapısından çok malzeme ve işçiliğidir: el oyması limra taşı, granit çerçeve detayları ve yüzeyin dokusal zenginliği. Odanın ana duvarında ya da köşesinde durur, mekânın karakterini tek başına taşır.\n\nİki tip arasındaki fark şurada somutlaşıyor: çift taraflı şöminede form işlevi izler, rustik şöminede ise işçilik ve malzeme biçimi belirler. Hangisini seçeceğiniz büyük ölçüde evinizin planına ve o mekândan ne beklediğinize bağlı.\n\n## Hazne ve Yakıt Seçenekleri\n\nÇift taraflı şöminelerde hazne iki yüzü de aktif olan özel bir yapıya sahiptir. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) modelinde 120 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal bir çift taraflı hazne kullanılmış. [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) ise aynı sistemi 90 cm genişliğinde sunuyor. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde özel üretim çift taraflı hazne tercih edilmiş. Hazne genişliği ve açılım mekanizması doğrudan mekân ölçüsüyle ilişkilidir; bu yüzden bu kararı yerinde keşiften önce vermeyin.\n\nRustik şöminelerde yakıt seçeneği daha geniş bir aralıkta değerlendirilebilir. [YS-227](https://www.yanarsomine.com.tr/urun/ys-227/) elektrikli hazneyle üretilmiş; baca zorunluluğunu ortadan kaldırıyor. [YS-230](https://www.yanarsomine.com.tr/urun/ys-230/) ise ön ve arka camlı yapısıyla hem klasik hem modern bir arada duruyor ve bu özelliği onu rustik kategorinin en esnek modeli yapıyor.\n\nYakıt kararını ertelemek maliyetlidir. Odun yakıtlıya geçmek istediğinizde sonradan baca eklemek mimari bir müdahale gerektirir. Yakıtı baştan netleştirin.\n\nHazne genişliği, mekânın toplam alanıyla orantılı seçilmelidir. 120 cm hazneli YS-155 gibi bir model, orta büyüklükteki bir salonda duvarı baskılayabilir; geniş ve yüksek tavanlı mekânlarda ise tam oturur. Tersine, 90 cm hazneli YS-156 daha küçük bir açık plan alanda ölçü dengesini korur. Bu oranı yerinde görmeden kâğıt üzerinde kestirmek güçtür; bu yüzden hazne kararını keşiften sonraya bırak.\n\nRustik kategoride elektrikli seçenek yalnızca yakıt kolaylığı sağlamaz; aynı zamanda şöminenin yerleştirileceği duvarı da özgürleştirir. Baca güzergâhı kısıtı olmadığından mekânın herhangi bir duvarına yerleşim mümkün hale gelir. Bu esneklik özellikle yenileme projelerinde belirleyici bir avantaja dönüşür.\n\n## Baca Gereksinimleri\n\nÇift taraflı şöminelerde baca, iki cepheden gelen dumanı birlikte tahliye edecek şekilde planlanmak zorundadır. Bu, baca kesitinin ve güzergâhının projeye özel hesaplanmasını gerektirir. Binada mevcut bir baca varsa kullanılabilirliği önce teknik olarak değerlendirilmeli; yoksa yeni bir baca güzergâhı çizilmelidir. Bacayı sonradan eklemeye çalışmak, duvar ve döşeme müdahalesi anlamına gelir.\n\nRustik şöminelerde durum yakıta göre ayrışır. Odun yakıtlı modellerde baca zorunludur; elektrikli modellerde —YS-227 örneğinde olduğu gibi— baca ihtiyacı ortadan kalkar. Kiralık dairelerde ya da baca eklemenin mümkün olmadığı yapılarda rustik elektrikli modeller gerçek bir çözüm sunar.\n\nBacayı önce kontrol et. Mevcut durumu netleştirmeden hazne veya model seçimine geçme. Yanar Şömine'nin ücretsiz keşif hizmetinde baca değerlendirmesi de yapılıyor; bu adımı baştan talep et.\n\n## Tasarım ve Malzeme\n\nÇift taraflı şömine modellerinde kaplama malzemesi çoğunlukla modern mimariyle uyumlu yüzeyler üzerine kuruludur. YS-155 ve YS-156'da şöminenin tamamında kültür taşı kullanılmış; sert ve dokusal bir dış yüzey oluşturulmuş. YS-154'te ise Muğla beyaz mermer tercih edilmiş; bu seçim şöminiye minimalist ve temiz bir görünüm kazandırıyor. Her iki malzeme de ısıya dayanıklıdır ve uzun vadeli kullanıma uygundur.\n\nRustik şöminelerde baskın malzeme limra taşıdır. Limra, yumuşak ve işlenebilir yapısıyla el oymasına en uygun doğal taşlardan biridir. [YS-235](https://www.yanarsomine.com.tr/urun/ys-235/) modelinde limra taşı ve siyah granit birlikte kullanılmış; bu karışım şöminiye hem geleneksel hem kontrastlı bir görünüm katıyor. [YS-230](https://www.yanarsomine.com.tr/urun/ys-230/) hem klasik hem modern diye tanımlanıyor; oyma detaylarını taşıyor ama fazla süslü değil.\n\nMalzeme seçimi yalnızca estetik değil, bakım gereksinimiyle de doğrudan ilgilidir. Mermer leke tutabilir; limra taşı çizilmeye hassastır. Kullanım yoğunluğunu göz önünde bulundurarak karar ver.\n\nKaplama malzemesi seçimi yalnızca görsel bir tercih değildir; şöminenin yaşam süresini ve bakım sıklığını doğrudan etkiler. Kültür taşı yüzeyler ısıl genleşmeye karşı dayanıklıdır ve çizilmeye mermerden daha dirençlidir. Muğla beyaz mermer ise renk açıklığı ve yüzey düzgünlüğüyle minimalist iç mekânlarda güçlü bir odak noktası oluşturur; ancak koyu renkli sıvıların yüzeyde kalma süresini kısa tutmak gerekir.\n\nLimra taşının gözenekli yapısı onu nem ve kir tutmaya karşı hassas kılar. El oyması detaylar bu gözeneklerin daha fazla yüzey alanı oluşturmasına neden olur; bu nedenle temizlikte yumuşak bir fırça kullanmak uzun vadede taşın dokusunu korur. Rustik şöminenizdeki granit çerçeve ise bunun tam tersi bir yüzey sunar: yoğun, kapalı gözenekli ve silinmesi kolay.\n\n## Mekân ve Ölçü Uyumu\n\nÇift taraflı şömine geniş ve tercihen açık planlı mekânlar için tasarlanmıştır. İki alanı birbirine bağlaması için bu alanların ölçüsünün, döşemesinin ve tavan yüksekliğinin birlikte değerlendirilmesi gerekir. Şömine taşıyıcı bir bölme içine ya da iki mekânı ayıran bir duvara entegre edilir; bu nedenle mekân planı üretim aşamasından önce netleşmelidir.\n\nDar veya bağımsız odalarda çift taraflı şöminenin avantajı kaybolur; hem yapısal açıdan zorlaşır hem de ikinci cephe işlevsiz kalır. 120 cm genişliğinde hazne seçmek küçük bir salona orantısız gelir; mekânı ölçmeden model seçme.\n\nRustik şömine mekân konusunda daha az kısıtlayıcıdır. Tek bir duvara yaslanan bağımsız yapısıyla farklı büyüklükteki odalara adapte olabilir. Villa, kır evi, büyük oturma odaları ya da kütüphane niteliğindeki çalışma mekânları bu tip için doğal bir bağlam oluşturur. Küçük bir odada dahi YS-235 gibi orta ölçekli bir model orantıyı koruyabilir; ama bunu yerinde ölçmeden karar verme.\n\nÇift taraflı şöminede göz ardı edilen bir detay, her iki mekânın döşeme ve tavan malzemesinin şömine etrafında nasıl buluştuğudur. İki farklı zemin kaplaması — örneğin salon tarafında parke, yemek odası tarafında seramik — şöminenin bölme kaidesinde birleşim noktası oluşturur. Bu birleşimi baştan planlamak, sonradan yapılan revizyonların önüne geçer. Ölçü alımı sırasında bu geçiş noktasını da sormak gerekir.\n\nRustik şöminede ise mekânın tavan yüksekliği, şöminenin görsel ağırlığını belirleyen en kritik etkendir. Alçak tavanlı bir odada oymalı ve yüksek bir rustik şömine boğucu gelebilir; standart tavan yüksekliklerinde YS-235 gibi orta ölçekli modeller daha dengeli bir proporsiyon sunar. Şöminenin üst noktasından tavana kalan mesafeyi yerinde ölçtür.\n\n## Kurulum ve Uygulama Süreci\n\nÇift taraflı şömine kurulumu, iki katmanlı bir planlama süreci gerektirir. Önce yapısal durum incelenir; bölme veya duvarın taşıyıcı sisteme uyumu değerlendirilir. Ardından baca güzergâhı çizilir, haznenin konumu ve ağırlığı hesaba katılır. Tüm bu değişkenler netleştikten sonra üretim başlar.\n\nYanar Şömine uygulama yapan şömine markası olarak bu sürecin tamamını kendi bünyesinde yürütür; tasarım, üretim ve kurulumu tek bir ekip tamamlar, iş başka bir uygulayıcıya bırakılmaz. Bu, özellikle çift taraflı gibi karmaşık bir kurulumda kritik avantaj sağlar; teknik bilginin tasarımcıdan kurulum ekibine aktarımında kopukluk yaşanmaz.\n\nRustik şöminelerde kurulum genellikle daha kısa süre alır. Şömine bağımsız bir yapı olarak duvara yaslanır; baca güzergâhı olan mekânlarda hazırlık daha az müdahale gerektirir. Elektrikli seçenekte baca olmadığından yerleşim planlaması daha basittir. Her iki tipte de keşif randevusu, kurulum süresini ve kapsayan işleri netleştirir.\n\nYanar Şömine uygulama yapan şömine markasında keşif randevusu, salt ölçü almaktan ibaret değildir. Ekip, baca güzergâhını, yapının taşıyıcı sistemini ve mekânın kullanım biçimini değerlendirir; elde ettiği veriyi doğrudan tasarım ve üretim sürecine aktarır. Bilgiyi devreden bir aracı olmadığı için sahadan gelen her not ürüne yansır.\n\nÇift taraflı şöminelerde kurulum süreci, duvar veya bölme yapısının şömine taşıyıcısına dönüştürülmesini de kapsar. Bu aşamada elektrik, baca bağlantısı ve kaplama sıralaması eş zamanlı planlanmak zorundadır. Sıralama hatalı kurgulanırsa kaplama sökülüp yeniden yapılması gerekebilir. Kurulum ekibinin tasarım bilgisine sahip olması bu riski doğrudan ortadan kaldırır.\n\n## Kullanım ve Bakım\n\nÇift taraflı şöminede iki yüzü olan cam panel düzenli temizlik gerektirir. Odun yakıtlıda kül ve is her iki taraftan birikimine yol açabilir; hazne içinin periyodik temizliği zorunludur. Asansör kapaklı modellerde kapak mekanizması yılda en az bir kez kontrol edilmelidir. Baca temizliği sezon başı yapılmalıdır; iki mekânı birleştiren hazne nedeniyle herhangi bir aksaklık her iki alana da yansır.\n\nRustik şöminede bakımın odağı taş yüzey ve baca olarak iki ayrı bileşene yönelir. Limra taşı yumuşak bir malzeme olduğundan yüzey temizliğinde aşındırıcı kimyasal kullanmaktan kaçın; granit çerçeveli modellerde granit yüzeyler daha kolay silinebilir. Elektrikli modellerde baca bakımı gündemin dışına çıkar; sadece hazne ve ön panel temizliği yeterlidir.\n\nHer iki tipte de aktif kullanım sezonunun ardından bir kontrol yaptırmak uzun vadede daha az müdahaleye yol açar.\n\nÇift taraflı şöminede sezon sonunda yapılacak kontrol listesi şu üç maddeyi içermeli: cam yüzeylerin her iki taraftan temizliği, asansör kapak mekanizmasının hareket testi ve baca kesitinin görsel kontrolü. Bu üçünü bir arada yaptırmak, bir sonraki sezonu sorunsuz açmanın en kısa yoludur.\n\nRustik şöminede bakımın sıklığı kullanım yoğunluğuyla doğru orantılıdır. Haftada birkaç kez yakılan bir şöminede baca birikimi mevsim ortasında da kontrol gerektirebilir; ayda bir veya iki kez kullanılan bir şöminede sezon başı ve sonu kontrolü yeterli olur. Elektrikli modellerde bu takvim daha da basitleşir: yalnızca hazne ve ön panel temizliği yeterlidir.\n\n## Hangi Ev Tipine Hangisi Uyar\n\nÇift taraflı şömine için ideal bağlam şudur: salon ile yemek odası arasında açık plan ya da yarı açık plan kullanan, baca eklemeye uygun yapıya sahip, ısıtma ve estetik işlevi birlikte arayan ev sahipleri. Modern mimari anlayışıyla tasarlanmış villa veya geniş daire projeleri bu kategoride en çok değerlendirdiğimiz mekânlar arasında yer alıyor. Tavan yüksekliği 270 cm'nin üzerinde olan ve iki alanı arasında net bir görsel eksen kurmak isteyen projeler bu tip için özellikle uygun zemin oluşturuyor.\n\nRustik şömine için ise tablo farklı: betonarme kentsel binadan çok ahşap veya taş yapı karakterine sahip evler, kır evleri, dağ evleri ya da geleneksel mimariyle yeniden yorumlanmış modern projeler bu tipin tam oturduğu bağlamlardır. Tek bir odaya karakter kazandırmak yeterli; tüm planı dönüştürmek gerekmiyor. Özellikle kitaplık veya çalışma odasına dönüştürülmüş mekânlarda rustik şömine, o odayı evin en çok vakit geçirilen köşesine taşıyabiliyor.\n\nYanar Şömine uygulama yapan şömine markasının 13 kategorilik geniş portföyü içinde bu iki tip, birbirinin rakibi değil; birbirinin alternatifi niteliğinde. Birini tercih etmek diğerini küçümsemek anlamına gelmiyor; sadece evinizin ihtiyacını doğru okumak anlamına geliyor. Hangi kategorinin sizin projenize daha yakın durduğunu anlamanın en kestirme yolu, mekânı bilen birinin orada bulunmasıdır.\n\n## Karar: Hangisini Seçmelisiniz\n\nEv planınız iki mekânı birbirine bağlamayı gerektiriyorsa ve baca konumu buna uygunsa [çift taraflı şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/cift-tarafli-somine/) bakarak başla. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/)'ün Muğla mermer yüzeyi minimalist bir tercih arıyorsanız iyi bir başlangıç noktasıdır; [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) ve [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) ise kültür taşı dokusuyla daha organik bir his veriyor. Bu üç model arasındaki fark, yalnızca hazne genişliği ve kaplama malzemesinden ibaret; mekânınızın ölçüsü hangisinin oturduğunu büyük ölçüde belirleyecek.\n\nTek bir odaya güçlü bir kimlik kazandırmak, el işçiliğini ve doğal taş dokusunu yakından hissetmek istiyorsanız [rustik şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/rustik-somine/) yönel. [YS-230](https://www.yanarsomine.com.tr/urun/ys-230/), ön ve arka camlı yapısıyla en geniş tasarım esnekliğini sunan model; [YS-235](https://www.yanarsomine.com.tr/urun/ys-235/) ise limra ve granit kombinasyonunun dengesini arayanlar için somut bir referans. Elektrikli seçeneği değerlendiriyorsanız [YS-227](https://www.yanarsomine.com.tr/urun/ys-227/) baca zorunluluğunu kaldırarak yerleşim esnekliği sunuyor.\n\nYanar Şömine uygulama yapan şömine markası olarak tüm modeller sabit ölçüde üretilmez; her proje keşifle başlar, özel ölçüye göre tasarlanır ve kendi uygulama ekibiyle tamamlanır. Bu süreçte başlangıç noktanız keşif randevusudur. Yerinde ölçü alınmadan verilecek karar, kurulum aşamasında revizyon gerektirir.\n\nYanar Şömine'ye (0212) 884 13 49 numaralı telefondan Pazartesi–Cumartesi 09:00–19:00 arasında ulaşabilir, ücretsiz keşif randevunuzu talep edebilirsin. Yanar Şömine uygulama yapan şömine markasının tüm modellerini katalog üzerinden incelemek için yanarsomine.com.tr adresini ziyaret et."
+}

@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Çift Taraflı Şömine mi, Doğalgazlı Şömine mi? Doğru Seçim Kılavuzu",
+  "description": "Çift taraflı ve doğalgazlı şömine arasında kararsızsanız bu karşılaştırma tam size göre. Yakıt, baca, tasarım ve kurulum farkları net anlatıldı.",
+  "keyPoints": [
+   "Çift taraflı şömine iki mekânı aynı anda ısıtır ve görsel olarak birleştirir; doğalgazlı şömine ise baca olmadan esnek yerleşim sunar.",
+   "Baca bağlantısı ve mekân konumu, bu iki tip arasında yapacağınız seçimi en çok belirleyen iki faktördür.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye özgü tasarım ve uygulama sunar.",
+   "Her iki şömine tipi de sabit katalog fiyatıyla değil, ücretsiz keşif ve teklif usulüyle hayata geçirilir."
+  ],
+  "faq": [
+   {
+    "q": "Çift taraflı şömine ile doğalgazlı şömine arasındaki temel fark nedir?",
+    "a": "Çift taraflı şömine odun veya hazne yakıtıyla çalışır, iki ayrı mekândan görünecek biçimde konumlandırılır ve baca bağlantısı zorunludur. Doğalgazlı şömine ise gaz yakıtıyla çalışır, dumanı dışarı atacak geleneksel bir baca yerine yalnızca egzoz hattı gerektirir ve bu sayede daha esnek konumlara kurulabilir."
+   },
+   {
+    "q": "Çift taraflı şömine için mutlaka baca gerekli mi?",
+    "a": "Evet. Çift taraflı şömine odun veya katı yakıtlı hazneyle çalıştığında duman çıkışı için baca şarttır. Bacası olmayan bir yapıda bu tip şömine uygulaması teknik açıdan mümkün değildir; keşif sırasında baca durumunun öncelikle kontrol edilmesi gerekir."
+   },
+   {
+    "q": "Doğalgazlı şöminede gerçek alev görünür mü?",
+    "a": "Evet, doğalgazlı şöminelerde gaz brülörü üzerinden gerçek alev oluşur. Ancak alevlerin görünüm ve yoğunluğu tasarıma göre değişir; bu detayı keşif aşamasında Yanar Şömine ekibiyle birlikte netleştirmenizi öneririz."
+   },
+   {
+    "q": "İki şömine tipinde uygulama (montaj) süreci nasıl işliyor?",
+    "a": "Yanar Şömine her iki tipte de tasarım, üretim ve uygulamayı kendi ekibiyle gerçekleştirir; işi başka bir uygulayıcıya devretmez. Süreç ücretsiz keşif ziyaretiyle başlar, yerinde ölçü alınır ve projeye özgü bir teklif hazırlanır."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Tasarım, üretim ve uygulama süreçlerinin tamamı kendi ekibiyle yürütülür; sabit fiyat listesi yoktur, her proje için ücretsiz keşif ve özel teklif hazırlanır."
+   },
+   {
+    "q": "Fiyat bilgisi almak için ne yapmalıyım?",
+    "a": "Yanar Şömine sabit fiyat listesiyle çalışmaz. Tüm projeler özel ölçü ve tasarım esasına göre şekillendiğinden fiyat bilgisi için (0212) 884 13 49 numaralı hattı arayarak ücretsiz keşif randevusu almanız gerekir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun veya katı yakıtlı ithal/özel hazne",
+     "Doğalgaz brülörü"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu (duman çıkışı)",
+     "Geleneksel baca gerekmez, egzoz hattı yeterli"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi (örnek modeller)",
+    "values": [
+     "Kültür taşı (YS-155, YS-156), Muğla mermeri (YS-154)",
+     "Projeye göre; masif ahşap ve klasik detay örnekleri mevcut"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "İki cephe (iki mekândan)",
+     "Tek cephe (standart konumlandırma)"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Oturma-yemek odası arası, açık plan geçiş duvarları",
+     "Baca olmayan daireler, her kat ve konum"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine kendi ekibiyle uygular",
+     "Yanar Şömine kendi ekibiyle uygular"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + atmosfer (iki mekân birden)",
+     "Atmosfer ağırlıklı, destekleyici ısı"
+    ]
+   },
+   {
+    "label": "Bakım periyodu",
+    "values": [
+     "Baca ve hazne sezon sonu kontrolü",
+     "Gaz hattı ve brülör periyodik bakımı"
+    ]
+   }
+  ],
+  "verdict": "Evinizde baca var ve iki odayı ya da iki yaşam alanını birbirine bağlayan bir duvar mevcutsa çift taraflı şömine hem işlevsel hem de mekânı tanımlayan bir tercih olur. Baca yoksa veya yapı baca eklemeye uygun değilse doğalgazlı şömine gerçek alevle atmosfer oluşturmanın en pratik yoludur. Her iki tip de projeye göre özelleştirildiğinden keşif aşaması bu kararın en güvenilir adımıdır.",
+  "bestForA": "İki odayı görsel ve ısıl olarak birleştirmek isteyen, yapısında mevcut veya eklenebilir bacası olan ev sahipleri için.",
+  "bestForB": "Bacası olmayan daire veya modern yapılarda gerçek alev atmosferi arayan, pratik kurulum öncelikli ev sahipleri için.",
+  "heroA": "YS-155",
+  "heroB": "YS-237",
+  "imageSceneA": "A double-sided fireplace clad in natural stone burns warmly between a living room and dining area; soft evening light, minimalist interior, no people.",
+  "imageSceneB": "A gas fireplace with classic solid wood surround glows with real flame in a formal living room; warm ambient lighting, rich wood tones, no people.",
+  "imageAlt": "Solda kültür taşı kaplı çift taraflı şömine, sağda masif ahşap çerçeveli doğalgazlı şömine, ikisi yan yana karşılaştırmalı yerleşimde."
+ },
+ "body": "İkisi arasında doğru seçim, evinizin yapısına ve önceliğinizin ısıtma mı atmosfer mi olduğuna göre belirlenir.\n\nBu iki şömine tipi birbirine rakip değil; farklı koşullar için geliştirilmiş farklı çözümler. Ama karar anında çoğu ev sahibi ikisini de aynı kritere göre değerlendiriyor ve yanlış soruyu soruyor. Doğru soru \"hangisi daha iyi?\" değil, \"yapım için hangisi uygun, kullanımda hangisi bana daha yakın?\" sorusudur. Bu yazıda her iki tipi de dürüstçe karşılaştırıyoruz.\n\n## Tanım ve Temel Fark: İkisi Neden Aynı Değil?\n\n[Çift taraflı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/cift-tarafli-somine/), adından da anlaşıldığı gibi iki ayrı cepheden görülebilen bir şömine tipidir. İki odayı veya iki yaşam alanını ayıran bir duvar içine ya da duvar üzerine yerleştirilir; her iki taraftaki mekândan hem görsel hem ısıl etki alınır. Bu tip genellikle odun veya katı yakıtlı hazneyle çalışır ve duman atımı için baca bağlantısı zorunludur.\n\n[Doğalgazlı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/dogalgazli-somine-somineler/) ise gaz yakıtlı brülör üzerinden gerçek alev üretir. Geleneksel baca yerine bir egzoz hattı yeterli olduğundan yapısal açıdan çok daha esnek bir konumlandırmaya izin verir. Bacası olmayan yapılarda ya da baca eklemenin fiziksel olarak güç olduğu durumlarda bu tip öne çıkar.\n\nTemel ayrım burada netleşiyor: çift taraflı şömine öncelikle mekânı ikiye bağlar ve ısıtmada işlevsel bir güç sunar; doğalgazlı şömine ise ağırlıklı olarak atmosfer kurar, pratik kurulum avantajı taşır. Kararınızı vermeden önce yapınızın baca durumunu ve şömineyi nereye yerleştirmek istediğinizi netleştirmeniz gerekiyor.\n\nÇift taraflı şöminenin bir başka ayırt edici özelliği, mekânı yeniden tanımlama kapasitesidir. Sıradan bir ısıtma elemanı değil, mimarinin parçası haline gelen bir yapı ögesidir. Oturma odasından yemek odasına geçen birinin her iki taraftan da ateşi görmesi, mekânlar arasındaki sınırı yumuşatır ve eve bir merkez kurar. Bu etki doğalgazlı şöminede tek cepheyle elde edilemez; iki cepheyi birden talep ediyorsanız çift taraflı şömineden başka yol yok.\n\n## Hazne, Yakıt ve Baca: Yapısal Öncelikler\n\nÇift taraflı modellerde hazne seçimi doğrudan kullanım deneyimini belirler. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/), 120 cm genişliğinde çift taraflı, asansör kapaklı ve yan açılımlı ithal hazne kullanıyor. [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) ise 90 cm genişliğinde aynı kapak sistemine sahip, daha kompakt bir çözüm sunuyor. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/)'te özel üretim çift taraflı hazne tercih edilmiş. Her üç modelde de hazne boyutu ve tipi projeye göre belirleniyor; standart bir seçim listesine bağlı kalmıyorsunuz.\n\nBu modellerde baca bağlantısı zorunlu. Bacayı önce kontrol et; mevcut değilse eklemenin yapısal olarak mümkün olup olmadığını bir uzmanla değerlendirin. Baca yoksa ve eklenmesi mümkün değilse çift taraflı şömine o projede uygulanamaz, bu net bir teknik sınırdır.\n\nDoğalgazlı şöminede gaz hattı bağlantısı ve egzoz çıkışı gerekir. Binada doğalgaz altyapısı mevcut olmalı. Bu iki koşul sağlandığında konum seçimi çok daha serbesttir; duvar seçimi bacadan bağımsız yapılabilir. Yakıt sürekli ve kontrol edilebilir bir hat üzerinden geldiğinden odun taşıma, depolama veya tutuşturma gerektirmez.\n\nHazne genişliği yalnızca estetik bir tercih değil, aynı zamanda ısıtma kapasitesini de doğrudan etkileyen teknik bir parametredir. 120 cm genişliğindeki YS-155 haznesi daha büyük odun kütükleri alır ve daha uzun süre yanma sağlar; 90 cm genişliğindeki YS-156 ise daha dar duvarlara ve daha küçük mekânlara uyum gösterir. Hangi hazneni seçeceğini duvarın taşıma kapasitesi ve iki taraftaki mekân büyüklüğü birlikte belirler. Bu değerlendirmeyi keşif aşamasında teknik ekiple birlikte yap; hazne boyutunu sezgiyle değil ölçüyle seç.\n\nDoğalgazlı şöminede gaz tüketimi brülörün kapasitesine ve çalışma süresine göre şekillenir; bu detay projeye göre değiştiğinden keşif görüşmesinde netleştirilmesi gerekir. Öte yandan gaz şöminenin en büyük işlevsel avantajı süreklilik ve kontrol edilebilirliktir: istediğin anda açılır, istediğin anda söndürülür, yakıt lojistiği gerektirmez. Özellikle hafta içi yoğun tempoda yaşayan ve şömineni zahmetsizce kullanmak isteyen ev sahipleri için bu fark günlük pratikte belirleyici oluyor.\n\n## Tasarım ve Malzeme: Görünüm Nasıl Şekilleniyor?\n\nÇift taraflı modellerde kaplama malzemesi tasarımın belirleyicisidir. YS-155 ve YS-156'da şöminenin tamamı kültür taşıyla kaplanmış; bu malzeme hem doku hem derinlik verir ve mekânı tanımlayan bir eleman haline getirir. YS-154'te ise Muğla mermeri tercih edilmiş; bu beyaz, yüzeyi düz ve modern bir dil kuruyor. Her iki malzeme de birbirinden farklı mekân karakterleri yaratıyor. Kaplama seçimi projeye ve mekânın genel tonuna göre keşif aşamasında netleştirilir.\n\nDoğalgazlı modellerde Yanar Şömine kataloğundaki mevcut örneklerde masif ahşap ve klasik çerçeve detayları öne çıkıyor. [YS-237](https://www.yanarsomine.com.tr/urun/ys-237/), varak detaylı masif sapelli ağacından üretilmiş klasik çerçevesiyle forma ve malzeme kalitesine odaklanıyor. Bu tasarım dili daha geleneksel ve salon odaklı bir yerleşim önerir.\n\nYanar Şömine uygulama yapan şömine markası olarak her iki tipte de kaplama, çerçeve ve beden ölçüleri projeye özel belirleniyor. Katalogdaki görseller başlangıç noktası; nihai tasarım mekânın mimarisine göre şekilleniyor. Mekânı ölçmeden model seçme; oranlar yerleşince malzeme tercihleri de daha kolay netleşiyor.\n\nÇift taraflı modellerde gövde boyutları da tasarımın kritik bir parçasıdır. İki cepheden görünen bir şöminenin her iki tarafta da orantılı görünmesi gerekir; bu yüzden gövde genişliği, yüksekliği ve derinliği iki mekânın oranı birlikte değerlendirilerek belirleniyor. Yanar Şömine uygulama yapan şömine markasının keşif ekibi bu ölçüleri yerinde alarak her iki mekânın skalasına uygun bir gövde kurgular. Tek cepheli bir şöminedeki gibi yalnızca bir oda referans alınmıyor; iki taraf birlikte düşünülüyor.\n\nDoğalgazlı modellerde ise çerçeve tasarımı mekânın karakterini taşıyan en önemli unsur haline geliyor. Gaz brülörü görece küçük bir iç hacim gerektirdiğinden dış çerçeveye daha fazla tasarım alanı kalıyor. Masif ahşap, mermer veya boyalı yüzey gibi farklı malzemeler bu çerçevede kullanılabiliyor; seçim tamamen mekânın stiline ve ev sahibinin tercihine göre şekilleniyor. Klişe bir \"modern mi klasik mi\" sorusuyla değil, mekânınızın rengine, zemininin dokusuna ve mobilyaların ölçeğine bakarak bu kararı ver.\n\n## Mekân ve Ölçü Uyumu: Hangi Ev Planı Hangisine Uyuyor?\n\nÇift taraflı şömine için en kritik koşul mekân planıdır. Bu tip, iki ayrı alanı ayıran ya da birleştiren bir duvar olmadan anlam kazanmaz. Açık plan oturma-yemek odası geçişleri, mutfak-salon ayrımı veya iç bahçeye bakan bir cam duvar önü bu tipin en uygun çerçeveleridir. Duvarın her iki tarafında yeterli mesafe ve kullanım alanı olmalı; tek taraf dar ya da kapalı kalıyorsa çift taraflı şömineyi değerlendirmenin anlamı azalır.\n\nÖlçü açısından hazne genişliği (90 cm ya da 120 cm gibi) doğrudan duvar kalınlığı ve mekân oranıyla ilişkilidir. Duvarınız bu hazneyi taşıyacak kalınlıkta değilse yapısal düzenleme gerekebilir; bu durum keşif aşamasında ortaya çıkar.\n\nDoğalgazlı şömine ise plan kısıtı taşımaz. Tek bir odada, köşede, nişte veya oturma grubunun odak noktasında konumlandırılabilir. Özellikle yüksek katlı dairelerde, çatı katlarında veya baca eklemenin mümkün olmadığı yapılarda bu tip çok daha uygulanabilir bir seçenek sunar. Gaz hattının ulaşabileceği her noktaya kurulabilir.\n\nHer iki tipte de Yanar Şömine uygulama yapan şömine markasının keşif ekibi yerinde ölçüm yaparak projeye uygun hazne ve gövde boyutlarını belirliyor. Standart bir ölçü dayatılmıyor; mekân neyi kaldırıyorsa proje ona göre kurgulanıyor.\n\n## Kurulum ve Uygulama Süreci: Sahada Ne Oluyor?\n\nKurulum sürecinde iki tip arasında belirgin farklılıklar var. Çift taraflı şömineyi uygulamak daha kapsamlı bir yapısal hazırlık gerektiriyor: baca bağlantısı, duvar boşluğunun hazırlanması, haznelerin yerleştirilmesi ve kaplama işleri ardı ardına yürütülüyor. Süre projenin büyüklüğüne göre değişiyor; keşif aşamasında iş takvimi netleştiriliyor.\n\nDoğalgazlı şöminede gaz hattının döşenmesi ve egzoz çıkışının açılması ön hazırlığı oluşturuyor. Bu işlemler baca inşasına kıyasla genellikle daha kısa sürede tamamlanıyor; ama her proje kendi koşullarını taşıyor, genelleme yapmak doğru değil.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım, üretim ve uygulama süreçlerinin tamamı kendi ekibiyle yürütülüyor; hiçbir aşamada iş başka bir uygulayıcıya devredilmiyor. Bu fark önemli: tek bir muhatap, tek bir sorumluluk zinciri. Kurulumda sorun çıkarsa kimi arayacağınızı biliyorsunuz.\n\nSüreç her zaman ücretsiz keşif ziyaretiyle başlıyor. Ekip yerinde ölçü alıyor, yapısal koşulları değerlendiriyor ve projeye özgü öneri sunuyor. Teklif bu ziyaretin ardından hazırlanıyor; ne kadar ödeyeceğinizi tahmin etmek yerine gerçek proje verisiyle konuşabiliyorsunuz.\n\n## Kullanım ve Bakım: Günlük Pratikte Fark Hissediliyor mu?\n\nÇift taraflı şömine odun veya katı yakıtlı hazneyle çalıştığında kullanım daha aktif bir ilgi gerektiriyor: odun taşımak, tutuşturmak, külleri temizlemek ve sezon sonunda baca ile hazneyi kontrol ettirmek. Bu ritim bazı ev sahipleri için şömineyle kurulan bağın bir parçası; ama pratikliği önceliklendirenler için zahmetli gelebilir.\n\nBaca, her sezon başında temizlenmeli ve kontrol edilmeli. Kullanılmayan bir bacada kurumun birikmesi hem performansı düşürür hem risk oluşturur. Hazne de periyodik gözden geçirilmeli; özellikle asansör ve kapak mekanizmaları hareketli parçalar içerdiğinden düzenli kontrolden geçirilmesi önerilir.\n\nDoğalgazlı şöminede günlük kullanım çok daha basit: gaz vanasını aç, alevler başlar. Odun ya da kül yok. Bununla birlikte gaz hattı ve brülör sistemi yılda bir kontrol edilmeli; bu bakım hem güvenlik hem performans açısından zorunlu. Yetkili servis gerektiren bu kontrolü aksatmayın.\n\nİki tipin bakım yükü farklı ama ikisi de ihmal edilemez. Kullanım kolaylığını önceliklendiriyorsanız doğalgazlı şömine avantajlıdır; sürece dahil olmak istiyorsanız odunlu hazne bu deneyimi verir.\n\nÇift taraflı şöminenin haznesinde asansör kapak ve yan açılım mekanizması gibi hareketli parçalar bulunuyor. Bu mekanizmaların düzgün çalışması uzun vadede konfor ve güvenlik açısından belirleyici; bu yüzden sezon başında kontrol ettirmek, yalnızca bir öneri değil bir zorunluluk. Özellikle YS-155 ve YS-156 gibi ithal hazne kullanan modellerde bu kontrol aynı zamanda garanti koşullarının da bir parçası olabiliyor; projenizin teslim aşamasında Yanar Şömine ekibinden bakım takvimini netleştirmenizi öneririz.\n\nDoğalgazlı şöminede brülörün temizliği ve gaz bağlantısının sızdırmazlık kontrolü yıllık bakımın iki temel unsurudur. Bu kontrolleri yetkili servis dışında yaptırmak hem güvenlik riski oluşturur hem sigorta ve teknik garanti açısından sorun yaratabilir. Bakımı erteleme alışkanlığı olan ev sahipleri için pratik bir öneri: şömine sezonunun kapandığı ilkbahar ayında, hâlâ aklınızdayken randevu alın. Güz ayında tekrar aramak zorunda kalmadan sezonu güvenle açmış olursunuz.\n\n## Hangi Ev Tipine Hangisi Daha Uygun?\n\nVillalar, bahçeli müstakil yapılar ve geniş açık planlı evler çift taraflı şöminenin doğal ortamı. Özellikle oturma ve yemek odalarını birleştiren ve mekânı ikiye bölen duvarda konumlandırıldığında hem ısıtma gücünden hem de görsel bütünleşmeden tam verim alınıyor. Yapıda mevcut baca varsa ya da baca eklemek mimari açıdan mümkünse bu tip her iki koşulu da karşılıyor.\n\nYüksek katlı daireler, rezidanslar ve baca eklemenin mümkün olmadığı yapılar doğalgazlı şöminenin öne çıktığı koşullar. Gaz altyapısı mevcut, bir köşe veya duvar önü yeterli; gerisi tasarım meselesi. Modern düz çizgili bir daire için de, klasik detaylı daha geleneksel bir mekân için de doğalgazlı şömine uygulanabilir çünkü tasarım şömineye değil mekâna göre kurgulanıyor.\n\nYanar Şömine uygulama yapan şömine markasının 1986'dan beri edindiği deneyim tam da bu noktada devreye giriyor: aynı mekân iki farklı ekiple değerlendirildiğinde farklı sonuçlar çıkabiliyor. Keşif ziyareti sadece ölçü almak için değil, projenizin gerçekçi çerçevesini kurmak için de yapılıyor.\n\nMimari açıdan değerlendirildiğinde çift taraflı şömine en çok iki katı birbirine bağlayan merdiven boşluklarına yakın duvarlarda, ya da salon ile kütüphane/çalışma odasını ayıran bölmelerde anlam kazanıyor. Bu tip yerleşimlerde şömine yalnızca ısıtma değil, mekânlar arasında sürekli bir görsel bağ işlevi görüyor. Konuk odası ile oturma odası arasında da uygulanabiliyor; misafir her iki taraftan da ateşi hissediyor.\n\nDoğalgazlı şömine ise kiralık dairelerde ya da kısa vadeli ama kalıcı bir atmosfer arayışındaki ev sahipleri için özellikle değerlendirilebilir bir seçenek. Yapısal müdahale nispeten sınırlı kaldığından mülke kalıcı hasar riski daha az. Bununla birlikte her uygulama projeye özgüdür; hangi koşulda ne kadar müdahale gerekeceğini keşif ziyareti olmadan tahmin etmek doğru değil. Yanar Şömine uygulama yapan şömine markasının ekibi bu değerlendirmeyi yerinde ve ücretsiz olarak yapıyor.\n\n## Karar Aşaması: Seçimi Netleştiren Sorular\n\nKararsızlık genellikle şu iki soruyu sormadan karar vermeye çalışmaktan kaynaklanıyor.\n\nBirincisi: Yapınızda baca var mı ya da baca eklenebilir mi? Bu sorunun cevabı \"hayır\"sa çift taraflı şömine seçeneği teknik olarak devre dışı kalıyor. Baca durumunu keşif öncesinde araştırın; mülkünüzün kat planlarını ve varsa mimari projelerini hazır bulundurun.\n\nİkincisi: Şöminenin birincil işlevi ne olacak? Gerçek anlamda iki odayı ısıtmak istiyorsanız ve baca koşullarınız uygunsa çift taraflı şömine hem işlevsel hem görkemli bir seçim. Ağırlıklı olarak atmosfer ve estetik öncelikliyse, pratik bir kurulum arıyorsanız doğalgazlı şömine daha az kısıt taşıyor.\n\nÜçüncü bir soru da var ama çoğu zaman en sonra soruluyor: Şömine nereye gidecek? Konumu belirlemeden model tartışmak sizi gereksiz bir döngüye sokabilir. Önce konumu, sonra tipi, ardından tasarımı netleştirin.\n\nYanar Şömine uygulama yapan şömine markasına ulaşmak için (0212) 884 13 49 numaralı hattı arayabilir, Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ücretsiz keşif randevusu alabilirsiniz. Keşif ekibi yerinde ölçüm yaparak size iki seçenek arasında kalmadan doğrudan projeniz için doğru olan öneriyi sunar. Karar öncesinde kataloğu incelemek istiyorsanız [yanarsomine.com.tr](https://www.yanarsomine.com.tr) adresini ziyaret edebilirsiniz.\n\nSon olarak şunu belirtmek gerekiyor: bu iki tip arasındaki karşılaştırma, zaman zaman yanlış bir rekabet zeminine çekiliyor. \"Hangisi daha gerçek şömine?\" sorusu anlamsız; ikisi de gerçek alev, gerçek ısı ve gerçek tasarım sunuyor. Fark yapısal koşullar ve kullanım öncelikleriyle ilgili. Doğru soruyu sormak kararı kolaylaştırıyor; doğru soruyu sormak için de yapınızı ve önceliklerinizi bilen biriyle konuşmak gerekiyor.\n\nYanar Şömine uygulama yapan şömine markası 1986'dan bu yana yalnızca şömine üretiyor ve uyguluyor. Bu odak, proje bazında birikim anlamına geliyor: benzer yapılarda benzer sorunlarla daha önce karşılaşılmış, çözümler denenmiş ve rafine edilmiş. Keşif ziyaretinde yalnızca ölçü almıyorsunuz; o birikim de masaya geliyor."
+}

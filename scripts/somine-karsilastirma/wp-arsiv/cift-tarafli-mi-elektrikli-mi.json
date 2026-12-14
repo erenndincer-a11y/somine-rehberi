@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Çift Taraflı Şömine mi Elektrikli Şömine mi? Hangisi Size Uygun?",
+  "description": "Çift taraflı ile elektrikli şömine arasında kararsızsanız bu karşılaştırma tam size göre. Baca, mekân, tasarım ve kurulum ekseninde net karar rehberi.",
+  "keyPoints": [
+   "Çift taraflı şömine iki mekânı aynı anda ısıtır ve görsel olarak birleştirir; elektrikli şömine ise baca olmadan her odaya kurulabilen atmosfer odaklı bir çözümdür.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de standart bir model sunmaz; projeniz için yerinde ölçü alınır ve size özel tasarım üretilir.",
+   "Hangi tipi seçerseniz seçin, keşif aşamasını atlamak hem bütçe hem teknik açıdan en sık yapılan hatadır.",
+   "Çift taraflı seçenekte baca ve hazne kapasitesi belirleyicidir; elektrikli seçenekte ise mekânın elektrik altyapısı ve estetik öncelik öne çıkar."
+  ],
+  "faq": [
+   {
+    "q": "Çift taraflı şömine ile elektrikli şömine arasındaki temel fark nedir?",
+    "a": "Çift taraflı şömine gerçek ateşle yanar, baca gerektirir ve iki ayrı mekândan aynı anda izlenebilir; hem ısıtma hem atmosfer işlevi görür. Elektrikli şömine ise baca ve yakıt gerektirmeden çalışır, esas olarak atmosfer ve estetik sunar, her odaya ve her binaya uygulanabilir."
+   },
+   {
+    "q": "Çift taraflı şömine için mutlaka baca mı gerekir?",
+    "a": "Evet. Çift taraflı şömine odun veya doğalgaz bazlı bir hazneyle çalıştığında yanma gazlarının dışarı atılması için baca zorunludur. Mevcut baca durumunu ve baca çekişini keşif aşamasında kontrol ettirmeden model seçimine geçmemenizi tavsiye ederiz."
+   },
+   {
+    "q": "Elektrikli şömine gerçekten ısıtır mı?",
+    "a": "Elektrikli şömine öncelikle görsel bir atmosfer aracıdır; ana ısıtma kaynağı olarak planlamak doğru bir yaklaşım değildir. Bununla birlikte bazı modeller sınırlı düzeyde sıcaklık da verebilir; ancak bu kapasite, projeye ve seçilen hazneye göre değişir."
+   },
+   {
+    "q": "Her ikisi için de özel ölçü tasarım mı yaptırılıyor?",
+    "a": "Evet. Yanar Şömine uygulama yapan şömine markası olarak çalışır; hem çift taraflı hem elektrikli kategorisinde standart, raftan satış ürün yoktur. Her proje için yerinde keşif yapılır, mekânın ölçüsü ve kullanım talebi doğrultusunda tasarım ve üretim gerçekleştirilir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır. 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte; modern, klasik, çift taraflı, elektrikli, doğalgazlı ve daha pek çok kategoriyi kapsayan 13 ürün grubuyla tasarım, üretim ve uygulama hizmetini kendi ekibiyle sunmaktadır. Sabit fiyat listesi yoktur; her proje keşif ve teklif usulüyle yürütülür."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Yanar Şömine'nin ücretsiz keşif hizmetinden yararlanmak için (0212) 884 13 49 numaralı telefonu Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayabilirsiniz. Ekip, yerinde ölçü alarak size en uygun hazne, malzeme ve baca çözümünü birlikte değerlendirir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun ya da doğalgaz hazneli (projeye göre)",
+     "Elektrik; yakıtsız, bacasız"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu",
+     "Gerekmiyor"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi (örnek modeller)",
+    "values": [
+     "Kültür taşı, Muğla mermer, traverten, doğal taş",
+     "Limra taşı, mermer, doğal taş, pres tuğla"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "İki cephe (çift taraflı görünüm)",
+     "Bir veya köşe/yan açılımlı seçenekler"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Bacası olan veya baca yapılabilecek yapılar",
+     "Baca yapılamayan her mekan; apartman, kış bahçesi, ofis"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine ekibi tarafından yerinde yapılır",
+     "Yanar Şömine ekibi tarafından yerinde yapılır"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Yıllık baca temizliği ve hazne kontrolü gerekir",
+     "Mekanik bakım minimumdur; hazne üretici takvimine göre"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + atmosfer",
+     "Atmosfer; ısıtma ikincil"
+    ]
+   }
+  ],
+  "verdict": "Bacası olan veya baca yapılabilecek bir eviniz varsa ve iki mekânı hem ısıtmak hem görsel olarak birleştirmek istiyorsanız çift taraflı şömine doğru seçimdir. Baca imkânı olmayan bir dairede, kış bahçesinde ya da yalnızca estetik bir odak noktası arıyorsanız elektrikli şömine daha pratik ve doğru bir çözüm sunar. Her iki tipte de keşif aşaması atlanmamalı; mekân ölçüsü ve teknik koşullar belirlendikten sonra model ve malzeme kararı verilmelidir.",
+  "bestForA": "Bacası olan veya baca yapılabilecek, salon-yemek odası ya da oturma-koridor gibi çift cepheli açık planlı mekânlara sahip ev sahipleri için.",
+  "bestForB": "Baca yapılamayan apartman daireleri, kış bahçeleri ve ofisler gibi alanlarda atmosfer odaklı bir şömine isteyenler için.",
+  "heroA": "YS-154",
+  "heroB": "YS-255",
+  "imageSceneA": "A double-sided fireplace built with white Mugla marble glows with real flames in an open-plan living and dining space; warm evening light, minimalist furniture, no people.",
+  "imageSceneB": "A rustic corner electric fireplace clad in travertine and natural stone illuminates a cozy winter garden room; soft ambient light, wooden accents, no people.",
+  "imageAlt": "Sol tarafta çift taraflı mermer kaplı bir şömine, sağ tarafta traverten ve doğal taşlı köşe elektrikli şömine, yan yana karşılaştırma görseli."
+ },
+ "body": "İkisinden hangisinin doğru olduğu, evinizin baca durumuna ve mekândan ne beklediğinize göre neredeyse kendiliğinden netleşir.\n\nAma çoğu ev sahibi o soruyu sormadan model aramaya başlar. Önce neye ihtiyaç duyduğunuzu anlayın; model kararı bunun ardından gelir. Bu yazı, iki tip arasındaki gerçek farkları teknik ve tasarım ekseninde ortaya koyuyor ve sizi doğru soruya yönlendiriyor.\n\n## Tanım ve Temel Fark: İki Tip Aynı Şey Değil\n\nÇift taraflı şömine, tam adından anlaşılacağı gibi iki ayrı mekândan izlenebilen, gerçek ateşle çalışan bir şöminedir. Hazne iki yöne açıktır; hem salon hem koridor, hem mutfak hem yemek odası ya da iç mekânla dış teras gibi iki farklı alanı aynı anda buluşturur. Bu yapı sayesinde mekânlar arasında hem görsel bir sınır hem de paylaşılan bir odak noktası oluşur.\n\nElektrikli şömine ise yakıt ve baca olmadan çalışır. Alevin görüntüsü simülasyonla ya da gerçek alevle (etanol bazlı sistemlerde) üretilir; elektrik bağlantısı yeterlidir. Birincil işlevi ısıtmak değil, mekâna atmosfer katmaktır. Teknik kısıtı en az olan şömine tipidir: baca yapılamayan her binaya, her kata kurulabilir.\n\nİkisini karıştırmayın. Çift taraflı şömineden yalnızca estetik bekliyorsanız aşırı mühendislik yapıyorsunuz demektir. Elektrikli şömineden ana ısıtma çözümü bekliyorsanız hayal kırıklığına uğrarsınız. Önce işlev, sonra tip.\n\nÇift taraflı şömine aynı zamanda mekânlar arası doğal bir bölücü işlevi de görür. Duvar yerine geçen bu yapı, iki odayı fiziksel olarak ayırırken görsel sürekliliği korur. Özellikle açık planlı yeni yapılarda iç mimar açısından son derece işlevsel bir araçtır; hem hacmi yönetir hem odak noktası kurar. Elektrikli şöminede bu mekânsal bölme işlevi yoktur; şömine bir köşeye ya da duvara yerleştirilir, mekânı bölmez, yalnızca bir noktaya çeker.\n\n## Hazne, Yakıt ve Baca: Teknik Gerçekler\n\nÇift taraflı şömineyi diğer tiplerden ayıran en kritik teknik unsur haznedir. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) modelinde 120 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal bir hazne kullanılmıştır. [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) ise 90 cm genişliğinde aynı tip hazneye sahiptir. Haznenin her iki tarafa açılması, doğru baca tasarımını ve yeterli baca çekişini zorunlu kılar. Bacayı önce kontrol et; mevcut baca varsa kapasitesini, yoksa yapılıp yapılamayacağını keşif aşamasında netleştir.\n\nElektrikli şöminede bu hesaplama yoktur. Baca gerektirmez, yakıt depolamaz, bacasız yapılarda kolayca uygulanabilir. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) gibi ithal hazneli modellerde hazne seçimi estetik ve ışık performansı açısından belirleyicidir; teknik kısıt baca değil, elektrik bağlantısı ve kurulum alanıdır.\n\nÖzetle: Çift taraflı seçiyorsanız baca meselesini çözmeden ilerlemek hem maliyet hem zaman kaybıdır. Elektrikli seçiyorsanız baca sorununuz yok, ama mekânın altyapısı yine de değerlendirilmelidir.\n\nÇift taraflı şömineye ait hazne seçimi yalnızca boyutla ilgili değildir; haznein açılım biçimi de belirleyicidir. YS-155 ve YS-156 modellerinde asansör kapaklı ve yan açılımlı ithal hazne kullanılmıştır. Asansör kapak mekanizması, her iki taraftan güvenli erişim sağlarken yanma sırasında kıvılcım saçılmasını engeller. Yan açılım ise farklı yerleşim açılarında daha temiz bir görünüm sunar. Bu iki özelliğin birlikte çalışması, çift taraflı haznelere özgü bir konfor sağlar; tek cepheli haznelerde bu kombinasyon standart değildir.\n\nElektrikli şömine modellerinde hazne seçimi görsel performans ekseninde değerlendirilir. Alevin derinliği, ışık rengi ve yansıma kalitesi mekânın genel aydınlatma tonuyla uyumlu olmalıdır. Keşif aşamasında bu detayları belirtin; hazne önerisi buna göre şekillendirilir.\n\n## Tasarım ve Malzeme: Görsel Kimlik Nasıl Şekilleniyor\n\nHer iki tip de malzeme çeşitliliği açısından geniş bir alan sunar; ancak uygulamanın biçimi farklıdır.\n\n[YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde tüm şömine kaplaması beyaz Muğla mermerle gerçekleştirilmiştir; hem kaplama hem özel üretim çift taraflı hazneyle bütüncül bir tasarım elde edilmiştir. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) ve [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) ise kültür taşı kaplamayı tercih eder; daha organik ve doğal bir doku sunar. Çift taraflı şömineyi kaplayan malzeme, iki mekânda eş zamanlı olarak görüldüğünden her iki odanın stilini de etkiler. Bu nedenle malzeme seçimi iki alanın birlikte değerlendirilmesini gerektirir.\n\nElektrikli şömine tasarımında ise malzeme yelpazesi benzer biçimde geniştir. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) traverten, mermer, doğal taş ve pres tuğla kombinasyonuyla rustik bir karakter kurar; ahşap küpeşte ve iki yanlı oturak gibi unsurlar şömine çevresine yaşam alanı işlevi katar. [YS-259](https://www.yanarsomine.com.tr/urun/ys-259/) ise limra taşı ve mermer karışımıyla alt şömine üst barbekü düzenini bir arada sunar; bu hibrit tasarım dış mekân ya da yarı açık alanlarda dikkat çekici bir seçenektir.\n\nMalzeme seçimini mekânınızın mevcut renk ve doku diliyle uyumlu tutun. Zıt malzeme, güçlü bir tasarım ifadesi de olabilir; ancak bu karar yerinde değerlendirilmeyi gerektirir.\n\nYS-258 modelinde farklı bir kurgusal yaklaşım dikkat çeker: dar alanlarda büyük bir görsel etki yaratmak üzere geliştirilmiş bu model, kış bahçesi gibi sınırlı metrekarelerde bile baskın bir odak noktası oluşturabilir. Malzeme seçiminden bağımsız olarak şöminenin oturduğu alan ve çevresindeki boşluk da tasarımın bir parçasıdır. Şömine etrafında bırakılan oturma mesafesi, raf ya da depolama unsurları gibi detaylar keşif aşamasında birlikte planlanır.\n\nÇift taraflı modellerde kaplama malzemesi iki oda için eş zamanlı tasarım kararı anlamına gelir. Bir odada doğal taş, diğerinde sıva bırakmak tutarsız bir görüntü doğurabilir. İki mekânın renk ve doku dilini birlikte değerlendirerek malzeme seçimine yaklaşmak, uzun vadede daha bütüncül bir iç mimari sonuç verir.\n\n## Mekân ve Ölçü Uyumu: Önce Santimetreyi Konuşun\n\nÇift taraflı şömine hem hacim hem yerleşim açısından daha fazla planlama ister. İki mekân arasındaki duvar kalınlığı, hazneli bölmenin derinliği ve her iki tarafta bırakılması gereken güvenlik mesafeleri mekândan mekâna farklılık gösterir. Mekânı ölçmeden model seçme; çünkü çift taraflı şöminede hazne genişliği ile açıklık oranı görsel denge açısından belirleyicidir. YS-155 ve YS-156 arasındaki 30 cm fark (120'e karşı 90 cm hazne genişliği) bile büyük bir mekân farkına karşılık gelir.\n\nElektrikli şöminede mekân esnekliği daha fazladır. [YS-258](https://www.yanarsomine.com.tr/urun/ys-258/) kış bahçeleri ve dar alanlar için geliştirilmiş bir model olarak tanımlanmıştır; kompakt planlama gerektiren mekânlara uygundur. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) ise köşe yerleşimiyle iki yanda oturma alanı bırakacak biçimde tasarlanmıştır. Her iki modelde de mekân ölçüsü değişkendir; özel ölçü üretim süreci bu esnekliği sağlar.\n\nHangi tipi düşünüyor olursanız olun, keşif randevusu almadan ölçü vermeye çalışmak tutarsız sonuçlar doğurur. Mekânınız yerinde görülmeli; hazne seçimi bu görüşmenin ardından yapılmalıdır.\n\nÇift taraflı şömineyi yerleştirdiğiniz duvarın her iki tarafındaki mobilya düzeni de değişmek zorunda kalabilir. Şöminenin derinliği, her iki odadaki kullanılabilir alanı daraltır. Bu nedenle şömine tasarımına başlamadan önce her iki odanın taşınmaz noktalarını, kapı ve pencere eksenlerini belirleyin. Sahada yapılacak yerinde ölçüm, bu planlamayı çok daha sağlıklı bir zemine oturtur.\n\nYS-259 modeli, alt şömine üst barbekü düzeniyle hem dikey ölçeği hem işlev çeşitliliğini aynı alanda toplar. Bu tür kombine modeller, özellikle yarı açık ya da dış mekân sınırındaki alanlarda ek yapı eklemeden birden fazla işlevi karşılar. Ölçü açısından değerlendirildiğinde yatay genişlik yerine dikey yükseklik kullanımı dar ve uzun mekânlarda avantaj sağlar.\n\n## Kurulum ve Uygulama Süreci: Sahada Ne Olur\n\nİki tip arasında kurulum karmaşıklığı açısından belirgin bir fark vardır.\n\nÇift taraflı şömine, yapı içinde iki tarafa açılan bir hazne ve bunun üstünde düzgün çeken bir baca gerektirir. Bu, duvar içi kanallar, baca bağlantıları ve iki cepheyi kaplayan malzeme uygulamasını kapsar. Süreç, standart bir şömine kurulumuna kıyasla daha fazla yapısal hazırlık ister. Binada daha önce baca varsa süreç kısalır; baca sıfırdan oluşturulacaksa yapıya göre değişen ek çalışmalar gerekir.\n\nElektrikli şöminede yapısal müdahale en aza iner. Baca açılmaz, bacayla ilgili yangın güvenliği hesaplaması yapılmaz. Elektrik bağlantısı ve kaplama uygulaması temel adımlardır.\n\nHer iki tipte de Yanar Şömine uygulama yapan şömine markası olarak tasarım ve üretimin yanında kurulumu da kendi ekibiyle gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu, ölçü-tasarım-üretim-montaj zincirinin tek elden yürütüldüğü anlamına gelir; mekânda neyin nasıl yapıldığını bilen ekip, kurulumda da sahadadır.\n\nÜcretsiz keşif hizmetini kullanmadan kurulum sürecini tahmin etmeye çalışmayın. Sahada görülmeden verilecek her takvim ve iş planı çoğunlukla güncellenmek zorunda kalır.\n\n## Kullanım ve Bakım: Uzun Vadede Ne Beklemelisiniz\n\nÇift taraflı şömine, gerçek yanma esasına dayandığından düzenli bakım gerektirir. Baca, yılda en az bir kez temizlenmelidir; is ve kurum birikmesi hem verim düşürür hem de yangın riskini artırır. Hazne içi kontrol ve contaların periyodik muayenesi de göz ardı edilmemelidir. Bu bakımı atlamak, uzun vadede hem hazne ömrünü hem baca performansını olumsuz etkiler.\n\nElektrikli şöminede bakım yükü belirgin biçimde daha azdır. Baca temizliği yoktur; mekanik aksamın üretici bakım takvimine göre kontrol edilmesi yeterlidir. Günlük kullanımda herhangi bir yakıt depolanması, kül temizliği ya da baca çekişi kontrolü gerekmez. Bu nedenle elektrikli şömine, düşük bakım önceliği olan kullanıcılar için avantajlıdır.\n\nKullanım sıklığınızı da hesaba katın. Şömineni haftada birkaç kez yakacaksan gerçek ateşin verdiği deneyim çift taraflı tipte çok daha güçlüdür. Şömineni daha çok görsel bir unsur olarak kullanacak ve nadiren aktif tutacaksanız elektrikli tip bakım dengesini sizin lehinize kurar.\n\nÇift taraflı şöminede yanma süresi ve odun kalitesi de uzun vadeli bakımı doğrudan etkiler. Yüksek nem içerikli ya da yetersiz kurutulmuş odun, baca içinde yoğunlaşmaya ve is birikimine yol açar. Kuru ve sertağaç türü odun tercih etmek hem yanma kalitesini artırır hem baca ömrünü uzatır. Bu tercih küçük bir alışkanlık gibi görünse de yıllık bakım maliyetini ve sıklığını doğrudan etkiler.\n\nElektrikli şöminede kullanım rahatlığı günlük rutine kolayca entegre olur. Yakıt hazırlamak, kül temizlemek ya da baca çekişini kontrol etmek gerekmez. Ancak haznedeki ışık kaynaklarının ya da elektronik aksamın belirli aralıklarla kontrol ettirilmesi, uzun vadeli performans için yeterlidir. Bu tür teknik kontrol üretici önerileri doğrultusunda planlanmalıdır.\n\n## Hangi Ev Tipine Hangisi Uygun\n\nÇift taraflı şömine, baca imkânı olan ya da baca yapılabilecek bağımsız evler, villalar ve dubleksler için en uygun tiptir. İki mekânı açık planlı bir şekilde birleştiren mimari düzenlerde, özellikle salon ile yemek odası ya da iç mekân ile yarı açık teras arasında geçiş yaratan projelerde güçlü bir tasarım ifadesi sunar.\n\nYanar Şömine uygulama yapan şömine markası olarak bu kategoride [çift taraflı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/cift-tarafli-somine/) seçeneklerini üretirken her projenin yapısal koşullarını ayrı ayrı değerlendirir. Standart bir hazne boyutu dayatmaz; mekânın oranlarına göre tasarım geliştirilir.\n\nElektrikli şömine ise baca yapılamayan apartman daireleri, kış bahçeleri, home ofis alanları ve yazlık mekânlar için çok daha erişilebilir bir çözümdür. Yanar Şömine uygulama yapan şömine markasının [elektrikli şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/elektrikli-somineler/) kategorisindeki modeller, dar alanlara uyum sağlayacak biçimde köşe yerleşimleriyle ya da şömine-barbekü kombinasyonları olarak da tasarlanabilmektedir.\n\nEvinizin tipi kadar yaşam düzeniniz de belirleyicidir. Çocuklu aileler, açık alev konusunda daha temkinli yaklaşabilir; bu durumda elektrikli tip güvenli bir alternatif sunar.\n\nKiracı olarak yaşayan ya da yapı üzerinde kalıcı değişiklik yapamayacak durumdaki kullanıcılar için elektrikli şömine açık ara daha uygulanabilir seçenektir. Baca açılması veya duvar boşaltılması gibi yapısal müdahaleler gerektirmediğinden taşınma ya da tadilat süreçlerinde de esneklik sağlar. Bu kullanıcı profilinde Yanar Şömine uygulama yapan şömine markasının elektrikli kategorisi, mekânın mevcut sınırları içinde kalıcı bir estetik değer üretmenin en pratik yolunu sunar.\n\nBağımsız ev ya da villa sahipleri için ise çift taraflı şömine, yapıya kalıcı değer katan bir unsur olarak değerlendirilebilir. İki mekânı görsel olarak birleştiren bu tip, konutun genel iç mimari kurgusunu güçlendirir. Ev sahibi değişse bile doğru malzeme ve tasarımla inşa edilmiş bir çift taraflı şömine, yapının karakterini uzun yıllar boyunca taşır.\n\n## Karar: Hangisi, Ne Zaman, Neden\n\nŞöminenizden ısıtma işlevi bekliyorsanız ve evinizde baca yapılabilecek alan varsa çift taraflı tip doğal seçimdir. Özellikle iki mekânı birbiriyle bağlayan bir tasarım kurgusu peşindeyseniz bu tip hem işlevsel hem mimari açıdan güçlü bir çözüm sunar. Yanar Şömine uygulama yapan şömine markasında YS-154, YS-155 ve YS-156 bu kategorinin yerinde değerlendirilebilecek somut başlangıç noktalarıdır.\n\nBaca sorununuz varsa, kiracı olarak yaşıyorsanız ya da şöminenizden yalnızca atmosfer ve estetik bir odak noktası bekliyorsanız elektrikli tip hem pratik hem doğru yanıttır. Yanar Şömine uygulama yapan şömine markası olarak bu kategoride de standart bir model yoktur; mekânınıza özel boyut ve malzeme ile üretim yapılır.\n\nHer iki tipte de sürecin başlangıç noktası aynıdır: ücretsiz keşif. Mekânı görmeden verilecek tavsiyeler eksik kalır. Keşif randevusu almak için (0212) 884 13 49 numaralı hattı Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayabilir ya da yanarsomine.com.tr üzerinden katalogları inceleyebilirsiniz.\n\nKararınızı yalnızca görsel referanslara dayandırmayın. Sosyal medyada ya da kataloglarda beğendiğiniz bir model, sizin mekânınızın koşullarında aynı sonucu vermeyebilir. Hazne boyutu, baca konumu, mekân oranları ve malzeme seçiminin kombinasyonu her projede farklı bir denge kurar. Bu dengeyi kuracak olan yerinde keşif sürecidir.\n\nYanar Şömine uygulama yapan şömine markasında ücretsiz keşif hizmetinin amacı tam olarak budur: size önceden net bir yol haritası sunmak. Hangi tipin teknik açıdan uygulanabilir olduğunu, hangi malzemenin mekânınızla uyum sağlayacağını ve üretim sürecinin nasıl işleyeceğini tek bir görüşmeyle netleştirebilirsiniz. (0212) 884 13 49 numaralı hattı Pazartesi–Cumartesi 09:00–19:00 saatleri arasında arayın ya da yanarsomine.com.tr üzerinden katalogları inceleyin."
+}

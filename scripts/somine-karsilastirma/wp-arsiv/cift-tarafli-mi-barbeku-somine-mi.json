@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "Çift Taraflı Şömine mi Barbekü Şömine mi? Doğru Seçim Kılavuzu",
+  "description": "Çift taraflı ve barbekü şömine arasındaki farkları keşfedin: hazne, baca, tasarım, mekân uyumu ve kurulum sürecini karşılaştırın.",
+  "keyPoints": [
+   "Çift taraflı şömine iki mekânı aynı anda ısıtır ve görsel bağlar; barbekü şömine ise aynı yapıda hem ateş atmosferi hem pişirme işlevi sunar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de standart bir model sunmaz; her proje yerinde ölçü alınarak ve keşif yapılarak başlar.",
+   "Çift taraflı şömine için iki odayı birbirine bağlayan bir duvar ve bu duvara uygun baca hattı şarttır; bu koşul yoksa alternatif düşünmek gerekir.",
+   "Barbekü şömine dar mekânlarda bile hem şömine hem ızgara işlevi görerek yer kazandırır."
+  ],
+  "faq": [
+   {
+    "q": "Çift taraflı şömine ve barbekü şömine arasındaki temel fark nedir?",
+    "a": "Çift taraflı şömine, iki ayrı mekâna bakan tek bir hazneyle her iki taraftan görünen ve ısı yayan bir yapıdır; pişirme işlevi yoktur. Barbekü şömine ise alt kısmında odun ya da döküm hazne, üst kısmında ise ızgara sistemi barındıran karma bir çözümdür; aynı yapıda hem şömine atmosferi hem barbekü pratiği elde edilir."
+   },
+   {
+    "q": "Çift taraflı şömine için mutlaka baca gerekli midir?",
+    "a": "Evet, çift taraflı şömine odun ya da ithal hazne üzerinden çalıştığı için duman ve yanma gazlarını dışarı atacak bir baca hattına ihtiyaç duyar. Bacası olmayan ya da baca hattı uygun olmayan mekânlara çift taraflı ahşap yakıtlı şömine kurulamaz; böyle mekânlar için farklı seçenekler değerlendirilebilir."
+   },
+   {
+    "q": "Barbekü şömine hem kapalı hem açık alanda kullanılabilir mi?",
+    "a": "Barbekü şömine genellikle açık alanlarda veya iyi havalandırmalı yarı açık alanlarda tercih edilir; ancak uygun baca ve havalandırma koşulları sağlandığında kapalı mekânlarda da uygulanabilir. Mekânınızın koşulları projeye göre değişir; en doğru kararı yerinde keşifle belirlemek gerekir."
+   },
+   {
+    "q": "Bu iki tip şöminenin fiyatı nasıl belirlenir?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olarak sabit fiyat listesi yayınlamaz. Her proje, mekânın ölçüsü, seçilen hazne, kaplama malzemeleri ve uygulama koşulları doğrultusunda ayrı ayrı değerlendirilir; teklif ücretsiz keşif sonrasında hazırlanır."
+   },
+   {
+    "q": "Kurulumu (uygulamayı) kim yapar, başka bir ekibe mi devredilir?",
+    "a": "Yanar Şömine tasarım ve üretimin yanı sıra kurulum ve montajı da kendi ekibiyle yerinde gerçekleştirir; iş herhangi bir alt uygulayıcıya devredilmez. Bu yaklaşım, tasarım aşamasında alınan kararların uygulamaya birebir yansımasını sağlar."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olup 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Tasarım, üretim ve uygulama süreçlerini kendi bünyesinde yürüten marka, standart model yerine her projeyi yerinde ölçü ve ücretsiz keşif temelinde kurgulamaktadır."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Çift taraflı: ithal hazne, odun yakıtlı (asansör kapaklı veya özel üretim)",
+     "Barbekü Şömine: döküm hazne + set üstü ızgara sistemi, odun yakıtlı"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Çift taraflı: zorunlu baca hattı gerekir",
+     "Barbekü Şömine: baca ve yeterli havalandırma gerekir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi (gerçek ürünlere göre)",
+    "values": [
+     "Çift taraflı: kültür taşı veya Muğla beyaz mermer",
+     "Barbekü Şömine: rustik tuğla, patlatma taş, limra taşı, bej/emprador mermer"
+    ]
+   },
+   {
+    "label": "Görünen cephe sayısı",
+    "values": [
+     "Çift taraflı: iki ayrı cephe (iki mekâna açılır)",
+     "Barbekü Şömine: genellikle tek cephe veya üç tarafı camlı hazne seçeneği"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Çift taraflı: salon-yemek odası arası, salon-koridor gibi iki ayrı mekânı bağlayan duvarlar",
+     "Barbekü Şömine: açık teras, bahçe, yarı açık alan veya iyi havalandırmalı iç mekân"
+    ]
+   },
+   {
+    "label": "İşlev",
+    "values": [
+     "Çift taraflı: ısıtma + iki mekâna görsel bağ",
+     "Barbekü Şömine: ısıtma + atmosfer + pişirme/ızgara"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Çift taraflı: Yanar Şömine kendi ekibiyle uygular",
+     "Barbekü Şömine: Yanar Şömine kendi ekibiyle uygular"
+    ]
+   },
+   {
+    "label": "Bakım odağı",
+    "values": [
+     "Çift taraflı: hazne ve baca temizliği, iki cephe kaplama bakımı",
+     "Barbekü Şömine: hazne, ızgara ve baca temizliği, kaplama bakımı"
+    ]
+   },
+   {
+    "label": "Ağırlıklı amaç",
+    "values": [
+     "Çift taraflı: atmosfer + ısı dağılımı",
+     "Barbekü Şömine: atmosfer + çok işlevli kullanım"
+    ]
+   }
+  ],
+  "verdict": "İki mekânı görsel ve ısıl olarak birbirine bağlamak isteyenler, duvar konumu ve baca hattı elverişliyse çift taraflı şömine seçmeli. Aynı alanda hem ateş atmosferi hem pişirme pratiği arayanlar, özellikle teras veya bahçe projelerinde barbekü şömine tercih etmeli. Her iki tip de özel ölçüde üretildiğinden nihai karar, mekânın ölçüsü ve kullanım öncelikleri netleştikten sonra yapılmalı.",
+  "bestForA": "İki ayrı yaşam alanını tek bir ateş ile hem ısıtmak hem görsel olarak bağlamak isteyen, uygun baca hattına sahip ev sahipleri için.",
+  "bestForB": "Teraslı, bahçeli veya yarı açık alanlarda şömine atmosferini pişirme pratiğiyle bir arada yaşatmak isteyen ev sahipleri için.",
+  "heroA": "YS-155",
+  "heroB": "YS-260",
+  "imageSceneA": "A double-sided fireplace built with natural stone cladding divides a modern open-plan living and dining area; warm fire glows through both glass openings, soft ambient light, no people.",
+  "imageSceneB": "A rustic brick-clad barbecue fireplace on a covered outdoor terrace, flames visible through the cast iron firebox, copper-accented grill system above, evening light, no people.",
+  "imageAlt": "Solda kültür taşı kaplı çift taraflı şömine, sağda rustik tuğla kaplı barbekü şömine; her ikisi de yanarken görünen karşılaştırmalı iç mekân sahnesi."
+ },
+ "body": "İkisi arasındaki fark yalnızca tasarım tercihi değil; kullanım amacı, mekân yapısı ve günlük yaşam alışkanlıklarıdır.\n\nBirini seçmeden önce şunu netleştir: şömineden ne bekliyorsun? İki odayı birbirine ısıl ve görsel olarak bağlamak mı, yoksa aynı yapıdan hem ateş atmosferi hem pişirme işlevi mi istiyorsun? Bu sorunun cevabı, karar sürecini büyük ölçüde kısaltır.\n\nAşağıda her iki tipi somut ürünler ve gerçek uygulama deneyimleriyle karşılaştırdık. Kategori sayfalarını ve ürün detaylarını okurken kendi mekânını aklında tut; yazının sonunda hangi tipin sana uygun olduğunu göreceksin.\n\n## Tanım ve Temel Fark\n\nÇift taraflı şömine, tek bir hazneyle iki ayrı mekâna bakan bir yapıdır. Duvarın içine konumlandırılmış hazne her iki yüzünden görünür; bu sayede salon ile yemek odası ya da salon ile antre gibi birbirine bağlanan iki alan aynı anda ışık ve ısı alır. Yalnızca bir baca hattı kullanılmasına karşın iki mekânda eş zamanlı görsel derinlik yaratılır. Pişirme işlevi yoktur; birincil amacı ısı dağıtmak ve iki mekân arasında mimari bir odak noktası oluşturmaktır.\n\nBarbekü şömine ise farklı bir mantıkla kurgulanmıştır. Alt kısımda bir şömine haznesi, üst kısımda ise ızgara sistemi yer alır; böylece aynı yapı hem ateş atmosferi hem yemek pişirme işlevi sunar. Dar alanlarda her iki ihtiyacı tek bir kütlede çözdüğü için teras, bahçe ve yarı açık alanlarda sıklıkla tercih edilir.\n\nTemel ayrım şudur: çift taraflı şömine bir mimari eleman olarak iki mekânı birleştirir; barbekü şömine ise işlevsel bir dış mekân çözümüdür. Mekânın konumu ve kullanım önceliklerin bu iki tipin hangisine uygun olduğunu doğrudan belirler.\n\n## Hazne Yapısı ve Yakıt\n\nÇift taraflı şömine modellerinde ithal, özel üretim hazne seçenekleri kullanılır. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) modelinde 120 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal hazne tercih edilmiş; [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) modelinde ise 90 cm genişliğinde aynı tip hazne kullanılmış. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde özel üretim çift taraflı hazne yer alıyor. Bu hazneler odun yakıtlıdır; kapak sistemleri hem asansör hem yan açılım olarak tasarlandığından iki cepheden de güvenli erişim sağlanır.\n\n[Barbekü şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/barbeku-somine/) kategorisinde hazne yapısı farklı bir katman ekler. [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/) modelinde altta Atina ithal döküm hazne, üstte ise asansör sistemli bakır kapaklı set üstü barbekü bölümü yer alıyor. Bu iki katmanlı yapı, aynı baca hattını paylaşarak çalışır; alt hazneden ısı üretilirken üstteki ızgara bölümü pişirme için kullanılır.\n\nHazne seçiminde kapasite ve yakıt türü kadar bakım kolaylığını da düşün. Döküm hazne, hem dayanıklılığı hem temizleme pratiği açısından dış mekân kullanımı için uygun bir seçimdir. Hangi haznenin mekânına uygun olduğunu yerinde keşif aşamasında netleştirmek, sonradan yapılacak revizyonların önüne geçer.\n\n## Baca ve Havalandırma Gereksinimleri\n\nHer iki tip de odun yakıtlı olduğundan baca zorunludur; ancak baca hattı planlaması açısından iki tip arasında önemli farklılıklar var.\n\nÇift taraflı şömine duvar içine yerleştirildiği için baca hattının duvar eksenine göre konumlandırılması gerekir. İki mekânı ayıran yük taşımayan ya da özel olarak planlanan bir duvar şarttır. Bacayı mevcut yapıya nasıl entegre edeceğini belirlemeden model seçme; çünkü baca güzergâhı hem tasarımı hem uygulama süresini doğrudan etkiler.\n\nBarbekü şömine genellikle açık ya da yarı açık alanlarda yer aldığı için baca hattı planlaması görece daha esnektir. Ancak \"açık alanda baca gerekmez\" gibi bir yanılgıya düşme. Duman ve yanma gazlarının güvenli biçimde dağıtılması her iki tipte de zorunludur; havalandırması yetersiz bir alanda barbekü şömine kullanmak sağlık açısından risk oluşturur.\n\nMevcut yapında bir baca hattı varsa önce onu kontrol et. Çift taraflı şömine için bacayı iki mekânın sınırındaki duvara hizalamak gerekiyor mu? Barbekü şömine için duman yönü ve çatı geçiş noktası uygun mu? Bu sorular, ücretsiz keşif aşamasında yerinde yanıtlanabilir.\n\n## Tasarım ve Kaplama Malzemeleri\n\nÇift taraflı şöminelerde mekânın iki tarafından görünen kaplama yüzeyi belirleyici bir tasarım kararıdır. [YS-155](https://www.yanarsomine.com.tr/urun/ys-155/) ve [YS-156](https://www.yanarsomine.com.tr/urun/ys-156/) modellerinde tüm cephe kültür taşıyla kaplanmış; bu malzeme hem modern hem rustik iç mekânlarla uyum sağlar. [YS-154](https://www.yanarsomine.com.tr/urun/ys-154/) modelinde ise beyaz Muğla mermeri tercih edilmiş; daha minimal ve yüksek kontrast bir görünüm elde edilmiş.\n\nİki cepheden görünen bir yapıda kaplama seçimi, her iki mekânın renk ve doku şemasıyla eş zamanlı değerlendirilmelidir. Bir tarafta modern, diğer tarafta klasik bir tarz varsa kaplama seçimi bu iki dili dengeleyecek biçimde kurgulanmalıdır.\n\nBarbekü şömine modellerinde dış mekânın koşullarına dayanıklı malzemeler öne çıkar. [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/) modelinde rustik tuğla dış giydirme kaplama kullanılmış; bu malzeme nem, ısı değişimi ve açık hava koşullarına karşı güçlüdür. [YS-261](https://www.yanarsomine.com.tr/urun/ys-261/) modelinde bej ve emprador mermer karışık sütunlu tasarım tercih edilmiş; üst kısım ise patlatma taşla kaplanmış. [YS-265](https://www.yanarsomine.com.tr/urun/ys-265/) modelinde limra taşı üzerine siyah boya uygulanmış ve şömine üzerine ahşap küpeşte eklenmiş; daha organik ve el yapımı bir his yaratılmış.\n\nKaplama seçimini yalnızca estetik açıdan değil, uzun vadeli bakım gereksinimi açısından da değerlendir.\n\n## Mekân ve Ölçü Uyumu\n\nÇift taraflı şömine her mekâna uygun değildir. Öncelikle iki odayı birbirinden ayıran ve bu şömine tipini taşıyabilecek bir duvar gerekir. Açık plan mekânlarda şömine, bir bölücü eleman olarak tasarlanıp o eksen üzerine yerleştirilebilir; ancak bu durumda yapısal planlama baştan yapılmalıdır.\n\nHazne genişliği mekânın boyutlarıyla doğru orantılı seçilmelidir. 90 cm ve 120 cm genişliğindeki hazne seçenekleri, farklı ölçeklerdeki mekânlar için farklı ısı kapasiteleri ve görsel ağırlıklar anlamına gelir. Mekânı ölçmeden model seçme; orantısız bir hazne hem görsel hem ısıl dengeyi bozar.\n\nBarbekü şömine ise farklı mekân sorunlarını çözer. Dar bir terasta hem şömine hem barbekü kurmak mümkün değilse [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/) modelinin sunduğu gibi \"aynı alanda iki işlev\" yaklaşımı en pratik çözümdür. Oturma alanı, barbekü ve şömine için üç ayrı alan ayıramayanlar için bu birleşik yapı alan verimliliği sağlar.\n\nYanar Şömine uygulama yapan şömine markası olarak her projeyi standart bir kalıba sığdırmaz. Mekânının kısıtları ve avantajları tasarımın başlangıç noktası olur; bu yüzden hangi tip olursa olsun keşif öncesinde ölçülerin hazır olması süreci hızlandırır.\n\n## Kurulum ve Uygulama Süreci\n\nÇift taraflı şöminede uygulama, duvar içine hazne yerleştirme, baca entegrasyonu ve iki cephe kaplama işlemlerini kapsar. Bu süreçte mekânın mevcut yapısıyla çelişen herhangi bir detay ortaya çıkabilir; bu nedenle uygulama sürecinde tasarımı bilen ve üreten ekibin yerinde olması kritik önem taşır.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım, üretim ve kurulum süreçlerini kendi bünyesinde yürütür; işi başka bir ekibe devretmez. Bu yaklaşım, tasarım aşamasında alınan her kararın uygulamada birebir karşılık bulmasını sağlar. Duvarda beklenmedik bir boru ya da kiriş çıktığında çözümü tasarımı bilen ekip yerinde üretir.\n\nBarbekü şömine kurulumunda da aynı ilke geçerlidir. Dış mekânda zemin hazırlığı, baca güzergâhı ve kaplama uygulaması aynı ekip tarafından yürütüldüğünde malzeme uyumu ve detay kalitesi çok daha tutarlı olur. Montajı üstlenecek kişi ya da firma, ürünü tasarlayan ve üreten kişiden bağımsızsa koordinasyon sorunları kaçınılmazdır.\n\nHer iki tip için de süreç şöyle işler: ücretsiz keşif → ölçü ve öneri → tasarım → üretim → uygulama. Keşif öncesinde mekânın fotoğraflarını ve varsa mimari çizimlerini hazır bulundur; bu adım süreyi kısaltır.\n\n## Kullanım ve Bakım\n\nÇift taraflı şömineyi her iki odada eş zamanlı kullananlar için temizlik rutini tek yönlü bir hazneden çok farklı değildir; hazne ve baca periyodik olarak temizlenmesi gereken iki ana bileşendir. Ancak iki cepheden görünen kaplama yüzeyi düzenli kontrol gerektirir. Mermer kaplamada leke ve nem etkilerini erken fark etmek yüzey bütünlüğünü korur; kültür taşında ise derzlerin uzun vadede kontrol edilmesi önerilir.\n\nBarbekü şöminede bakım kapsamı biraz daha geniştir. Şömine haznesi, baca ve ızgara sisteminin üçü de ayrı ayrı temizlenmesi gereken bileşenlerdir. Yoğun kullanım dönemlerinde ızgara sisteminde biriken yağ kalıntılarının temizlenmesi hem hijyen hem yanıcı birikim açısından önem taşır. Rustik tuğla ya da patlatma taş kaplama, açık hava koşullarında dayanıklıdır; ancak sezon başında kaplama yüzeyinin gözden geçirilmesi önerilir.\n\nHer iki tipte de yakıt kalitesi doğrudan bakım frekansını etkiler. Kuruluğu yetersiz odun kullanmak her iki tipte de baca birikimine ve ısı verimsizliğine neden olur. Meşe, kayın gibi sert ve iyi kurutulmuş odunları tercih et.\n\n## Hangi Ev Tipine Hangisi?\n\n[Çift taraflı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/cift-tarafli-somine/) iki ayrı yaşam alanına sahip mekânlarda anlam kazanır. Salon ile yemek odasının aynı duvarda buluştuğu planlarda, koridor ile oturma alanı arasında görsel bir odak noktası istenen projelerde ya da villaların büyük salonlarında bölücü bir eleman olarak kullanıldığında gerçek potansiyelini gösterir.\n\nDaire tipindeki mekânlarda çift taraflı şömine uygulanabilir; ancak duvar konumu, baca güzergâhı ve yapının taşıma kapasitesi önce değerlendirilmelidir. Her daire bu tipi kaldırmaz. Yanar Şömine uygulama yapan şömine markası olarak bu değerlendirmeyi keşif aşamasında yerinde yapar; sana mekânına uygun olmayan bir çözümü uygun göstermez.\n\nBarbekü şömine teraslı, bahçeli ya da yarı açık alana sahip konutlar için güçlü bir seçimdir. Müstakil ev, villa, çiftlik evi veya geniş çatı terası olan daire projeleri bu tip için uygun zemin sunar. Özellikle yazın aktif kullanılan bahçe ve teras alanlarında kış aylarında da şömine eşliğinde vakit geçirmek isteyenler için barbekü şömine hem mevsim uzatır hem işlev zenginleştirir.\n\nKompakt bir terasta tek bir yapıdan iki işlev bekleyenler için bu tip, yer planlaması açısından da ciddi avantaj sağlar. Dar alanlarda kullanışlı çözümler üretmek Yanar Şömine uygulama yapan şömine markasının keşif sürecindeki önceliklerinden biridir.\n\n## Karar: Hangisini Seçmelisin?\n\nİki mekânı tek bir ateşle hem ısıtmak hem birbirine bağlamak istiyorsan ve mekânın baca hattı ile duvar konumu buna izin veriyorsa çift taraflı şömine seç. Bu tercih mimari bir karar olduğu kadar yaşam biçimiyle de ilgilidir; iki ayrı alanda eş zamanlı görsel derinlik isteyenler için doğru seçimdir.\n\nDış mekânda ya da yarı açık bir alanda hem şömine atmosferi hem pişirme pratiği istiyorsan ve bunları iki ayrı yapıya bölmek istemiyorsan barbekü şömine seç. Özellikle yazlık ya da müstakil konut projelerinde bu tip, uzun vadeli kullanım rahatlığı sunar.\n\nHer iki tipte de standart bir ürün yoktur. Yanar Şömine uygulama yapan şömine markası olarak tasarım her zaman senin mekânına göre kurgulanır. İlk adım olarak ücretsiz keşif randevusu al; mekânının ölçülerini, baca durumunu ve kullanım önceliklerini yerinde değerlendirdikten sonra hangi tipte nasıl bir tasarımın mümkün olduğunu net göreceksin.\n\nHafta içi her gün 09:00–19:00 saatleri arasında (0212) 884 13 49 numarasını ara ya da kataloğun tamamına [yanarsomine.com.tr](https://www.yanarsomine.com.tr) adresinden ulaş."
+}

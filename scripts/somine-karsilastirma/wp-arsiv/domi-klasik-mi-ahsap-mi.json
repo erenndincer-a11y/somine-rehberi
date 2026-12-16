@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Dömi Klasik Şömine mi Ahşap Şömine mi? Farklar, Uyum ve Karar Rehberi",
+  "description": "Dömi klasik ve ahşap şömine arasındaki farkları malzeme, baca, kurulum ve mekân uyumu ekseninde karşılaştırıyoruz.",
+  "keyPoints": [
+   "Dömi klasik şömine taş ve mermer kaplamasıyla mimari bir aksandır; ahşap şömine limra veya mermerden el oyması işçiliğiyle odanın odak noktasına dönüşür.",
+   "Temel fark kaplama malzemesi ve işçilik anlayışındadır: dömi klasik profil ve sütun detaylarıyla yapısal bir dil kurarken ahşap şömine el oymasının getirdiği organik bir karakter taşır.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de standart bir ürün sunmaz; ölçü, malzeme ve tasarım tamamen projeye göre belirlenir.",
+   "Karar vermeden önce ücretsiz keşif randevusu alıp mekânı yerinde değerlendirmek, yanlış model seçimini en baştan önler."
+  ],
+  "faq": [
+   {
+    "q": "Dömi klasik şömine ile ahşap şömine arasındaki temel fark nedir?",
+    "a": "Dömi klasik şömine; sütun işleme, profil detayı ve mermer ya da taş kaplama gibi mimari öğelerle yapısal bir görünüm sunar. Ahşap şömine ise limra taşı veya mermerden el oyması tekniğiyle üretilen, organik dokusu ve el emeği ön planda olan bir tiptir. İkisi de odunlu hazneyle çalışabilir; fark estetik anlayış ve üretim yöntemindedir."
+   },
+   {
+    "q": "Her iki tip de baca gerektiriyor mu?",
+    "a": "Evet. Dömi klasik ve ahşap şömine kategorilerindeki modeller odunlu hazneyle çalışır; her ikisi de işlevsel bir baca ve baca bağlantısı gerektirir. Bacayı keşif öncesinde kontrol ettir; mevcut baca yoksa keşif sırasında çözüm alternatifleri değerlendirilebilir."
+   },
+   {
+    "q": "Ahşap şömine isimlendirmesi neden kafa karıştırıcı?",
+    "a": "Bu kategorideki şöminelerin gövdesi gerçek bir ağaç malzemeden değil, limra taşı veya mermerden üretilir. 'Ahşap' ifadesi, el oymasının geleneksel ahşap oyma işçiliğini anımsatan detay anlayışından gelir. Kaplama ve gövde tamamen taş veya mermerdir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır. 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet gösteren marka, standart katalog ürünü sunmaz; her proje için ölçü alır, tasarlar, üretir ve kendi ekibiyle yerinde uygular. Ücretsiz keşif hizmetiyle süreci başlatmak mümkündür."
+   },
+   {
+    "q": "Fiyat bilgisi nasıl alınır?",
+    "a": "Her iki tip de özel ölçüde üretildiğinden sabit bir fiyat listesi yoktur. Teklife ulaşmak için ücretsiz keşif randevusu oluşturulur; yerinde ölçü alınır, malzeme seçilir ve buna göre teklif hazırlanır. (0212) 884 13 49 numarasından Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşabilirsin."
+   },
+   {
+    "q": "Kurulumu kim yapar, ayrı bir uygulayıcı gerekir mi?",
+    "a": "Yanar Şömine tasarım ve üretimin yanı sıra kurulumu da kendi ekibiyle gerçekleştirir. İşi başka bir uygulayıcıya devretmez. Bu durum özellikle taş kaplama, baca bağlantısı ve hazne montajı gibi teknik adımlarda sürecin tek elden yürütülmesini sağlar."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odunlu hazne (ithal, 70–90 cm genişlik seçenekleri)",
+     "Odunlu hazne (projeye göre belirlenir)"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu — işlevsel baca bağlantısı gerekir",
+     "Zorunlu — işlevsel baca bağlantısı gerekir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Mermer, bazalt, traverten, lime stone — profil/sütun işleme",
+     "Limra taşı, uşak mermeri — el oyması işçilik"
+    ]
+   },
+   {
+    "label": "Görünen cephe karakteri",
+    "values": [
+     "Mimari, yapısal, sütun ve profil detaylı",
+     "Organik, el emeği ön planda, oyma detaylı"
+    ]
+   },
+   {
+    "label": "Uygun mekân tipi",
+    "values": [
+     "Klasik iç mimari, oturma odası, köşe yerleşim seçeneği var",
+     "Klasik veya geleneksel iç mimari, odak noktalı salonlar"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine ekibi tarafından yerinde uygulanır",
+     "Yanar Şömine ekibi tarafından yerinde uygulanır"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Hazne temizliği + taş/mermer yüzey bakımı",
+     "Hazne temizliği + oyma yüzeylerde düzenli toz alma"
+    ]
+   },
+   {
+    "label": "Isıtma mı / atmosfer mi",
+    "values": [
+     "Her ikisi de — odunlu hazne ısı üretir, estetik katkı güçlüdür",
+     "Her ikisi de — odunlu hazne ısı üretir, görsel etki belirleyicidir"
+    ]
+   }
+  ],
+  "verdict": "Mimari bir dil arayan, sütun ve profil detaylarının mekânla bütünleşmesini isteyen ev sahipleri için dömi klasik şömine daha uygun bir seçimdir. El işçiliğini, oyma detayını ve organik taş dokusunu ön plana çıkarmak isteyenler ahşap şömine kategorisine yönelmeli. Her iki tip de odunlu hazneyle çalışır ve baca gerektirir; bu nedenle mekânın altyapısı her iki seçenekte de belirleyici bir etkendir. Kararsız kalınan durumlarda ücretsiz keşif, yerinde değerlendirmeyle doğru tipi netleştirir.",
+  "bestForA": "Klasik mimari detayları seven, mermer ve taş kaplamanın yapısal bir dil kurmasını isteyen, oturma odası veya köşe yerleşim planlayan ev sahipleri için.",
+  "bestForB": "El oyması işçiliği ve organik taş dokusunu odanın odak noktası olarak konumlandırmak isteyen, geleneksel veya butik iç mimari anlayışına sahip ev sahipleri için.",
+  "heroA": "YS-172",
+  "heroB": "YS-220",
+  "imageSceneA": "A dimly lit classic living room with warm amber firelight reflecting off a black marble and basalt fireplace surround with detailed profile moldings; no people, evening atmosphere, symmetrical composition, rich dark tones.",
+  "imageSceneB": "A serene traditional salon with natural daylight falling on a hand-carved limra stone corner fireplace with lower log storage; crackling fire visible inside the firebox, no people, soft warm shadows, pale stone textures.",
+  "imageAlt": "Sol tarafta profil işlemeli mermer dömi klasik şömine, sağ tarafta el oyması limra taşından ahşap şömine, yan yana karşılaştırma görünümü."
+ },
+ "body": "İkisi arasındaki fark bir malzeme tercihinden çok bir tasarım felsefesi tercihidir.\n\nDömi klasik şömine sütunlar, profil silmeler ve taş kaplama ile mimari bir dil kurar. Ahşap şömine ise el oyması tekniğiyle işlenmiş limra taşı ya da mermerden organik bir karakter sunar. Her iki tip de odunlu hazneyle çalışır, her ikisi de baca ister. Ancak biri odayı yapısal bir aksanla tamamlar, diğeri odanın odak noktasına dönüşür. Hangisinin senin evin için doğru olduğunu anlamak için bu iki soruyu sormak gerekir: Mekânın ne tür bir dil konuşuyor? Ve şöminenin o dildeki rolü ne olacak?\n\n## Dömi Klasik ve Ahşap Şömine: Temel Tanımlar\n\n[Dömi klasik şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/domi-klasik-somine/) adındaki \"dömi\" sözcüğü Fransızca yarım anlamına gelen demi'den gelir; mantel ile gövdenin duvarla bütünleştiği, tam çıkıntılı klasik şöminenin daha sade ve mekâna daha az yer kaplayan versiyonudur. Kaplama malzemesi genellikle mermer, traverten, bazalt veya lime stone gibi kesme taştır. Gövde boyunca uzanan sütunlar ve profil detayları bu tipin tanımlayıcı özelliğidir.\n\n[Ahşap şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/ahsap-somine/) ise isimlendirmesine karşın gerçek bir ağaç malzeme içermez. Kategori adı, üretim sürecindeki el oyması işçiliğinin geleneksel ahşap oyma estetiğini anımsatmasından gelir. Gövde limra taşı veya mermerden inşa edilir; oyma motifler ve organik formlar bu tipi dömi klasikten net biçimde ayırır. Her iki tip de Yanar Şömine uygulama yapan şömine markasının kataloğunda yer alır ve standart bir ölçüde üretilmez.\n\nKarar sürecinde önce bu iki tipin ne olduğunu doğru anlamak gerekir. Çoğu ev sahibi ahşap şöminenin gerçekten ahşaptan yapıldığını, dömi klasiğin ise tamamen ayrı bir işlev gördüğünü zanneder. İkisi de özünde aynı ısı kaynağına sahiptir: odunlu hazne. Fark tamamen estetik anlayış ve yüzey işçiliğindedir.\n\nYanar Şömine uygulama yapan şömine markasının 13 ürün kategorisi arasında bu iki tip, klasik estetik anlayışın birbirinden farklı iki yorumunu temsil eder. 1986'dan bu yana Büyükçekmece/Kumburgaz'dan yürütülen üretim sürecinde her proje bir öncekinden farklıdır; çünkü ölçü, malzeme ve tasarım tamamen ev sahibinin mekânına göre şekillenir. Dömi klasik ve ahşap şömine de bu anlayışın ürünüdür: katalogda gördüğün model bir başlangıç noktasıdır, son ürün değil.\n\n## Hazne ve Baca: Her İkisi de Aynı Altyapıyı İster\n\nBu iki kategoriyi karşılaştırırken teknik açıdan en kritik ortak nokta şudur: Her ikisi de işlevsel bir baca gerektirir. Bacayı önce kontrol et. Mevcut bir baca yoksa veya kullanıma kapalıysa keşif sırasında bu durum değerlendirilir; ama karar sürecine girerken bunu bilmek zaman kazandırır.\n\nDömi klasik kategorisindeki ürünlere bakıldığında hazne boyutlarının değişkenlik gösterdiği görülür. [YS-177](https://www.yanarsomine.com.tr/urun/ys-177/) modelinde 70 cm genişliğinde ithal bir hazne kullanılmıştır. [YS-172](https://www.yanarsomine.com.tr/urun/ys-172/) ise 90 cm genişliğinde asansör kapaklı ithal bir hazneyle üretilmiştir. Bu fark, dömi klasik kategorisinde hazne seçiminin tasarım kadar teknik bir karar olduğunu gösterir: geniş bir hazne daha fazla odun kapasitesi demektir, aynı zamanda bacadan beklenen çekiş gücü de değişir.\n\nAhşap şömine kategorisinde hazne boyutu projeye göre belirlenir; ürün bilgilerinden özel bir hazne ölçüsü verilmemiştir. Temel ilke aynıdır: odunlu hazne, duman kanalı ve baca bağlantısı zorunludur. Baca durumunu keşif öncesinde net hale getir; bu adımı atlamak her iki tip için de kurulum sürecini geciktirir.\n\nAsansör kapaklı hazne seçeneği, dömi klasik kategorisinde karşılaşabileceğin bir teknik detaydır. YS-172'de kullanılan bu sistem, hazne kapağının dikey eksen üzerinde yukarı kalkmasıyla çalışır; tutuşturma ve odun ekleme sürecini kolaylaştırır, aynı zamanda kapalı konumda ısı yönetimine katkıda bulunur. Bu tür teknik detaylar, model seçiminde salt estetik kriterlerin ötesine geçmen gerektiğini hatırlatır. Hazne kapasitesi, kapak mekanizması ve baca kesiti birlikte değerlendirilmeli; bu değerlendirmeyi keşif sırasında uzmana yaptır.\n\n## Tasarım Dili ve Kaplama Malzemesi\n\nDömi klasik şömine malzeme çeşitliliği açısından geniş bir seçenek sunar. [YS-169](https://www.yanarsomine.com.tr/urun/ys-169/) lime stone sütun işleme detaylıdır, üst bölüm traverten dekoratif taş kaplıdır ve köşe yerleşim için tasarlanmıştır. [YS-172](https://www.yanarsomine.com.tr/urun/ys-172/), bazalt taşı ve Majesty Black mermer karışımından profil işleme detaylarıyla yapılmıştır; iki farklı taşın bir arada kullanılması görsel ağırlığı ve kontrast etkiyi artırır. YS-177'de ise tamamen bej mermer kaplama tercih edilmiş, üst kısma dekoratif taş eklenmiştir.\n\nAhşap şömine kategorisi farklı bir estetik anlayış sunar. [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/) limra taşından el oyması tekniğiyle üretilmiş olup alt odunluğu da entegre biçimde tasarlanmıştır. [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/) ise Uşak mermerinden el oyması olarak işlenmiş; mermer yüzeydeki oymalar taşın doğal damarlarıyla birleşince her ürün özgün bir görünüm kazanır. Bu kategori, kaplama malzemesini değil işçiliği ön plana çıkarır.\n\nMalzeme seçimi yaparken odanın genel renk paletini ve zemin kaplamasını göz önünde bulundur. Koyu renk bir bazalt veya siyah mermer, açık renkli bir mekânda güçlü bir odak yaratır. Limra taşının açık bej tonu ise farklı bir atmosfer kurar.\n\nDömi klasik kategorisindeki malzeme çeşitliliği kaplama renginin ve dokusunun mekânın genel atmosferi üzerindeki etkisini doğrudan belirler. Tamamen bej mermer kaplı YS-177, doğal ve sıcak bir görünüm sunarken; bazalt ve Majesty Black mermer karışımı kullanan YS-172 daha ağır ve dramatik bir etki yaratır. Bu fark, aynı tip içinde bile malzeme seçiminin şöminenin karakter üzerindeki belirleyici rolünü açıkça ortaya koyar. Renk kararını verirken duvardaki boya, zemin rengi ve aydınlatma birlikte düşün; tek başına taş örneğine bakmak yeterli olmaz.\n\nAhşap şömine kategorisinde ise malzeme sayısı değil işçiliğin derinliği belirleyicidir. YS-220'deki limra taşı, açık ve gözenekli yapısıyla oyma motiflerin gölge-ışık oyununu en belirgin biçimde ortaya koyar; motifler yüzeyden ne kadar derin kazındıysa bu etki o kadar güçlü okunur. YS-219'da tercih edilen Uşak mermeri ise farklı bir ton ve yoğunluk getirir: mermer damarlarının oyma çizgileriyle kesişimi, her modeli tekrar edilemez kılar. Ahşap şömine seçiminde model fotoğrafını referans al, ancak nihai görünümün kullanılan taşın doğal deseniyle birlikte şekilleneceğini unutma.\n\n## Mekân ve Ölçü Uyumu\n\nŞömine seçiminde en sık atlanan adım mekân analizidir. Modeli kataloğa bakarak seçmek yerine önce mekânı ölç. Tavan yüksekliği, duvar uzunluğu, kapı ve pencere aksları, mobilya yerleşimi: bunların tamamı şöminenin boyutunu ve duruş biçimini belirler.\n\nDömi klasik şömine; sütunları ve profil silmeleriyle dikey bir etki yaratır. Tavan yüksekliği 2,70 m'nin üzerindeki mekânlarda bu dikey hareket daha etkili okunur. YS-169 köşe tipi bir tasarımdır; köşe yerleşim hem dömi klasik hem de ahşap şömine kategorilerinde değerlendirilebilir, ancak ölçü tam oturmalıdır. Köşeye şömine düşünüyorsan köşe açısını ve çıkış noktalarını keşif öncesinde belirlemeye çalış.\n\nAhşap şömine kategorisindeki modeller de köşe çözümlerine uygundur. [YS-218](https://www.yanarsomine.com.tr/urun/ys-218/) limra taşından köşe tasarımı ve alt odunluğuyla kompakt bir çözüm sunar. Alt odunluk, küçük-orta büyüklükteki oturma odalarında pratik bir depolama alanı sağlar ve şöminenin mekânla bütünleşmesine katkıda bulunur.\n\nHer iki tip de Yanar Şömine uygulama yapan şömine markasının üretim anlayışı gereği standart boyutlarda değil, projeye özgü ölçülerde üretilir. Bu, hem küçük hem de büyük mekânlara uygun çözüm geliştirilebileceği anlamına gelir. Mekânı ölçmeden model seçme; keşif bu nedenle sürecin başına alınmıştır.\n\n## Kurulum ve Uygulama Süreci\n\nHer iki şömine tipi de yapı içinde kalıcı bir müdahale gerektirir: baca bağlantısı, kaplama uygulaması, hazne yerleştirme ve baca bağlantısının sızdırmazlık kontrolü. Bu sürecin tek bir ekip tarafından yürütülmesi kritik önem taşır.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım ve üretimin yanında kurulumu da kendi ekibiyle yapar. İş başka bir uygulayıcıya devredilmez. Bu yaklaşım pratikte şu anlama gelir: taş kaplama, hazne montajı, baca bağlantısı ve son kontrol aynı ekip tarafından gerçekleştirilir. Farklı ekipler arasında koordinasyon problemi yaşanmaz.\n\nDömi klasik şöminelerde sütun ve profil detayları uygulama sırasında dikkat gerektiren ek adımlar içerir; birden fazla taş veya mermer türünün bir arada kullanıldığı modellerde (örneğin bazalt ve mermer karışımı YS-172) yüzey geçişleri özenle yapılmalıdır. Ahşap şömine kategorisinde el oyması yüzeyler uygulama sırasında korunmalıdır; kurulum ekibinin bu hassasiyeti gözetmesi gerekir. Aynı ekibin üretimden kuruluma kadar süreci yönetmesi bu riski doğrudan azaltır.\n\nKeşif randevusu almak için hafta içi veya cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numarasını ara. Ücretsiz keşifle hem ölçüler alınır hem de hangi tipin mekânınla uyumlu olduğu yerinde değerlendirilir.\n\n## Kullanım ve Bakım\n\nOdunlu hazneyle çalışan her şömine düzenli bakım gerektirir. Yakıt kalitesine dikkat et: nem oranı yüksek, yetersiz kurutulmuş odun baca kirlenmesini hızlandırır. Kuru ve iyi havalandırılmış odun hem yanma verimliliğini artırır hem de baca temizliği aralığını uzatır.\n\nDömi klasik şöminelerde kaplama yüzeyi—mermer, bazalt veya traverten—düzenli toz alma ve zaman zaman taş bakım ürünü uygulaması ister. Açık gözenekli traverten, kapalı yapılı mermere kıyasla lekeye daha açıktır; bu farkı malzeme seçimi yaparken göz önünde bulundur. Profil ve sütun silmelerinin birleşim noktalarında birikim olabilir; bu alanlara ara sıra dikkat etmek yeterlidir.\n\nAhşap şömine kategorisinde el oyması yüzeylerin bakımı farklı bir özen gerektirir. Oyma çukurlarında toz birikimi zamanla görünür hale gelir; yumuşak bir fırça veya kuru bez bu sorunu çözer. Limra taşı gözenekli bir yapıya sahiptir; ıslak temizlik yerine kuru temizlik önerilir. YS-219'da kullanılan Uşak mermerinin yüzeyi limra taşından daha kapalıdır, bakımı görece daha kolaydır. Her iki kategoride de hazne içi kül temizliği mevsimsel kullanımda sezon sonu, yoğun kullanımda ise daha sık yapılmalıdır.\n\nMevsimlik kullanım planı yapmak her iki tip için de baca ve hazne ömrünü doğrudan etkiler. Uzun süre kullanılmayan şömineleri sezonu açmadan önce kontrol ettir: baca içinde birikim, nem veya kuş yuvası gibi engeller çekişi bozar ve ilk yakışta sorun çıkarabilir. Bu adım dömi klasik ve ahşap şömine için aynı önemi taşır; gözden kaçırma. Sezon sonu hazne içini temizle, küllüğü boşalt ve baca ağzını hava koşullarına karşı kapat.\n\n## Hangi Ev Tipine Hangisi Uyar\n\nBu sorunun yanıtı mekânın mimari diliyle doğru orantılıdır. Yanar Şömine uygulama yapan şömine markasının her iki kategorisi de klasik bir iç mimari anlayışa uygundur; ancak ince farklar belirleyicidir.\n\nDömi klasik şömine; simetrik pencere ve kapı akslarına sahip, yüksek tavanlı, nötr veya koyu renk paletli klasik oturma odalarında güçlü bir mimari vurgu yapar. Sütun ve profil silmeler mekânın dikey hareketini destekler. Halihazırda mermer zemin, klasik karniş veya ahşap döşeme gibi mimari detaylar içeren evlerde bu seçim tutarlı bir bütün oluşturur. Ayrıca köşe modeli seçeneği (YS-169 gibi) dar veya köşeli salon planlarında bir çözüm sunar.\n\nAhşap şömine; mobilya ve aksesuarlarda el yapımı ya da zanaatkâr ürünlere yer veren, daha kişisel ve butik bir iç mimari anlayışa sahip mekânlarda kendini daha iyi ifade eder. El oyması detay, mekânda tek baskın öğe olarak konumlandığında en güçlü etkiyi yaratır. Bu nedenle şöminenin karşısında ya da yakınında güçlü bir başka odak öğesi varsa dikkatli davran; iki odak birbiriyle çelişebilir.\n\nŞöminenin ısıtma işlevi mi yoksa atmosfer katkısı mı daha ön planda olduğunu da netleştir. Her iki tip de odunlu hazneyle gerçek ısı üretir; ancak hazne kapasitesi mekânın ısınma ihtiyacıyla örtüşmeli. Bu değerlendirmeyi keşif sırasında uzmana bırak.\n\nYeni inşaat veya tadilat sürecindeki bir projede şömine kararını olabildiğince erken ver. Baca güzergâhı, döşeme ve duvar kaplamalarının planlanmasından önce belirlenirse hem mimari hem teknik entegrasyon çok daha temiz olur. Sonradan eklenen şöminelerde baca güzergâhı mevcut yapıya göre çözülür; bu mümkündür, ancak esnekliği kısıtlar. Dömi klasik şöminelerde sütun ve profil detaylarının duvar ile zemin kaplamalarıyla uyumu, ahşap şöminelerde ise oyma cephenin ön tarafındaki boş alan ihtiyacı bu erken kararın ne kadar önemli olduğunu somutlaştırır.\n\n## Karar: Hangisini Seçmelisin\n\nMimari bir çerçeve, yapısal sütunlar ve taşın malzeme ağırlığı arıyorsan dömi klasik şömine doğru seçimdir. El işçiliğini, oyma detayını ve şöminenin odanın karakterini tek başına kurmasını istiyorsan ahşap şömine kategorisine bak.\n\nHer iki tip de Yanar Şömine uygulama yapan şömine markasında teklif ve ücretsiz keşif usulüyle çalışılır; sabit bir fiyat ya da standart bir boyut yoktur. Bu durum seni kısıtlamaz, aksine mekânına tam oturan bir çözüm geliştirme imkânı verir.\n\nKararsız kaldığında iki soruya dön: \"Şömine mekânımı tamamlasın mı, yoksa mekânı kendisi kursun mu?\" ve \"Taşın yapısal dilini mi, yoksa el emeğinin organik karakterini mi istiyorum?\" Bu iki sorunun yanıtı seni doğru tipe götürür.\n\nSonraki adım basit: Ücretsiz keşif randevusu al, mekânı yerinde gördür. Yanar Şömine uygulama yapan şömine markasının keşif ekibi ölçü alır, her iki seçeneği mekânınla birlikte değerlendirir ve somut önerilerle süreci netleştirir. (0212) 884 13 49 numarasından Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşabilir, ya da [yanarsomine.com.tr](https://www.yanarsomine.com.tr) üzerinden kataloga göz atarak süreci başlatabilirsin."
+}

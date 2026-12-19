@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Dömi Klasik Şömine mi Askı Şömine mi? Farkları ve Doğru Seçim",
+  "description": "Dömi klasik ve askı şömine arasındaki farkları keşfet: hazne, baca, tasarım, mekân uyumu ve kurulum süreçlerini karşılaştır.",
+  "keyPoints": [
+   "Dömi klasik şömine zemine oturan profil detaylı bir yapıya sahipken, askı şömine duvardan asılı ya da havada duran sade geometrisiyle mekânı daha açık bırakır.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye ve mekâna özgü tasarım üretir; katalogdaki modeller birer başlangıç noktasıdır.",
+   "Dömi klasik tercih edenlerin çoğu mimari mirasını taşıyan ya da geleneksel üslup arayanlar; askı şömine seçenler ise mekânı hafif ve çağdaş tutmak isteyenlerdir.",
+   "Her iki tipte de baca bağlantısı ve teknik uygulama zorunludur; kurulumu yerinde keşifle başlatmak en doğru adımdır."
+  ],
+  "faq": [
+   {
+    "q": "Dömi klasik şömine ile askı şömine arasındaki temel fark nedir?",
+    "a": "Dömi klasik şömine zemin seviyesinden yükselen, profil detaylı ve kaplama malzemeleri belirgin bir gövdeye sahiptir. Askı şömine ise duvar ya da tavan konstrüksiyonuna bağlı, zeminsiz duran sade bir formdur. Görsel ağırlık ve mekân algısı bakımından iki tip birbirinin tam zıttıdır."
+   },
+   {
+    "q": "Her iki tip için baca zorunlu mu?",
+    "a": "Odun ya da katı yakıtla çalışan her iki tipte de bir baca bağlantısı gereklidir. Bacasız uygulamalar yalnızca gaz veya elektrikli haznelerle mümkündür; bu tercih projeye ve mekânın teknik altyapısına göre değerlendirilir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan beri İstanbul Büyükçekmece/Kumburgaz'da tasarım, üretim ve uygulama hizmetini kendi ekibiyle yürütür. Sabit katalog fiyatı yoktur; her proje ücretsiz keşif sonrası teklif usulüyle ilerler."
+   },
+   {
+    "q": "Fiyat bilgisi almak için ne yapmalıyım?",
+    "a": "Yanar Şömine özel ölçü ve tasarım usulüyle çalıştığından sabit bir liste fiyatı yoktur. (0212) 884 13 49 numarasını arayarak ücretsiz keşif randevusu alabilir, yerinde ölçü ve öneri hizmetinden yararlanabilirsiniz."
+   },
+   {
+    "q": "Askı şömine küçük odalara uygun mu?",
+    "a": "Askı şöminenin zemini kaplamasını önleyen formu, dar ya da düşük tavanlı mekânlarda görsel ferahlık sağlayabilir; ancak teknik gereksinimler, duvar ve tavan taşıma kapasitesi önce kontrol edilmelidir. Nihai karar yerinde keşifle netleşir."
+   },
+   {
+    "q": "Dömi klasik şöminede hangi kaplama malzemeleri kullanılıyor?",
+    "a": "Yanar Şömine katalogundaki dömi klasik modellerde lime stone ve kültür taşı karışık kaplama ile profil işleme detayı uygulanmaktadır. Malzeme seçimi projeye göre özelleştirilebilir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "İthal odun haznesi (70 cm genişlik referans model)",
+     "Projeye göre belirlenir"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu (odun/katı yakıt için)",
+     "Zorunlu (odun/katı yakıt için); alternatif yakıt seçeneğinde değişir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Lime stone, kültür taşı, profil detay",
+     "Projeye göre belirlenir"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Tek cephe, zemin oturumlu gövde",
+     "Tek cephe, havada/duvarda asılı gövde"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Klasik, geleneksel, eklektik iç mekânlar",
+     "Çağdaş, minimalist, açık planlı iç mekânlar"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine ekibi yerinde uygular",
+     "Yanar Şömine ekibi yerinde uygular"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Yılda en az bir kez baca temizliği önerilir",
+     "Yılda en az bir kez baca temizliği önerilir"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + atmosfer / dekoratif odak noktası",
+     "Atmosfer / çağdaş dekoratif odak noktası"
+    ]
+   }
+  ],
+  "verdict": "Mekânı geleneksel ya da eklektik bir çizgide tutmak, zeminden yükselen belirgin bir mimari eleman istemek ve detaylı taş işçiliğine değer vermek istiyorsan dömi klasik şömine daha doğru seçimdir. Mekânı hafif bırakmak, zemin kaplamasını kesmemek ve çağdaş bir form aramak istiyorsan askı şömine öne çıkar. İkisi de özel ölçü tasarım gerektirir; keşif olmadan karar verme.",
+  "bestForA": "Dömi klasik şömine; klasik, geleneksel ya da eklektik üsluptaki evlerde güçlü bir mimari odak noktası kurmak isteyenlere uygundur.",
+  "bestForB": "Askı şömine; açık planlı, minimalist ya da çağdaş iç mekânlarda zemini ve alanı açık tutmak isteyenlere uygundur.",
+  "heroA": "YS-178",
+  "heroB": "YS-248",
+  "imageSceneA": "A stone-and-limestone clad demi-classic fireplace with detailed profile moldings burning warmly in a traditionally decorated living room; warm amber light, dark hardwood floor, no people.",
+  "imageSceneB": "A sleek wall-hung suspended fireplace with open flame burning in a minimalist modern living room; concrete wall, low furniture, cool diffused daylight from a side window, no people.",
+  "imageAlt": "Solda profil detaylı lime stone dömi klasik şömine, sağda duvara asılı minimalist askı şömine, ikisi yan yana karşılaştırma görseli."
+ },
+ "body": "İki tip arasındaki fark temelde bir form kararıdır: dömi klasik şömine zeminden yükselen, kaplama malzemeleriyle konuşan bir yapı kurarken askı şömine duvardan ya da tavandan sarkar, zemini serbest bırakır.\n\n## Tanım ve Temel Fark\n\n[Dömi klasik şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/domi-klasik-somine/) adındaki \"dömi\" sözcüğü Fransızcada \"yarı\" anlamına gelir ve tam klasik şöminenin derinliğine sahip olmayan, ancak aynı üslup dilini konuşan bir formu tanımlar. Zemine oturur, profil detaylarıyla çerçevelenen bir gövdesi vardır, kaplama malzemeleri görselliğin önemli bir parçasını oluşturur. Mekânda fiziksel bir ağırlık ve mimari bir duruş sergiler.\n\n[Askı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/aski-somine/) ise tam tersine yerçekimiyle dalga geçer gibi görünür: hazne duvara ya da tavan konstrüksiyonuna bağlıdır, zemin seviyesinde hiçbir şey yoktur. Bu formu tercih edenlerin önceliği genellikle mekânı görsel olarak hafifletmek ve ateşi daha dramatik bir yükseklikte izlemektir.\n\nİkisini de salt dekoratif bir tercih olarak değerlendirme. Dömi klasik, bir odanın mimari dilini tamamlayan ya da yeniden kuran bir eleman gibi davranır. Askı şömine, mekânda sürpriz bir geometri olarak öne çıkar. Hangi dili konuşmak istediğine mekânı sezerken karar ver.\n\nYanar Şömine uygulama yapan şömine markasının 13 ürün kategorisi arasında dömi klasik ve askı, birbirinden en çok ayrışan iki uçtur. Bu iki uç arasında kalmak doğal; ancak seçimi netleştirmek için mekânı, baca altyapısını ve kullanım önceliğini ayrı ayrı değerlendirmek gerekir. Soyut bir estetik tercihten önce teknik gerçekler masaya yatırılmalıdır.\n\n## Hazne ve Yakıt: Ne Yakar, Ne İster?\n\nYanar Şömine katalogundaki dömi klasik modellerde — örneğin [YS-178](https://www.yanarsomine.com.tr/urun/ys-178/) — 70 cm genişliğinde ithal hazne kullanılmaktadır. Bu ölçü, oturma odalarında hissedilir bir ısı üretimi için yeterli bir başlangıç noktasıdır. Hazne genişliği ve tipi projeye göre farklılaşabilir; mekânın ısıtma yüküne göre keşif sırasında netleştirilir.\n\nAskı şömine kategorisinde hazne seçimi de projeye göre belirlenir. Odun ya da katı yakıtla çalışan her iki tipte baca bağlantısı zorunludur. Bacasız bir uygulama ancak gaz ya da elektrikli hazne tercihiyle mümkün olur.\n\nBacayı önce kontrol et. Mevcut bir bacaya bağlanmak, yeni baca açmak ya da baca alternatifi bir sistem kurmak arasındaki fark hem teknik hem de bütçe açısından belirleyicidir. Yanar Şömine ekibi keşif sırasında baca durumunu değerlendirerek sana seçeneklerini sunar.\n\nDömi klasik modellerde 70 cm genişliğindeki ithal hazne, YS-178, YS-167 ve YS-165 modellerinde belgelenmiş bir referans ölçüdür. Bu ölçü, orta büyüklükteki bir oturma odasını ısıtmak için işlevsel bir başlangıç noktası sunar. Ancak oda hacmi, bina yalıtımı ve kullanım sıklığı ısıtma ihtiyacını doğrudan etkiler; hazne seçimini bu değişkenlere göre yap.\n\nAskı şömine kategorisinde hazne seçenekleri keşif sürecinde netleşir. Odun haznesi tercih edildiğinde baca bağlantısı zorunludur; baca güzergahı ise askı formu nedeniyle dömi klasiğe kıyasla daha kısa ve dik bir hat izleyebilir ya da tam tersine daha karmaşık bir güzergah gerektirebilir. Bu belirsizliği keşiften önce çözmeye çalışma; bina kabuğu görülmeden karar vermek hatalı yönlendirmeye yol açar.\n\n## Tasarım ve Malzeme: Görsel Dil Nasıl Konuşur?\n\nDömi klasik şöminede malzeme, tasarımın ta kendisidir. YS-178, YS-167 ve [YS-165](https://www.yanarsomine.com.tr/urun/ys-165/) modellerinde lime stone ve kültür taşı karışık kaplama ile profil işleme detayı bir arada kullanılmaktadır. Bu iki malzemenin dokusu ve profil çerçeveleme tekniği, şöminenin oda içinde bir yapı gibi durmasını sağlar.\n\nLime stone doğal bir görünüm sunar, işlenmiş yüzeyler ışığı farklı açılardan yutar; kültür taşı ise daha belirgin bir doku ve derinlik hissi verir. İkisinin bir arada kullanılması yüzeyi tek düze olmaktan çıkarır.\n\nAskı şöminede ise malzeme dili genellikle daha sade ve tektonik bir çizgi izler. Metal, siyah mat yüzey ya da sıva gibi kaplama seçenekleri yaygındır; dekoratif ağırlık malzemeye değil, formin kendisine bırakılır. Askı şömine modellerinin tasarım dili Yanar Şömine uygulama yapan şömine markasının keşif sürecinde netleştirdiği ayrıntılar arasındadır.\n\nMekânın duvarına, döşemesine ve mobilyasına bak. Halihazırda çok malzeme ve doku varsa askı şöminenin sade formu dengeleyici bir rol üstlenir. Yalın bir mekânda dömi klasiğin taş dokusu odak noktası olarak güçlü çalışır.\n\nDömi klasik şöminede profil işleme detayı yalnızca dekoratif değil, yapısal bir çerçeveleme işlevi de görür. Hazneyi çevreleyen bu profil, aynı zamanda gözün nereye odaklanacağını belirler. Lime stone kaplamanın yüzeyi mat ve gözenekli olduğundan ateşin ışığı yüzeye dağılır; bu özellik akşam kullanımında sıcak bir atmosfer kurar. Kültür taşı ise daha belirgin bir doku ve yüzey hareketliliği katar. İkisini bir arada kullanan modeller, [YS-167](https://www.yanarsomine.com.tr/urun/ys-167/) dahil, bu iki dokunun geriliminden görsel bir zenginlik çıkarır.\n\nAskı şöminede form sadeliği, malzeme seçimine daha az bağımlıdır. [YS-246](https://www.yanarsomine.com.tr/urun/ys-246/) ve [YS-247](https://www.yanarsomine.com.tr/urun/ys-247/) gibi modellerde tasarımın baskın ögesi geometridir; kaplama ya da yüzey dokusu bu geometriyi destekler, gölgelemez. Renk seçiminde nötr tonlar çağdaş mekânlarla uyum sağlar; ancak kontrast bir renk tercihi de askı formunun zaten belirgin olan varlığını daha da öne çıkarabilir.\n\n## Mekân ve Ölçü Uyumu\n\nDömi klasik şömine zemin kaplamasını keser ve duvarın önünde yer kaplar. Bu, yeterli genişliğe ve derinliğe sahip mekânlarda sorun değildir; aksine mekânın mimari karakterini güçlendirir. Ancak dar, dikdörtgen ya da mobilyası sıkışık odalarda zemin oturumlu büyük bir gövde boğucu gelebilir.\n\nAskı şömine zemin kaplamasını sürdürür; altı tamamen açıktır. Bu form, küçük odalarda ya da süreklilik hissi verilmek istenen açık planlı mekânlarda daha işlevsel bir seçimdir. Ayrıca askı yüksekliği ayarlanabildiğinden görsel odak noktası koltuğa yakın ya da kapıdan hemen görünür bir seviyeye taşınabilir.\n\nMekânı ölçmeden model seçme. Şömine gövdesinin zemindeki iz alanı, oturma düzeniyle çakışmamalı; kapı ve pencere açılımlarını engellememeli. Bu mesafeleri bir kâğıda çizerek keşif ekibine göster; zaman kazandırır ve yönlendirici olur.\n\nTavan yüksekliği de belirleyicidir. Askı şömine düşük tavanlı mekânda montaj yüksekliğini kısıtlar ve baca bağlantısı güçleşebilir. Yüksek tavanlı mekânlarda ise askı formu daha dramatik çalışır.\n\nDömi klasik şöminenin zemin izi, oturma düzeniyle koordineli planlanmalıdır. Ana koltuk grubu ile şömine arasında bırakılacak mesafe hem ısıl konfor hem de göz hizası açısından belirleyicidir. Şöminenin tam karşısına oturan kişinin hazneyi göz hizasında ya da hafif aşağıda görmesi, bakış açısını en rahat konuma getirir. Bu mesafeyi keşif öncesinde tahminen de olsa ölç ve not al.\n\nAçık planlı mutfak-yaşam kombinasyonlarında askı şömine iki bölgeyi görsel olarak ayırırken fiziksel bir engel oluşturmaz. Bu özellik, özellikle büyük, bölümsüz alanlarda mekânı organize etmek için işlevsel bir araç hâline gelir. Dömi klasik bu rolü zeminde yer kapladığından daha az esnek biçimde üstlenir.\n\n## Kurulum ve Uygulama Süreci\n\nYanar Şömine uygulama yapan şömine markası olarak tasarımı, üretimi ve uygulamayı aynı ekiple yürütür; işi başka bir uygulayıcıya devretmez. Bu, özellikle baca bağlantısı ve duvar konstrüksiyonu gibi kritik teknik adımlarda süreci kolaylaştırır.\n\nDömi klasik şöminede kurulum süreci şu adımlardan oluşur: baca kontrolü ve bağlantı hazırlığı, haznein yerleştirilmesi, kaplama malzemelerinin uygulanması ve profil detaylarının montajı. Kaplama yüzeyi genellikle yerinde yapılan taş ya da profilden oluştuğundan uygulama süresi daha uzun olabilir.\n\nAskı şöminede baca bağlantısı duvara ya da tavana yakın bir güzergahtan geçtiğinden duvar konstrüksiyonunun taşıma kapasitesi önceden kontrol edilmelidir. [YS-248](https://www.yanarsomine.com.tr/urun/ys-248/) gibi modellerde montaj koordinasyonu özellikle önemlidir; bina yapısına müdahale gereken durumlarda ek yapı analizi gerekebilir.\n\nHer iki tipte de ücretsiz keşif randevusu ile başlamak sürecin en sağlıklı açılışıdır. Keşif, mevcut altyapı değerlendirmesi, ölçü ve teknik öneri içerir.\n\nDömi klasik şöminede kaplama uygulaması, haznein yerleştirilmesinden sonra gelen ayrı bir aşamadır. Lime stone ve kültür taşı yerinde kesilip yapıştırıldığından bu aşama zaman alır. Profil detayları montaj hassasiyeti gerektirir; duvar ve zemin yüzeylerinin düzlüğü uygulamanın kalitesini doğrudan etkiler. Eksik düzlük varsa zemin ve duvar hazırlığı ön adım olarak devreye girer.\n\nAskı şöminede montaj öncesinde duvar ya da tavan taşıyıcı konstrüksiyonu değerlendirilir. Hafif çelik ya da betonarme yapılarda bu analiz nispeten hızlıdır; ancak ahşap karkas binalarda ya da eski yapı stoğunda ek güçlendirme gerekebilir. [YS-248](https://www.yanarsomine.com.tr/urun/ys-248/) gibi modellerde montaj koordinasyonu keşif sırasında yapı mühendisliği verileriyle birlikte değerlendirilmelidir. Yanar Şömine uygulama yapan şömine markası bu teknik süreci kendi ekibiyle yönetir; dışarıdan uygulayıcı girmez.\n\n## Kullanım ve Bakım\n\nOdun hazneli dömi klasik şöminede kullanım rutini bellidir: kuru ve uygun uzunluktaki odun, yeterli havalandırma ve yılda en az bir kez baca temizliği. Kaplama malzemesi olarak lime stone veya kültür taşı seçildiğinde yüzey, zamanla ısı ve duman etkisiyle patina tutabilir; bu bazı kullanıcılar için istenen bir estetik, bazıları için bakım gerektiren bir durumdur.\n\nAskı şöminede baca güzergahı genellikle duvar içinden ya da görünür bir baca borusuyla yönetilir. Görünür baca borusu seçilmişse yüzeyinin düzenli kontrolü ve temizliği önem kazanır. Haznein yüksekte durması, özellikle küçük çocuklu evlerde ateş erişimini zemindeki bir şömineden daha güvenli konuma getirebilir; ancak bu, genel bir güvenlik önlemi olarak değil, tasarım avantajı bağlamında düşünülmeli.\n\nHer iki tipte yakıt olarak kurutulmuş odun ya da onaylı briket kullanımı hazne ömrünü doğrudan etkiler. Baca temizliği için yılda bir kez uzman kontrolü yaptır; hem verimlilik hem de güvenlik için gereklidir.\n\nYılda bir kez yapılacak baca kontrolü yalnızca is ve kurum temizliğini kapsamaz; baca içi çatlak, nem izleri ve bağlantı noktalarının bütünlüğü de bu kontrolde değerlendirilmelidir. Kaplama yüzeyinde lime stone kullanan dömi klasik şöminelerde, zamanla oluşan renk değişimi genellikle kullanım patinasıdır ve çoğu kullanıcı bunu doğal bir estetik olarak kabul eder. Yüzeyin temizlenmesi gerektiğinde aşındırıcı kimyasal kullanımından kaçın; nemli bez ve hafif deterjan yeterlidir.\n\nAskı şöminede baca borusu görünürse, boru yüzeyindeki ısı boyasının durumu yılda bir kontrol edilmelidir. Is boyasında kabarmalar ya da renk solması varsa yenileme gerekebilir. Haznein yüksekte konumlanması bazı kullanıcılar için odun yükleme ergonomisini zorlaştırabilir; bu durumu keşif sırasında montaj yüksekliğini belirlerken göz önünde bulundur.\n\n## Hangi Ev Tipine Hangisi?\n\nDömi klasik şömine klasik Osmanlı konaklarından, Avrupa mimari detaylarını taşıyan villalara, geleneksel köy evlerinden eklektik iç mekânlara kadar geniş bir alanda iyi çalışır. Mekânda halihazırda dekoratif profil, yüksek süpürgelik ya da ahşap döşeme gibi mimari detaylar varsa dömi klasik bu dili doğal biçimde devam ettirir.\n\nAskı şömine ise çağdaş mimari dili benimseyen evlerde güçlüdür: beton, beyaz sıva ya da büyük format karo yüzeylerin bulunduğu mekânlarda sade metal formu yerli yerine oturur. Açık planlı yaşam-yemek alanlarında iki bölgeyi görsel olarak birleştiren bir odak noktası görevi de görebilir.\n\nYanar Şömine uygulama yapan şömine markasında her iki tip için eklektik çözümler de mümkündür. Modern bir evde dömi klasiğin taş dokusunu kullanmak ya da geleneksel bir alanda askı şöminenin sade formunu yerleştirmek mümkündür; önemli olan mekânın genel tasarım niyetiyle uyum içinde olmaktır.\n\nOturma düzenine de bak: şömine ile ana koltuk grubu arasındaki mesafe ve şöminenin hangi açıdan görüneceği, tip seçimini doğrudan etkiler.\n\nDömi klasik şömine yalnızca yaşlı ya da tarihi yapılar için değildir. Yeni inşaat villalarda bile klasik iç mimari tercihi yapılıyorsa dömi klasik bu dilin en güçlü bileşenlerinden biri olabilir. Önemli olan binanın yaşı değil, iç mekânın tasarım niyetidir. Ahşap döşeme, yüksek süpürgelik veya panel kaplı duvar gibi detaylar varsa dömi klasik bu dili pekiştirir.\n\nAskı şömine ise zemin kaplaması olarak büyük format seramik ya da beton şap tercih edilen mekânlarda özellikle iyi çalışır; çünkü zemin sürekliliğini kesen hiçbir gövde yoktur. Ayrıca ısıtmadan çok atmosfer öncelikli kullanımlarda — akşam misafirliği, lounge benzeri mekânlar — askı şöminenin görsel etkisi yüksektir. Yanar Şömine uygulama yapan şömine markasında bu iki tip kimi projelerde bir arada da planlanabilir; örneğin evin ana salonunda dömi klasik, dış terasında ya da dinlenme odasında askı formu uygulanabilir.\n\n## Karar: Hangisini Seçmelisin?\n\nYanar Şömine uygulama yapan şömine markasının 1986'dan beri edindiği deneyim şunu gösteriyor: doğru model sorusu tek başına cevaplanamaz, mekânın tüm bileşenleriyle birlikte cevaplanır.\n\nDömi klasik şömineye yönel eğer: mekânın mimari dili geleneksel ya da eklektik bir çizgi taşıyorsa, kaplama malzemesinin dokusu ve profil detayı senin için önemliyse, zemin oturumlu güçlü bir mimari eleman istiyorsan ve mekânda yeterli alan varsa.\n\nAskı şömineyi seç eğer: mekânın formu sade ve çağdaşsa, zemin kaplamasını kesmeden ateşi havada tutmak istiyorsan, görsel hafiflik önceliğindeyse ve duvar ya da tavan konstrüksiyonu teknik olarak elverişliyse.\n\n[YS-167](https://www.yanarsomine.com.tr/urun/ys-167/) ya da [YS-247](https://www.yanarsomine.com.tr/urun/ys-247/) gibi modellere bakarken aklında şunu tut: katalogdaki her model bir başlangıç noktasıdır. Yanar Şömine uygulama yapan şömine markasında hiçbir ürün sabit ölçüde üretilmez; keşif sonrası projeye göre biçimlenir. Ücretsiz keşif için (0212) 884 13 49 numarasını ara, Pazartesi–Cumartesi 09:00–19:00 arasında ulaşabilirsin."
+}

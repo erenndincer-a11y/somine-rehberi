@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Dömi Klasik Şömine mi Elektrikli Şömine mi? Hangisi Sizin Evinize Uygun?",
+  "description": "Dömi klasik ve elektrikli şömine arasında kararsızsanız bu karşılaştırma tam size göre. Baca, kurulum, tasarım ve kullanım farkları somut örneklerle.",
+  "keyPoints": [
+   "Dömi klasik şömine gerçek ateş ve kalıcı malzeme sunarken elektrikli şömine baca gerektirmeden her mekâna uyum sağlar.",
+   "İki tip arasındaki temel fark yakıt ve baca zorunluluğudur; bu fark kurulum sürecini, mekân seçimini ve bakım alışkanlıklarını doğrudan etkiler.",
+   "Yanar Şömine uygulama yapan şömine markası olduğundan her iki tipte de sabit bir katalog fiyatı yoktur; teklif ve ücretsiz keşif usulüyle çalışılır.",
+   "Hangi tipi seçerseniz seçin, tasarım ve uygulama süreçleri Yanar Şömine ekibi tarafından baştan sona yerinde yönetilir."
+  ],
+  "faq": [
+   {
+    "q": "Dömi klasik şömine ile elektrikli şömine arasındaki temel fark nedir?",
+    "a": "Dömi klasik şömine odun yakar, gerçek ateş üretir ve duman atışı için bacaya kesinlikle ihtiyaç duyar. Elektrikli şömine ise herhangi bir baca veya boru bağlantısı gerektirmez; elektrik prizine bağlanarak çalışır ve alev görünümü simüle eder."
+   },
+   {
+    "q": "Bacası olmayan bir dairede dömi klasik şömine yaptırabilir miyim?",
+    "a": "Hayır. Dömi klasik şömine odun ya da biyoyakıt üzerine kurulu sistemlerde duman ve yanma gazlarının tahliyesi için çalışan bir baca veya boru hattı zorunludur. Mevcut bacayı önce bir uzman aracılığıyla kontrol ettirin; baca yoksa elektrikli şömine daha uygun bir alternatiftir."
+   },
+   {
+    "q": "Elektrikli şömine gerçekten ısıtır mı?",
+    "a": "Elektrikli şömineler çoğunlukla ısıtmaktan çok atmosfer yaratmak amacıyla tercih edilir. Küçük bir mekânı destekleyici düzeyde ısıtabilecek modeller olsa da birincil ısınma kaynağı olarak planlanmaları önerilmez; karar verirken bunu göz önünde bulundurun."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece-Kumburgaz'da faaliyet göstermekte, tasarım ve üretimin yanı sıra kurulumu da kendi ekibiyle yerinde gerçekleştirmektedir. Sabit katalog fiyatı yoktur; her proje ücretsiz keşif ve ölçüm sonucunda teklif aşamasına geçer."
+   },
+   {
+    "q": "Kurulum süreci nasıl işliyor, farklı bir uygulayıcı mı geliyor?",
+    "a": "Hayır. Yanar Şömine tasarım, üretim ve uygulamayı aynı ekiple yürütür; işi başka bir uygulayıcıya devretmez. Önce ücretsiz keşif yapılır, mekân ölçülür, ardından size özel proje hazırlanır ve montaj Yanar Şömine ekibi tarafından gerçekleştirilir."
+   },
+   {
+    "q": "Fiyat almak için ne yapmam gerekiyor?",
+    "a": "Her iki tipte de ürünler özel ölçü ve tasarım olduğundan sabit fiyat yoktur. (0212) 884 13 49 numaralı telefonu arayarak veya yanarsomine.com.tr üzerinden ücretsiz keşif randevusu alabilirsiniz; Pazartesi-Cumartesi 09:00-19:00 saatleri arasında ulaşabilirsiniz."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun yakan ithal hazne (70–120 cm arası seçenekler)",
+     "Elektrikli alev simülasyonu, prize bağlı çalışır"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu; mevcut baca veya özel boru hattı gerekir",
+     "Gerekmiyor; baca veya boru bağlantısı aranmaz"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Mermer, granit, doğal taş, traverten, Lime Stone kombinasyonları",
+     "Limra taşı, mermer, doğal taş, pres tuğla, ahşap küpeşte kombinasyonları"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Profil işlemeli, dömi klasik çerçeve; köşe veya düz gömme seçenekleri",
+     "Yan camlı, köşe açılımlı veya barbekü entegreli seçenekler; rustik veya modern görünüm"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Bacası olan veya baca yapılabilecek villa, köy evi, rezidans, zemin katlı daire",
+     "Baca imkânı olmayan her mekân: daire, kış bahçesi, otel odası, ofis"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine ekibi tarafından yerinde; baca bağlantısı ve duvar entegrasyonu dahil",
+     "Yanar Şömine ekibi tarafından yerinde; elektrik bağlantısı ve gövde montajı dahil"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Yılda en az bir kez baca temizliği; hazne ve yanma odası düzenli kontrol",
+     "Mekanik parça yok; periyodik dış yüzey temizliği yeterli"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + atmosfer; mekânı aktif olarak ısıtır",
+     "Öncelikle atmosfer; destekleyici hafif ısı üretebilir"
+    ]
+   }
+  ],
+  "verdict": "Bacası olan veya baca yapılabilecek bir mekânda yaşıyorsanız ve gerçek ateşin hem ısısını hem görüntüsünü istiyorsanız dömi klasik şömine doğru seçimdir. Baca imkânınız yoksa, kiralık veya apartman dairesinde oturuyorsanız ya da kurulumu hızlı tutmak istiyorsanız elektrikli şömine daha pratik ve uygulanabilir bir çözümdür. Her iki tipte de Yanar Şömine uygulama yapan şömine markası anlayışıyla çalışır; projeniz keşif sonrası şekillenir.",
+  "bestForA": "Bacası olan veya baca yapımına uygun villalarda, müstakil evlerde ve zemin katlı dairelerde gerçek ateş deneyimi ve kalıcı ısıtma isteyen ev sahipleri için.",
+  "bestForB": "Baca bağlantısı mümkün olmayan her tipte mekânda — özellikle apartman dairelerinde, kış bahçelerinde ve ofislerde — atmosfer öncelikli kullananlar için.",
+  "heroA": "YS-160",
+  "heroB": "YS-255",
+  "imageSceneA": "A corner fireplace clad in Lime Stone and black granite, flames visible through the wide 120 cm firebox, set in a warm living room with low evening lighting, dark hardwood floor, and a linen armchair nearby. No people.",
+  "imageSceneB": "A rustic corner electric fireplace with travertine marble and natural stone cladding, wooden handrail, simulated amber flames glowing softly, placed in a bright winter garden with large glass walls and potted plants. No people.",
+  "imageAlt": "Sol tarafta mermer kaplamalı dömi klasik odun şöminesi, sağ tarafta doğal taş ve ahşap detaylı elektrikli köşe şöminesi; iki tip yan yana karşılaştırmalı yerleşim."
+ },
+ "body": "İkisi arasında doğru seçim büyük ölçüde evinizde çalışan bir baca olup olmadığına bağlıdır.\n\nBu tek cümle çoğu soruyu yanıtlar aslında. Ama karar o kadar basit değil; tasarım beklentiniz, mekânın kullanım biçimi ve kurulum sürecine ne kadar hazır olduğunuz da denkleme giriyor. Dömi klasik şömine ile elektrikli şömine birbirinin rakibi değil, farklı ihtiyaçlara verilen farklı yanıtlar. Aşağıda her iki tipi somut ürünler ve gerçek kurulum koşulları üzerinden karşılaştırıyoruz.\n\n## Temel Fark: Gerçek Ateş mi, Simüle Alev mi?\n\nDömi klasik şömine odun yakar. Haznede gerçek bir yanma gerçekleşir; ısı ve duman ortaya çıkar. Bu durum hem şöminenin en büyük avantajı hem de beraberinde gelen bütün teknik gereksinimlerin kaynağıdır. Baca olmadan dömi klasik şömine kurulamaz; bu bir tercih meselesi değil, fiziksel bir zorunluluktur.\n\nElektrikli şömine ise alevi simüle eder. İçinde odun ya da kor yoktur; görsel etki elektrikle üretilir. Baca veya boru hattına gerek duyulmaz, sadece bir prize ihtiyaç vardır. Bu fark iki tipin kurulum gereksinimlerini, bakım alışkanlıklarını ve uygun olduğu mekân türlerini köklü biçimde ayırır.\n\nHer iki tip de Yanar Şömine uygulama yapan şömine markasının üretim anlayışıyla mekâna özel olarak tasarlanır ve üretilir. Standart bir kutu açıp yerleştirme söz konusu değil; her proje bağımsız ele alınır.\n\nDömi klasik şöminede yanma odası seçimi de bu farkı pekiştirir. Haznedeki ateş odaya doğrudan ısı yayar; duvarlar, tavan ve zemin bu ısıyı emerek mekânı uzun süre sıcak tutar. Elektrikli şöminede bu ısı birikimi olmaz. Cihaz kapatıldığında etki anında sona erer. Hangisini seçeceğinize karar verirken bu davranış farkını kullanım alışkanlıklarınızla birlikte değerlendirin.\n\n## Hazne ve Yakıt: Ne Yakıyor, Nasıl Çalışıyor?\n\nDömi klasik şömineye baktığınızda haznede gerçekten yanan odun görürsünüz. [YS-160](https://www.yanarsomine.com.tr/urun/ys-160/) modelinde 120 cm genişliğinde asansör kapaklı bir ithal hazne kullanılmış; bu ölçü büyük salonlar için ciddi bir ısıtma kapasitesi anlamına gelir. [YS-188](https://www.yanarsomine.com.tr/urun/ys-188/) modelinde 75 cm, [YS-191](https://www.yanarsomine.com.tr/urun/ys-191/) modelinde 70 cm genişliğinde ithal hazne tercih edilmiş. Hazne genişliği hem yaktığınız odunun boyutunu hem de ortama yayılan ısı miktarını doğrudan etkiler; mekânınızla orantılı bir hazne seçmek için ölçüm şarttır.\n\nElektrikli şöminede hazne yoktur; yanma da yoktur. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) gibi modellerde gözünüze çarpan alev görüntüsü bir simülasyon. Bu modelde ithal hazne yerine elektrik bağlantısı esas alınmış; dış cephe traverten mermer, doğal taş ve pres tuğla kombinasyonuyla tasarlanmış. Elektrikli şöminenin işlevi öncelikle atmosfer kurmaktır; ısıtma ikincil ve sınırlı kalır. Birincil ısınma kaynağı olarak planlamayın.\n\nHazne seçimi yalnızca estetik bir tercih değildir. 70 cm ile 120 cm arasındaki fark, saatte ortama verilen ısı miktarını, kullanılan odun boyutunu ve yanma süresini doğrudan etkiler. Büyük hazneli modeller daha uzun süreli ve güçlü yanma sağlar; ancak havalandırma ve baca kapasitesi de buna uygun olmalıdır. Keşif aşamasında hazne ve baca çapı birlikte değerlendirilir; bu ikisinin uyumsuz olduğu projelerde verim ciddi biçimde düşer. Elektrikli tarafta ise \"kapasite\" kavramı yerini \"görsel etki alanı\"na bırakır; gövde boyutu mekânın oranlarıyla orantılı seçilir.\n\n## Baca Gereksinimi: Önce Bunu Çözün\n\nBaca meselesini atlamak en sık yapılan hatadır. Model seçmeye başlamadan önce evinizde çalışan bir baca olup olmadığını kontrol edin. Varsa kullanıma uygun mu, yeterince geniş mi, iyi çekiyor mu; bunları bir uzmanla birlikte değerlendirin. Yoksa baca yapılabilecek bir konum var mı?\n\nDömi klasik şömine için tüm bu sorulara olumlu yanıt vermeniz gerekiyor. Çalışmayan ya da dar bir baca, ne kadar güzel bir şömine tasarlarsanız tasarlayın, gerçek ateşle kullanımı engeller. Duman odaya dolar; bu hem tehlikeli hem de konforsuzdur. Bacayı önce kontrol et, ardından model aşamasına geç.\n\nElektrikli şöminede bu süreç tamamen devre dışı kalır. Baca durumu ne olursa olsun elektrikli şömine kurulabilir. Kiralık dairenizde duvara müdahale edemiyorsanız, apartman yönetmeliği baca açılmasına izin vermiyorsa ya da sadece hızlı ve temiz bir kurulum istiyorsanız elektrikli şömine bu kısıtlamaların hiçbiriyle karşılaşmaz.\n\nBaca durumunu yalnızca \"var mı yok mu\" diye sorgulamak yetmez; varsa kullanıma uygun mu diye de sormalısınız. Uzun süredir kullanılmayan bacalar iç yüzey bozulması, kurum birikmesi veya daralan kesit gibi sorunlar taşıyabilir. Bu sorunlar giderilmeden dömi klasik şömine bağlantısı yapılmamalıdır. Yeni yapılan bir bina söz konusuysa mimari proje aşamasında baca konumu ve çapı şömine tasarımıyla birlikte planlanabilir; bu durum en temiz sonucu verir. Elektrikli şöminede ise baca ile ilgili hiçbir ön koşul yoktur; bu, bina yaşı veya yapı tipi ne olursa olsun kurulumun önünde engel oluşturmadığı anlamına gelir.\n\n## Tasarım ve Malzeme: Dömi Klasik Çerçevesinden Doğal Taşa\n\nDömi klasik şömine görsel dili belirgin ve tarihi bir çizgide durur. Profil işlemeli çerçeveler, mermer ya da granit kaplamalar, köşelerde derinlik yaratan kesim detayları bu tipin ayırt edici özellikleridir. [YS-188](https://www.yanarsomine.com.tr/urun/ys-188/) Smoke Grey mermerinde profil işleme detaylı köşe gömme bir şömine; mekâna resmiyet ve ağırlık katıyor. [YS-191](https://www.yanarsomine.com.tr/urun/ys-191/) ise Cream D'or bej mermer ile Emprador mermer karışımını köşe konumda bir araya getiriyor; renk geçişi daha sıcak ve toprak tonlarına yakın bir atmosfer oluşturuyor.\n\nElektrikli şömineler bu anlamda daha geniş bir tasarım yelpazesi sunabilir. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) rustik bir dil konuşuyor; traverten mermer, doğal taş ve pres tuğladan oluşan cephe, ahşap küpeşteyle tamamlanmış, oturmaklı ve odunluklu bir köşe tasarımına sahip. [YS-259](https://www.yanarsomine.com.tr/urun/ys-259/) ise limra taşı ve mermer karışımı gövdesiyle alt kısmında şömine, üst kısmında barbekü birleşimini sunuyor; kışlık bir terasta veya açık alanlarda kullanım için tasarlanmış. Malzeme seçenekleri her iki tipte de projeye göre belirlenir; Yanar Şömine uygulama yapan şömine markası olarak standart bir kaplama listesi değil, mekânınıza özgü bir öneri sunar.\n\nMalzeme kombinasyonları sadece görsel bir tercih değil, aynı zamanda mekânın uzun vadeli karakterini de belirler. Mermer zamanla patina kazanır; granit çizilmeye karşı dirençlidir; doğal taş ve traverten ise daha organik ve el yapımı bir his verir. Dömi klasik şöminede mermer ve granit kombinasyonları çoğunlukla tercih edilir çünkü bu malzemeler şöminenin yüksek ısısına dayanıklıdır ve uzun ömürlüdür. Elektrikli modellerde ısı maruziyeti çok daha düşük olduğundan malzeme seçenekleri görece daha geniştir; ahşap küpeşte ve pres tuğla gibi sıcaklığa duyarlı yüzeyler de rahatlıkla kullanılabilir. Her iki tipte de Yanar Şömine uygulama yapan şömine markası olarak malzeme seçimi mekânın renk paleti, zemin kaplama türü ve aydınlatma koşullarıyla birlikte değerlendirilir.\n\n## Mekân ve Ölçü Uyumu: Boyutlar Nasıl Belirlenir?\n\nMekânı ölçmeden model seçme. Bu her iki tip için de geçerli ama farklı nedenlerle önem taşır.\n\nDömi klasik şöminede hazne genişliği mekânın hacmiyle orantılı seçilmelidir. Küçük bir salona 120 cm hazne yerleştirmek aşırı ısınmaya ve gürültülü yanmaya yol açabilir; büyük bir salona 70 cm hazne ise yeterli ısıyı sağlamaz. YS-160'taki 120 cm'lik hazne geniş ve yüksek tavanlı mekânlar için düşünülmüş; buna karşın YS-188 veya YS-191'deki daha dar hazneler orta büyüklükteki oturma odalarına daha uygun düşer. Keşif aşamasında bu hesaplama yapılır.\n\nElektrikli şöminede ısıtma kapasitesi belirleyici değildir; atmosfer ve estetik ön plandadır. Mekânın oranlarına göre doğru gövde boyutunu belirlemek yine de önemlidir. [YS-258](https://www.yanarsomine.com.tr/urun/ys-258/) dar alanlar için tasarlanmış bir kış bahçesi modeli olarak öne çıkıyor; alt şömine, üst barbekü organizasyonuyla sınırlı metrekarelerde çift işlev sunuyor. Ölçüm yapılmadan orantı tutmaz; kurulumdan sonra düzeltmek hem zor hem maliyetli olur.\n\nÖlçünün bir diğer kritik boyutu yerleşim konumudur. Şöminenin köşeye mi, duvara mı yoksa mekânın ortasına mı yerleştirileceği hem yapısal hazırlık sürecini hem de görsel ağırlık merkezini etkiler. Dömi klasik şöminede köşe gömme yerleşim, duvarın iki yüzeyini de kullandığı için mekândan alan çalmaz ama baca bağlantısının köşeden çıkışını gerektirir; bu mimari bir öngörü ister. Elektrikli şöminede bu kısıt yoktur; köşe, duvar orta ve hatta serbest konumlandırma seçeneklerinin tamamı uygulanabilir. Yerleşim konumu keşif aşamasında mekânın planı üzerinden belirlenir; bu aşamayı atlatarak model seçmeye kalkmak sizi sonradan zor durumda bırakır.\n\n## Kurulum ve Uygulama Süreci: Nasıl İşliyor?\n\nİki tip arasındaki en önemli pratik fark kurulum sürecinin uzunluğu ve kapsamıdır.\n\nDömi klasik şömine kurulumu baca bağlantısını, duvar içi hazırlamaları ve hazne montajını kapsar. Mekâna göre çeşitli yapı işleri gerekebilir. Bu süreç planlama gerektirir; spontane bir karar değildir. Süreç ne kadar uzun ya da kısa sürer sorusunun yanıtı projeye göre değişir; keşif sonrasında netleşir.\n\nElektrikli şöminenin kurulumu görece daha hızlıdır çünkü baca bağlantısı ve duvar içi kanal açma işlemleri gereksizdir. Gövde montajı ve elektrik bağlantısı ön plandadır. Ancak bu \"daha kolay\" anlamına geldiği söylenmemelidir; Yanar Şömine uygulama yapan şömine markası olarak elektrikli modeller de yerinde ölçüm ve özel üretim sürecinden geçer.\n\nHer iki tipte de tasarım, üretim ve kurulum Yanar Şömine ekibi tarafından baştan sona yürütülür. İş ayrı bir uygulayıcıya bırakılmaz; bu önemli bir ayrıntıdır. Koordinasyon kaynaklı sorunlar yaşanmaz, proje sahipliği tek elde kalır.\n\n## Kullanım ve Bakım: Uzun Vadede Ne Beklemelisiniz?\n\nDömi klasik şöminede bakım döngüsel ve düzenlidir. Yakma sezonunun sonunda baca temizletilmesi gerekir; bu hem verimlilik hem de güvenlik açısından zorunludur. Hazne ve yanma odası kullanım sonrası kül ve kurum bırakır; bunların periyodik olarak temizlenmesi gerekir. Kurutulmuş yakıt kullanımı yaygın bir öneridir; nemli odun baca kirlenmesini hızlandırır. Şömineye düzenli ilgi göstermek hem ömrünü uzatır hem de performansını korur.\n\nElektrikli şöminede bu döngü yoktur. Hareketli ya da ısıya maruz kalan mekanik parça bulunmadığından yıllık bakım gerektiren bir sistem değildir. Dış yüzeyin rutin temizliği yeterlidir; kaplama malzemesine göre mermer ya da doğal taş bakımına özgü standart temizlik ürünleri kullanılır. Kullanıcı açısından en düşük bakım yükünü elektrikli şömine sunar.\n\nUzun vadeli bir perspektifle bakıldığında dömi klasik şömine yıllar boyunca kullanım alışkanlığı isteyen ama karşılığında gerçek ateşin sıcaklığını ve deneyimini veren bir seçimdir. Elektrikli şömine ise müdahalesiz, temiz ve pratik bir atmosfer aracıdır.\n\nDömi klasik şöminede yakıt kalitesi de bakım döngüsünü doğrudan etkiler. Kurutulmuş, düşük nemli odun kullanımı baca kirlenmesini yavaşlatır ve daha temiz bir yanma sağlar. Meşe, kayın ve gürgen gibi sert ağaç türleri daha uzun ve dengeli yanar; reçineli ve ıslak odunlar ise baca duvarında hızlı bir kurum birikimi oluşturur. Bu nedenle yakıt seçimi şöminenin bakım frekansını doğrudan belirler. Yılda bir baca temizliği zorunlu bir başlangıç noktasıdır; ağır kullanımda bu sıklık artabilir. Elektrikli şöminede bu değişkenin hiçbiri geçerli değildir; kullanım yoğunluğu bakım gereksinimini etkilemez.\n\n## Hangi Ev Tipine Hangisi?\n\nŞu senaryoları somut ele alalım.\n\nMüstakil bir villanızda veya bahçeli bir evinizde oturuyorsanız, baca durumunuz uygunsa ve kışın gerçekten şömine başında oturmak istiyorsanız dömi klasik şömine size daha fazlasını verir. Isısını hissedersiniz, ateşin sesini duyarsınız, kokuyu alırsınız. Klasik şömine deneyiminin tamamı burada. Özellikle salon yüksek tavanlıysa ve büyükçeyse [YS-160](https://www.yanarsomine.com.tr/urun/ys-160/) gibi geniş hazneli bir modeli değerlendirmeye alın.\n\nApartman dairesinde, kış bahçesinde veya ofiste oturuyorsanız; baca yapımı mümkün değilse ya da hızlı bir kurulum istiyorsanız elektrikli şömine mantıklı seçimdir. Görsel atmosfer açısından yetersiz kalmaz; özellikle Yanar Şömine uygulama yapan şömine markasının ürettiği doğal taş ve mermer kaplamalı modeller mekâna ciddi bir karakter katar. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) gibi oturmaklı, ahşap küpeşteli bir köşe tasarımı salon ya da kış bahçesinde güçlü bir odak noktası oluşturur.\n\nKışlık açık alan terası veya yüksek tavanı olan bir kış bahçesi söz konusuysa [YS-259](https://www.yanarsomine.com.tr/urun/ys-259/) gibi üst kısmında barbekü entegreli modeller farklı bir kullanım biçimi sunar; tek bir tasarımda hem ateş atmosferi hem pişirme işlevi bir arada düşünülmüş.\n\nAra durum olarak sıklıkla karşılaşılan bir senaryo daha var: Mülk sahibi olduğunuz ama kiraya verdiğiniz ya da dönemsel kullandığınız bir konut. Bu tür mülklerde dömi klasik şöminenin bakım ve denetim gereksinimleri ek bir yük oluşturabilir; kiracının baca temizliğini ve yakıt disiplinini sürdürüp sürdürmeyeceği belirsizdir. Elektrikli şömine bu senaryoda çok daha az risk taşır; kullanım sonrası bırakılan bir sistem değil, kapatıldığında tamamen devre dışı kalan bir atmosfer aracıdır. Yatırım amaçlı veya dönemsel kullanım için düşünülen mülklerde bu pratik fark göz ardı edilmemeli.\n\n## Karar Aşaması: Nereden Başlamalısınız?\n\nModele değil mekâna bakarak başlayın.\n\nÖnce şu iki soruyu yanıtlayın: Bacam var mı ve çalışıyor mu? Yanıt evetse dömi klasik şömine değerlendirmesine geçin. Hayırsa elektrikli seçeneğine yönelin. Emin değilseniz, mevcut durumu bir uzmanla değerlendirmeniz gerekir; bu aşamada Yanar Şömine'nin ücretsiz keşif hizmetinden yararlanın.\n\nKeşif sırasında mekân ölçülür, baca durumu kontrol edilir, kullanım alışkanlıklarınız değerlendirilir ve size özel bir öneri hazırlanır. Yanar Şömine uygulama yapan şömine markası olarak çalıştığından bu görüşme bir katalog seçimi değil, gerçek bir tasarım danışmanlığıdır.\n\n[Dömi klasik şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/domi-klasik-somine/) ve [elektrikli şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/elektrikli-somineler/) göz attıktan sonra mekânınız için hangi yaklaşımın daha uygun olduğunu düşünün. Ardından (0212) 884 13 49 numarasını arayın; Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ücretsiz keşif randevusu alın. Yerinde görüşmeden önce ön fikir almak için yanarsomine.com.tr adresindeki kataloğu inceleyebilirsiniz."
+}

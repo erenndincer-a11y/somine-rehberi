@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Klasik Şömine mi Rustik Şömine mi? Fark, Karar ve Doğru Seçim",
+  "description": "Klasik ve rustik şömine arasında kararsızsanız bu karşılaştırma tam size göre. Malzeme, baca, mekân ve kurulum farkları somut örneklerle.",
+  "keyPoints": [
+   "Klasik şömine simetrik taş işçiliği ve biçimsel çizgisiyle öne çıkarken rustik şömine doku ve malzeme zenginliğiyle daha serbest bir atmosfer kurar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye özgü tasarım üretir; katalogdaki modeller başlangıç noktasıdır, son ürün mekânınıza göre şekillenir.",
+   "İki tip arasındaki en belirleyici fark estetik değil, mekânın tonu ve duvarın taşıyabileceği malzeme ağırlığıdır.",
+   "Ücretsiz keşif hizmetiyle yerinde ölçü ve öneri alarak karar süreci kısalır; model seçmeden önce bu adımı atlamayın."
+  ],
+  "faq": [
+   {
+    "q": "Klasik şömine ile rustik şömine arasındaki temel fark nedir?",
+    "a": "Klasik şömine; simetrik oymalar, belirgin korniş ve kaside profilleriyle biçimsel bir dil kullanır; malzeme genellikle limra taşı veya mermerdir ve oda karakterini baskın biçimde belirler. Rustik şömine ise doku ve yüzey çeşitliliğine odaklanır; taş, kültür taşı veya ahşap kombinasyonlarıyla daha serbest, kırsal bir hava yaratır. Seçim büyük ölçüde evin genel stiline ve duvarın kaldırabileceği görsel ağırlığa bağlıdır."
+   },
+   {
+    "q": "Her iki tip için baca zorunlu mu?",
+    "a": "Odun yakan veya doğalgaz bağlantılı haznelerle kullanılacak her iki tip de baca gerektirir; baca olmayan mekânlarda elektrikli hazne seçeneği devreye girer. YS-227 modeli bu duruma örnek gösterilebilir: limra taşı oymalı klasik bir gövde, elektrikli hazneyle baca ihtiyacını ortadan kaldırır. Mevcut bacanızın durumu ve çapı projeyi doğrudan etkiler; keşif randevusunda baca kontrolünü mutlaka yaptırın."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana faaliyettedir; İstanbul Büyükçekmece/Kumburgaz'da üretim yapar, tasarımdan uygulamaya tüm süreci kendi ekibiyle tamamlar."
+   },
+   {
+    "q": "Fiyat almak için ne yapmam gerekiyor?",
+    "a": "Tüm ürünler özel ölçü ve özel tasarım olduğundan sabit fiyat listesi yoktur. (0212) 884 13 49 numarasını arayarak veya site üzerinden ücretsiz keşif randevusu oluşturarak yerinde ölçü ve teklif alabilirsiniz; hafta içi ve Cumartesi 09:00–19:00 saatleri arasında ulaşabilirsiniz."
+   },
+   {
+    "q": "Montajı kendin yaptırabilir misin, yoksa Yanar Şömine mi yapıyor?",
+    "a": "Yanar Şömine tasarım, üretim ve uygulamayı kendi ekibiyle gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu durum, özellikle hazne yerleşimi ve baca bağlantısı gibi teknik adımlarda sonuçtan doğrudan sorumlu tek bir muhatap olmasını sağlar."
+   },
+   {
+    "q": "Dar bir salona hangi tip daha uygun?",
+    "a": "Dar ve yüksek tavanlı mekânlarda klasik şömine dikey oran avantajıyla duvarla bütünleşik görünür; geniş ama alçak tavanlı kırsal veya yazlık mekânlarda rustik şömine yatay malzeme dokusuyla mekânı doldurmada daha etkilidir. Her iki durumda da mekânı ölçmeden ve keşif yapmadan model seçmeyin."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun veya doğalgaz haznesi (bacalı); elektrikli hazne seçeneği mevcut",
+     "Odun veya doğalgaz haznesi (bacalı); elektrikli hazne seçeneği mevcut"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Yakıtlı haznelerde zorunlu; elektrikli haznede gerekmiyor",
+     "Yakıtlı haznelerde zorunlu; elektrikli haznede gerekmiyor"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Limra taşı, mermer (Emprador, Star Galaxy); el oyması işçilik",
+     "Limra taşı, kültür taşı, siyah granit; oyma ve doku odaklı işçilik"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Simetrik, profilli, korniş ve kaside detaylı biçimsel çizgi",
+     "Serbest doku, malzeme karışımı, kırsal-doğal görünüm"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Klasik, Neo-Klasik, Fransız tarzı iç mekan; yüksek tavanlı salon",
+     "Kırsal ev, yazlık, taş veya ahşap dokulu oda; bağ evi, dağ evi"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine kendi ekibiyle uygular; dışarıya devredilmez",
+     "Yanar Şömine kendi ekibiyle uygular; dışarıya devredilmez"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Yılda bir baca temizliği; taş yüzey periyodik bakım",
+     "Yılda bir baca temizliği; doku yüzeyler toz tutar, düzenli temizlik önerilir"
+    ]
+   },
+   {
+    "label": "Isıtma mı / atmosfer mi",
+    "values": [
+     "Her ikisi de mümkün; hazne seçimine göre belirlenir",
+     "Her ikisi de mümkün; hazne seçimine göre belirlenir"
+    ]
+   }
+  ],
+  "verdict": "Resmi ya da biçimsel bir iç mekan arıyorsanız, duvarınız simetrik taş işçiliğini kaldıracak yüksekliğe ve derinliğe sahipse klasik şömine daha güçlü bir seçimdir. Kırsal, doğayla bütünleşik ya da doku odaklı bir atmosfer istiyorsanız ve mekânınız bu serbestliğe izin veriyorsa rustik şömine daha isabetli sonuç verir. Her iki durumda da nihai kararı vermeden önce ücretsiz keşif hizmetinden yararlanın; ölçü ve mekân analizi olmadan yapılan seçimler sonradan revizyona neden olabilir.",
+  "bestForA": "Klasik şömine; yüksek tavanlı, biçimsel dekorasyonlu, Neo-Klasik veya Fransız tarzı salonlara sahip ev sahipleri için uygundur.",
+  "bestForB": "Rustik şömine; taş veya ahşap dokulu kırsal ev, yazlık, bağ evi veya dağ evi gibi doğal atmosfer arayan mekânlar için uygundur.",
+  "heroA": "YS-201",
+  "heroB": "YS-230",
+  "imageSceneA": "A grand living room with high ceilings and parquet floors; a classic limestone fireplace with symmetrical hand-carved details and Emprador marble inner frame burning with a steady wood fire; warm amber light fills the space, cream walls, heavy drape curtains, no people.",
+  "imageSceneB": "A rustic countryside interior with exposed stone walls and wooden ceiling beams; a textured limestone and black granite fireplace with natural stone surround burning with a wood fire; warm low firelight, earthy tones, linen armchair nearby, no people.",
+  "imageAlt": "Solda simetrik oymalı klasik bir şömine, sağda kültür taşı ve granit detaylı rustik bir şömine; iki farklı iç mekan tarzı yan yana."
+ },
+ "body": "İki tip arasındaki fark sadece görsel tercih meselesi değil; mekânınızın dili, bacanızın durumu ve kullanım alışkanlıklarınız birlikte karar vermenizi gerektirir. Klasik şömine simetri ve biçimsel taş işçiliğiyle kimlik kurarken rustik şömine doku ve malzeme özgürlüğüyle ortam yaratır. Yanar Şömine uygulama yapan şömine markası olarak her iki kategoride de sabit bir katalog değil, mekâna özgü tasarım sunar; bu yüzden karar sürecinde modele değil, mekânınıza bakarak başlamanız gerekir.\n\n## Klasik ve Rustik Şömine: Temel Ayrım Nerede?\n\nKlasik şömine, simetri ve biçimsellik üzerine kuruludur. Korniş, kaside ve pilaster gibi mimari öğeler bir araya gelerek oda içinde bağımsız bir yapı hissi yaratır. Malzeme çoğunlukla limra taşı ya da mermerdir; işçilik oyma tekniğine dayanır ve her detay bir karşılığına sahiptir. Bakışınız şöminenin sol yarısından sağ yarısına geçtiğinde neredeyse aynı formu görürsünüz.\n\nRustik şömine bu simetri baskısını taşımaz. Doku, malzeme çeşitliliği ve doğal yüzeyler ön plana geçer. Limra taşı, kültür taşı, granit veya ahşap kombinasyonları bir arada kullanılabilir; çizgi daha serbesttir, yüzeyler kasıtlı olarak pürüzlü bırakılabilir. Amaç yapıya değil, ortama hizmet etmektir.\n\nBu farkı somutlaştırın: Oturma odanıza \"resmiyet\" mi yoksa \"doğallık\" mı katmak istiyorsunuz? Bu soruya verdiğiniz yanıt, tip seçiminde en kısa yol göstergesidir. Mekânın mobilyasına, duvar kaplamalarına ve tavan yüksekliğine bakın; şöminenin dili buradaki dili takip etmeli, ona rağmen konuşmamalıdır.\n\nBir diğer pratik fark, iki tipin duvar üzerinde kapladığı görsel alandır. Klasik şömine profilli çerçevesiyle duvarda belirgin bir mimari parça olarak öne çıkar; nerede durduğunu net biçimde söyler. Rustik şömine ise duvarla daha organik bir ilişki kurar; kültür taşı veya işlenmemiş granit yüzey, mevcut duvar dokusuna karışabilir ve şömine ile duvarın sınırını kasıtlı olarak belirsizleştirebilir. Hangi etkiyi istediğinize önceden karar verin; bu tercih gövde tasarımını, malzeme seçimini ve hatta hazne konumunu etkiler.\n\n## Hazne, Yakıt ve Baca: Önce Tekniği Çöz\n\nŞömine seçiminde estetik ikinci sıraya düşmeli; baca durumu ve hazne tipi ilk karara yerleşmelidir.\n\nHer iki tip de odun veya doğagaz yakıtlı haznelerle kullanılabilir; bu hazneler baca gerektirir. Bacanız yoksa ya da mevcut bacanız güvenli değilse elektrikli hazne tek seçeneğinizdir. [YS-227](https://www.yanarsomine.com.tr/urun/ys-227/) modeli bunun pratikte nasıl çalıştığını gösterir: limra taşında el oyması, siyah granit çerçeveli bir gövde elektrikli hazneyle eşleştirilmiş; baca olmayan dairelerde bile kurulabilir bir rustik şömine ortaya çıkmıştır.\n\nKlasik şöminelerde hazne boyutları projeye göre belirlenir. [YS-201](https://www.yanarsomine.com.tr/urun/ys-201-klasik-somine/) modelinde 100 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal hazne tercih edilmiş. [YS-205](https://www.yanarsomine.com.tr/urun/ys-205/) ise 120 cm genişliğinde çift taraflı camlı hazneyle üretilmiş; iki mekândan görünebilir bir konfigürasyon kurmak isteyenler için somut bir referanstır.\n\nBacayı önce kontrol et, sonra hazne tipine karar ver; hazne tipini belirledikten sonra gövde tasarımına geç. Bu sırayı tersine çevirirsen sonradan revizyona mecbur kalırsın.\n\nÇift taraflı hazne konfigürasyonu her iki tipte de uygulanabilir. [YS-205](https://www.yanarsomine.com.tr/urun/ys-205/) modelinde 120 cm genişliğinde çift taraflı camlı hazne kullanılmış; bu sayede şömine iki ayrı mekândan izlenebilir hale geliyor. Böyle bir konfigürasyonu düşünüyorsanız duvarın her iki yüzündeki alan ve kullanım senaryosunu keşif aşamasında ayrıntılı aktarın. Hazne genişliği arttıkça baca kesiti ve çekiş hesabı da değişir; bu teknik detayları yerinde ölçüm yapan ekip belirler, tahmini değerlerle çalışılmaz.\n\n## Tasarım Dili ve Malzeme: Her İki Tipin Güçlü Olduğu Yer\n\nKlasik şöminenin malzeme dünyası limra taşı ve mermer etrafında döner. [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/) modelinde iç çerçeve Emprador mermeri, dış gövde el oymalı limra taşından oluşmuş; haznenin üzeri kültür tuğlası kaplamayla tamamlanmış. Bu kombinasyon, klasik şöminenin sadece bir gövde olmadığını, farklı taş dillerini birbirine bağlayan küçük bir mimari parça olduğunu gösterir.\n\nRustik şöminede bu hiyerarşi daha esnektir. [YS-230](https://www.yanarsomine.com.tr/urun/ys-230/) modelinde limra taşının hem klasik hem modern bir dille işlendiği, önden ve arkadan camlı bir konfigürasyon kurulduğu görülür; bu tip mekânın iki ayrı bölgesini tek bir şömine üzerinden birbirine bağlamak isteyenler için işlevsel bir seçenektir. [YS-235](https://www.yanarsomine.com.tr/urun/ys-235/) ise limra taşı ve siyah granit karışımıyla merkezde konumlanan bir tasarım sunar; duvarın bütününü kaplamayan ama odanın odak noktasını belirleyen bir kullanım biçimidir.\n\nMalzeme seçimini yalnızca beğeniye bırakmayın. Mekânınızdaki zemin ve duvar kaplamaları, mobilyanın renk ailesi ve ışık kaynağının yönü taş tonunu etkiler. Keşif aşamasında bu detayları belirt; taş numunelerini gerçek ışıkta değerlendirme şansı bulursun.\n\nMalzeme kombinasyonları her iki tipte de katı kurallarla sınırlı değildir; ancak klasik şöminede farklı taş türlerinin bir arada kullanımı genellikle hiyerarşik bir düzene dayanır: dış gövde ana malzeme, iç çerçeve aksan malzemesidir. [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/) modelinde dış gövde el oymalı limra taşı, iç çerçeve Emprador mermeri olarak seçilmiş; bu iki malzeme tonal bir bütünlük kuruyor. Rustik şöminede bu hiyerarşi daha serbesttir: [YS-235](https://www.yanarsomine.com.tr/urun/ys-235/) modelinde limra taşı ve siyah granit yan yana kullanılmış ve zıt malzeme gerilimi tasarımın odak noktası haline gelmiş. Hangi yaklaşımın mekânınıza uyduğunu belirlemek için zemin kaplamanızın ve mobilyanızın renk tonlarını referans alın.\n\n## Mekân ve Ölçü Uyumu: Boyut Hata Kaldırmaz\n\nKlasik şömine dikey oranlarda güçlüdür. Yüksek tavanlı, geniş duvarlı salonlarda simetrik gövde duvara orantılı biçimde oturur ve mekânı doldurmak yerine odaklar. Alçak tavanlı ya da dar odalarda aynı gövde ağır ve orantısız görünebilir.\n\nRustik şömine bu konuda biraz daha esnektir. Yatay malzeme dokusu ve çizginin serbestliği, onu farklı oran kombinasyonlarına daha kolay adapte eder. Özellikle kırsal evlerde ve yazlık mekânlarda tavan yüksekliğinden bağımsız olarak işlevsel görünümler elde edilebilir.\n\nMekânı ölçmeden model seçme. Şöminenin toplam genişliği, yüksekliği ve duvardan çıkma miktarı; kapı ve pencere açıklıklarına olan mesafesi; mobilya yerleşimiyle çakışma riski — bunların tamamı yerinde ölçümle belirlenir. Yanar Şömine uygulama yapan şömine markası olarak bu ölçümleri keşif aşamasında kendi ekibiyle gerçekleştirir; tahmini rakamlarla çalışılmaz.\n\nŞömine yalnızca duvara yaslanmaz; oda planının bir parçası olur. Bu bütünü görmeden sipariş vermek, montaj aşamasında sürprizle karşılaşmak demektir.\n\nÖlçü yalnızca şöminenin duvara sığıp sığmadığını değil, kullanım konforunu da belirler. Oturma grubunuzun şömineden uzaklığı, ısı dağılımı ve günlük kullanım rahatlığı üzerinde doğrudan etkilidir. Şöminenin tam karşısına oturacak mısınız, yoksa köşede mi konumlanacaksınız? Kapı ve pencere açıklıklarına olan mesafe hava sirkülasyonunu etkiler. Bunların hiçbirini sezgiyle çözmeye çalışmayın; Yanar Şömine uygulama yapan şömine markası olarak yürütülen keşif süreci bu soruların tamamını yerinde ele alır ve ölçüm verileriyle yanıtlar.\n\n## Kurulum ve Uygulama Süreci: Teknik Sorumluluk Nerede?\n\nŞömine kurulumu, mobilya montajından farklıdır. Hazne yerleştirme, baca bağlantısı, ısı yalıtımı ve yangın güvenliği kuralları, her adımın doğru yürütülmesini zorunlu kılar. Bu nedenle uygulayıcının kim olduğu, estetik seçim kadar önemlidir.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım, üretim ve uygulamayı kendi ekibiyle tamamlar; işi başka bir uygulayıcıya devretmez. Bu durum sizi farklı firmalar arasında koordinasyon sorunundan kurtarır. Tasarımı yapan ekip kurulumu da yapar; gerektiğinde sorumluluk tek noktada toplanır.\n\nKlasik şöminede kaplama taşlarının duvarla bütünleşik çalışması, özellikle köşe ve profil geçişlerinde ince bir yerinde işçilik gerektirir. Rustik şöminede doku yüzeyler ve karma malzeme kullanımı da yerinde montaj hassasiyeti ister; taş boyutları ve derzlerin düzeni nihai görünümü doğrudan etkiler. Her iki tip için de bu adımları tasarımı bilen ekipten alın.\n\nÜcretsiz keşif randevusu almak için (0212) 884 13 49'u arayabilirsin; Pazartesi'den Cumartesi'ye 09:00–19:00 arasında ulaşılabilir.\n\nKlasik şöminede kaplama taşlarının köşe profilleri ve korniş geçişleri, yerinde kesim ve birleştirme gerektiren noktalardır. Bu adımlarda tasarımı bilen ekibin uygulama yapması, profil açılarında ve taş birleşim noktalarında süreklilik sağlar. Rustik şöminede ise yüzey dokusunun tutarlılığı, kültür taşı veya granit sıralamalarının denge ve ritmi, uygulama sırasında alınan kararlarla şekillenir. Her iki durumda da tasarım ve uygulama aynı ekipten çıktığında sonuç, öngörülen tasarıma daha yakın durur. Yanar Şömine uygulama yapan şömine markası olarak bu iki aşama hiçbir projede birbirinden ayrılmaz.\n\n## Kullanım Alışkanlıkları ve Bakım\n\nİki tip arasında bakım farkı tasarımdan değil, yüzey dokusundan kaynaklanır.\n\nKlasik şöminede yüzeyler genellikle düzgün, perdahlı ya da oyma detaylıdır. Toz tutma riski oyma köşelerinde yoğunlaşır; yumuşak bir fırça ve doğru taş temizleyici bu alanları korumak için yeterlidir. Yılda bir baca temizliği, yakıtlı hazne kullananlar için standart bir rutin olmalıdır.\n\nRustik şöminede kültür taşı veya işlenmemiş granit yüzeyler daha pürüzlü olduğundan toz ve isi daha kolay tutar. Daha sık yüzey temizliği gerekebilir. Öte yandan bu yüzeylerin küçük darbeler ve çiziklerden etkilenme riski düzgün yüzeylere göre daha düşüktür; pürüzlü doku bu izleri görünmez kılar.\n\nKullanım alışkanlığını da göz önünde bulundur. Şöminenin her gün yakılıp söndürüleceği bir ev ile yılın belirli dönemlerinde kullanılacak bir yazlık, bakım ve hazne seçimi açısından farklı değerlendirme gerektirir. Bu kullanım sıklığını keşif randevusunda belirt; hazne tavsiyesi buna göre şekillenir.\n\nMevsimlik kullanım söz konusuysa hazne ve baca bakım planı da buna göre kurulmalıdır. Uzun süre kullanılmayan şöminelerin bacaları nem ve kuş yuvalanması gibi sorunlara açık hale gelir; sezonu açmadan önce baca kontrolü yaptırmak zorunludur. Klasik şöminede mermer veya limra taşı yüzeyler nem ve aside karşı hassas olabilir; uygun olmayan temizlik ürünleri yüzey matlaşmasına yol açar. Rustik şöminede kültür taşı yüzeyler genellikle daha dayanıklıdır; ancak derz aralarına biriken kir, uygun fırça ve doğal bazlı temizleyiciyle periyodik olarak giderilmelidir. Bu bakım farklarını şömine tipini seçmeden önce kullanım sıklığınızla birlikte değerlendirin.\n\n## Hangi Ev Tipine Hangisi Daha Uygun?\n\nKlasik şömine için zemin katta tavan yüksekliğinin yeterli olduğu, dekorasyon dilinin biçimsel seçimlere yönelik olduğu evler güçlü bir ortam sunar. Neo-Klasik veya Fransız tarzı döşenmiş salonlar, simetrik mobilya düzenlemeleri, perdeli büyük pencereler: bu arka plan klasik şöminenin dilini destekler. Şehir merkezindeki yüksek katlı dairelerde veya köşk tarzı yapılarda klasik şömine mekânla bütünleşik çalışır.\n\nRustik şömine için bu liste farklıdır: taş veya ahşap duvarlı bağ evleri, orman içindeki dağ evleri, Ege'nin beyaz sıvalı ama doğal dokulu tatil villası, ya da minimalist modern bir evin içinde kasıtlı olarak sıcaklık katan bir odak noktası. Rustik şömine bu mekânlarda yabancı değil, zaten orada olması gereken bir öğe gibi oturur.\n\nYanar Şömine uygulama yapan şömine markası olarak her iki kategoriyi de projeye özgü üretir. Katalogdaki modeller başlangıç noktalarıdır; mekânınızın rengi, duvar dokusu, ışık koşulları ve kullanım senaryosu nihai tasarımı şekillendirir. [Klasik şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/klasik-somine/) ve [rustik şömine kategorisine](https://www.yanarsomine.com.tr/urun-kategori/somineler/rustik-somine/) göz atarak referans almak istediğin modelleri belirleyebilirsin.\n\nKarma mekânlar için iki tipin birden düşünüldüğü projeler de vardır. Örneğin bir villanın resmi oturma odası klasik şömine alırken, aynı villanın kış bahçesi veya alt katındaki dinlenme odası rustik şömine ile tamamlanabilir. Yanar Şömine uygulama yapan şömine markası olarak bu tür çok bölümlü projelerde her mekân için ayrı tasarım üretilir; tek bir sipariş üzerinden iki farklı dil tutarlı biçimde yönetilir. Bu yaklaşım evin bütünündeki atmosfer geçişlerini kasıtlı ve kontrollü tutar.\n\n## Karar: Hangisi Senin Şöminendir?\n\nKlasik şömine seç; eğer evin dekorasyon dili biçimselse, duvarın simetrik bir yapıyı kaldıracak yüksekliğe sahipse ve şömineden hem ısı hem de güçlü bir görsel odak bekliyorsan. [YS-201](https://www.yanarsomine.com.tr/urun/ys-201-klasik-somine/) gibi 100 cm genişliğinde asansör kapaklı bir hazne, hem kullanım kolaylığı hem de oran açısından geniş salonlarda doğru başlangıç noktasıdır.\n\nRustik şömine seç; eğer mekânın tonu doğal, kırsal ya da karma malzeme zenginliğine açıksa ve simetri zorunluluğu taşımak istemiyorsan. [YS-230](https://www.yanarsomine.com.tr/urun/ys-230/) gibi hem önden hem arkadan cam görünümlü bir konfigürasyon, iki mekânı birbirine bağlayan açık plan evlerde işlevsel ve estetik açıdan güçlü bir çözüm olabilir.\n\nHer iki durumda da şu adımı atlamayın: Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana yürütülen süreç, ölçü ve keşifle başlar. Ücretsiz keşif randevusu, modellerden önce mekânı anlamak için vardır; bu adım hem sizi hem de uygulama ekibini gereksiz revizyonlardan korur.\n\nMekânınızı ölçtürün, baca durumunu yerinde değerlendirin, sonra modeli belirleyin. Bu sırayı koruyan her proje daha az sürprizle tamamlanır.\n\nKarar vermekte zorlanıyorsanız en kısa yol şudur: mevcut mobilyanızın ve duvar kaplamalarınızın bir fotoğrafını çekin, bacanızın durumunu not edin ve ücretsiz keşif randevusu alın. Yerinde yapılan ölçüm ve değerlendirme, katalog üzerinden saatlerce yapılan karşılaştırmadan daha hızlı ve daha güvenilir bir karara götürür. (0212) 884 13 49 numarasını Pazartesi–Cumartesi 09:00–19:00 arasında arayabilir ya da yanarsomine.com.tr üzerinden iletişime geçebilirsiniz."
+}

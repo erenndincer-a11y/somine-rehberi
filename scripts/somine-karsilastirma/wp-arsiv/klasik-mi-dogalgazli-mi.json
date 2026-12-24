@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Klasik Şömine mi Doğalgazlı Şömine mi? Karar Vermeden Önce Bilmeniz Gerekenler",
+  "description": "Klasik odunlu şömine ile doğalgazlı şömine arasında kaldıysanız bu karşılaştırma tam size göre. Baca, mekân, tasarım ve kurulum ekseninde net bilgi.",
+  "keyPoints": [
+   "Klasik şömine gerçek alev ve odun kokusuyla atmosfer kurarken, doğalgazlı şömine baca zorunluluğu olmadan temiz ve pratik ısı sağlar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de tasarımdan üretime, kuruluma kadar tüm süreci kendi bünyesinde yürütür.",
+   "Hangi tipin evinize uyduğunu keşif aşamasında netleştirmeden model seçmek, ilerleyen süreçte mekânla çelişen kararlar doğurabilir.",
+   "Hazne genişliği, kaplama malzemesi ve baca durumu — bu üç değişken, şömine tipini belirleyen temel kriterdir."
+  ],
+  "faq": [
+   {
+    "q": "Klasik şömine ile doğalgazlı şömine arasındaki en temel fark nedir?",
+    "a": "Klasik şömine odun yakar, gerçek alev ve kor ateşi sunar; bunun için baca zorunludur. Doğalgazlı şömine ise gaz yakıtla çalışır, bacası ya çok kısa tutulabilir ya da mekâna göre bacasız çözümlerle uygulanabilir; kontrol mekanizması daha basittir."
+   },
+   {
+    "q": "Evimde baca yoksa ne yapabilirim?",
+    "a": "Baca yoksa klasik odunlu şömine uygulamak teknik açıdan mümkün değildir. Bu durumda doğalgazlı veya elektrikli şömine alternatifleri değerlendirilmelidir. Keşif sırasında mekânınızın koşulları incelenerek size uygun çözüm belirlenir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da üretim yapan, tasarımı, üretimi ve uygulamayı kendi ekibiyle gerçekleştiren bir Türk şömine üreticisidir. Sabit fiyat listesi yoktur; her proje için ücretsiz keşif ve teklif usulüyle çalışılır."
+   },
+   {
+    "q": "Şömine seçiminde mekân ölçüsü neden bu kadar önemli?",
+    "a": "Hazne genişliği, kaplama alanı ve baca bağlantısı doğrudan mekânın boyutlarına göre belirlenir. Ölçü alınmadan seçilen model ya mekâna orantısız kalır ya da teknik olarak uygulanamaz. Ücretsiz keşif hizmetiyle yerinde ölçüm yapıldıktan sonra model önerisi sunulması bu yüzden zorunludur."
+   },
+   {
+    "q": "Doğalgazlı şömine gerçek bir alev verir mi?",
+    "a": "Evet, doğalgazlı şöminelerde gaz yakıtla beslenen gerçek alev görüntüsü elde edilir. Ancak odun ateşinin verdiği kıvılcım, duman kokusu ve odun kütüğü görüntüsü bu tipte bulunmaz. Atmosfer tercihiniz bu farkı doğrudan etkiler."
+   },
+   {
+    "q": "Kurulumu kim yapıyor, başka bir firma devreye giriyor mu?",
+    "a": "Yanar Şömine'de tasarım, üretim ve uygulama (montaj/kurulum) aynı ekip tarafından gerçekleştirilir; iş başka bir uygulayıcıya devredilmez. Bu, proje bütünlüğü ve sorumluluk sürekliliği açısından kritik bir ayrıntıdır."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Klasik: odun yakıtlı, ithal çelik hazne (90–120 cm seçenekleri)",
+     "Doğalgazlı: gaz yakıtlı hazne, projeye göre belirlenir"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Klasik: zorunlu, tam baca hattı gerekir",
+     "Doğalgazlı: kısa baca veya bacasız çözüm mümkün, projeye göre değişir"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Klasik: limra taşı, mermer (Emprador, Star Galaxy), kültür tuğlası",
+     "Doğalgazlı: masif ahşap (sapelli), projeye göre farklı malzeme seçilebilir"
+    ]
+   },
+   {
+    "label": "Görünen cephe seçenekleri",
+    "values": [
+     "Klasik: tek cepheli, çift taraflı camlı hazne seçeneği (YS-205)",
+     "Doğalgazlı: köşe uygulama dahil farklı yerleşim seçenekleri"
+    ]
+   },
+   {
+    "label": "Uygun mekân tipi",
+    "values": [
+     "Klasik: bacası olan müstakil ev, villa, yüksek tavanlı salon",
+     "Doğalgazlı: apartman dairesi, baca yapılamayan kentsel konut"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "İki tipte de Yanar Şömine ekibi yerinde uygular, dış uygulayıcı kullanılmaz",
+     "Özel ölçü üretim; keşif sonrası teklif, ardından üretim ve montaj süreci"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Klasik: periyodik baca temizliği, kül temizliği, haznesi kontrol gerektirir",
+     "Doğalgazlı: gaz tesisatı kontrolü, filtre/brülör bakımı, baca varsa baca kontrolü"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Klasik: atmosfer + ısıtma (odun kokusu, kıvılcım, gerçek kor ateşi)",
+     "Doğalgazlı: kontrollü ısı + görsel alev, pratik kullanım"
+    ]
+   }
+  ],
+  "verdict": "Bacası olan ve gerçek odun ateşinin atmosferini isteyen evler için klasik şömine açık bir seçimdir. Baca yapılamayan kentsel konutlar, apartmanlar veya pratik kullanımı ön plana alanlar için doğalgazlı şömine daha uygun çözümü sunar. Her iki tipte de Yanar Şömine uygulama yapan şömine markası olarak yerinde keşif, özel üretim ve kendi ekibiyle uygulama hizmeti verir; karar vermeden önce ücretsiz keşiften yararlanmak süreci netleştirir.",
+  "bestForA": "Klasik şömine; bacası olan müstakil ev, köy evi veya villa sahipleri ile gerçek odun ateşinin kor ve kokusundan vazgeçmek istemeyenler için.",
+  "bestForB": "Doğalgazlı şömine; baca altyapısı bulunmayan kentsel konut ve apartman sakinleri ile pratik, temiz ve kontrol edilebilir bir şömine deneyimi arayanlar için.",
+  "heroA": "YS-201",
+  "heroB": "YS-237",
+  "imageSceneA": "A grand classical living room at dusk, warm tungsten lighting, a wide stone fireplace with hand-carved limra stone surround and black Star Galaxy marble trim; real wood fire burning inside a 100cm elevator-door iron firebox, ember glow, no people, rich and calm atmosphere.",
+  "imageSceneB": "An elegant classic interior with warm ambient lighting, a solid sapelli wood fireplace mantel with gold leaf detail, clean gas flame burning steadily inside the firebox, soft reflections on hardwood floor, no people, quiet and refined atmosphere.",
+  "imageAlt": "Sol tarafta limra taşı ve mermer kaplamalı klasik odunlu şömine, sağ tarafta masif sapelli ahşap çerçeveli doğalgazlı şömine; iki tip yan yana karşılaştırmalı salon sahnesi."
+ },
+ "body": "İkisi arasında doğru seçim, şömineye değil evinize bakar.\n\nPek çok ev sahibi şömine kararını mekândan bağımsız verir: önce bir model beğenir, sonra uygulanıp uygulanamayacağını sorar. Bu sıralamanın tersi çok daha sağlıklı bir süreç doğurur. Evinizde baca var mı, mekân kaç metrekare, duvar hangi malzemeyle kaplı — bu üç sorunun cevabı, klasik şömine ile doğalgazlı şömine arasındaki seçimi büyük ölçüde kendiliğinden belirler. Bu yazıda her iki tipi sekiz ayrı eksen üzerinden karşılaştırıyoruz; sonunda \"hangisi kime\" sorusuna net bir yanıt veriyoruz.\n\nYanar Şömine uygulama yapan şömine markası olarak her projede aynı ilkeyle çalışır: mekânı görmeden model önermez, model önerisini onaylatmadan üretime geçmez. Bu yaklaşım, özellikle iki tip arasında kararsız kalan ev sahipleri için süreci belirgin biçimde kolaylaştırır. Aşağıdaki karşılaştırmayı okuduktan sonra hâlâ kararsızsanız, ücretsiz keşif randevusu en kısa yolu sunar.\n\n## Tanım ve Temel Fark\n\nKlasik şömine, odun yakar. İçinde gerçek bir kor ateşi yanar, kıvılcım çıkar, odun kokusu mekâna yayılır. Bu deneyim elektrikle, gazla veya başka bir yakıtla tam olarak taklit edilemez; onu tercih edenlerin çoğu zaten bu özgünlük için tercih eder. Öte yandan bu özgünlük bazı teknik koşulları zorunlu kılar: duman atılabilmeli, baca hattı mevcut olmalı ya da inşaat aşamasında açılabilmeli.\n\nDoğalgazlı şömine gaz yakıtla çalışır. Görsel alev gerçektir; ancak odun ateşinin verdiği kıvılcım ve duman kokusu yoktur. Yakıt kontrolü bir vanaya bağlıdır, bu da kullanımı doğrudan kolaylaştırır. Baca gereksinimleri çok daha esnektir; bazı projelerde kısa bir baca hattıyla, bazılarında ise mekânın koşullarına göre farklı egzoz çözümleriyle uygulanabilir.\n\nİki tipin temel ayrımı yakıt değil, buna bağlı olarak şekillenen teknik altyapı ve deneyim kalitesidir. Karar verirken önce bu farkı netleştirin; sonra modele bakın.\n\n## Hazne, Yakıt ve Baca Gereksinimleri\n\nKlasik şöminelerde iç hazne, dumanın ve ısının yönetildiği teknik çekirdektir. [YS-201](https://www.yanarsomine.com.tr/urun/ys-201-klasik-somine/) modelinde 100 cm genişliğinde, asansör kapaklı ve yan açılımlı ithal bir hazne kullanılmıştır. [YS-205](https://www.yanarsomine.com.tr/urun/ys-205/) ise 120 cm genişliğinde, çift taraflı camlı bir hazneyle gelir; bu sayede şömine iki ayrı mekândan izlenebilir. [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/)'te ise 90 cm genişliğinde ithal bir hazne tercih edilmiştir. Hazne genişliği mekânın boyutuyla orantılı seçilmelidir; geniş bir salona dar bir hazne koymak hem estetik hem ısıl performans açısından dengeli sonuç vermez.\n\nKlasik şöminede baca hattı zorunludur. Baca yoksa bu tip uygulanamaz — bu konuda istisna yoktur. Mevcut binanızda baca bulunmuyorsa ve yeni bir baca açılması mimari ya da yasal açıdan mümkün değilse, klasik şömine seçeneğini baştan dışarıda bırakmanız gerekir.\n\nDoğalgazlı şöminelerde baca durumu projeye göre değişir. Gaz tesisatının mevcut olması ve egzoz çözümünün teknik olarak sağlanması yeterlidir. Bu esneklik, özellikle apartman dairelerinde ve kentsel konutlarda doğalgazlı şömineyi uygulanabilir kılan temel faktördür. Bacayı önce kontrol et; bu adımı atlamak her iki tip için de sürecin ilerleyen aşamalarında ciddi engeller doğurur.\n\nHazne seçiminde yalnızca genişlik değil, kapak mekanizması da önemlidir. YS-201'deki asansör kapaklı ve yan açılımlı tasarım, odun yerleştirme ve kül alma işlemlerini kolaylaştırır; bu detay günlük kullanımda fark yaratır. YS-205'teki çift taraflı camlı hazne ise iki mekânı birden ısıtmak ya da salonla yemek odasını görsel olarak bağlamak isteyen projeler için işlevsel bir seçenektir. Hazne kapasitesini mekânın hacmiyle orantılamak, hem ısıl verim hem uzun vadeli yakıt tüketimi açısından belirleyicidir; bu oranlamayı keşif aşamasında yerinde yapmak en güvenilir yöntemdir.\n\n## Tasarım ve Kaplama Malzemeleri\n\nKlasik şömineler malzeme çeşitliliği açısından geniş bir alan sunar. [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/) el oyması limra taşıyla kaplanmış, iç çerçevesi Emprador mermeriyle tamamlanmış, üst bölümü ise kültür tuğlasıyla bitirilmiştir. Bu kombinasyon, üç farklı doğal malzemenin bir arada kullanıldığı, işçilik yoğun bir görünüm ortaya koyar. [YS-201](https://www.yanarsomine.com.tr/urun/ys-201-klasik-somine/)'de el oyması limra taşı ile Siyah Star Galaxy mermer bir arada işlenmiştir; iki malzeme arasındaki ton karşıtlığı modele belirgin bir karakter katar.\n\nDoğalgazlı şömine kategorisinde ise farklı bir malzeme dili öne çıkar. [YS-237](https://www.yanarsomine.com.tr/urun/ys-237/) modeli masif sapelli ağacından üretilmiş, varak detaylarıyla işlenmiş bir ahşap gövdeye sahiptir. [YS-238](https://www.yanarsomine.com.tr/urun/ys-238/) de masif sapelli ağacından yapılmış bir köşe şöminesidir. Ahşap gövde, özellikle klasik iç mekân anlayışıyla çalışan tasarımlarda taş ve mermere göre daha sıcak bir doku yaratır.\n\nHer iki kategorideki modeller özel ölçü üretilir; mekânınızın boyutu, duvar rengi, zemin kaplaması ve genel dekorasyon dili kaplama malzemesi seçimini doğrudan etkiler. Malzeme seçimini kataloğa bakarak değil, mekânı görerek yapmak çok daha sağlıklı sonuç verir.\n\nMalzeme seçimi yalnızca estetik bir tercih değildir; uzun vadeli bakım gereksinimini de belirler. Limra taşı, işlenmesi ve oyulması kolay bir malzeme olduğundan el oyması detaylara uygun düşer; ancak mermer kadar sert değildir ve iç çerçeve gibi darbe alabilen bölgelerde Emprador veya Star Galaxy gibi daha sert taşlarla desteklenmesi — YS-204 ve YS-201'de görüldüğü gibi — hem görsel hem yapısal açıdan mantıklı bir kombinasyondur. Ahşap gövdeli modellerde ise malzemenin ısı kaynaklarına olan mesafesi ve vernik/kaplama kalitesi önem taşır; masif sapelli ağacı bu açıdan dayanıklı bir tercih olmakla birlikte, montaj sonrası periyodik bakım gerektirir. Kaplama kararını salt katalog görsellerine bakarak verme; mekânın ışık koşulları, duvar rengi ve zemin dokusu nihai görünümü doğrudan etkiler.\n\n## Mekân ve Ölçü Uyumu\n\nMekânı ölçmeden model seçme. Bu uyarı her şömine tipi için geçerlidir ama klasik şöminelerde özellikle kritiktir; çünkü baca hattı, duvar kalınlığı ve tavan yüksekliği tasarımı doğrudan sınırlar.\n\nKlasik şömineler genellikle yüksek tavanlı, geniş salonlu evlerde en orantılı görünümü verir. YS-205'teki 120 cm'lik çift taraflı camlı hazne, örneğin orta ölçekli bir odaya orantısız kalabilir; aynı model açık planlı geniş bir alanda ya da iki mekânı ayıran bir bölme duvarında çok daha etkili durur.\n\nDoğalgazlı şömineler mekân açısından daha esnek bir profil çizer. Köşeye de konulabilir — YS-238 bu kullanıma uygun olarak tasarlanmış bir köşe şöminesidir. Apartman dairesindeki bir salon, küçük bir çalışma odası veya baca altyapısı bulunmayan bir kentsel konut, doğalgazlı şöminenin değer yarattığı mekân tipleridir.\n\nHer iki tipte de Yanar Şömine uygulama yapan şömine markası olduğundan, standart bir boyut listesi üzerinden gidilemez. Mekânın ölçüsü alınır, duvar ve zemin koşulları değerlendirilir, ardından model önerisi şekillenir. Bu süreci atlamak, uygulanamayan ya da mekânla çelişen bir tasarıma yol açar.\n\nÖzel ölçü üretimin pratikte ne anlama geldiğini somutlaştırmak gerekirse: aynı modelin farklı iki evdeki uygulaması birbirinden belirgin biçimde ayrışabilir. Duvar derinliği, döşeme kotu, tavan yüksekliği ve mevcut mobilya yerleşimi gibi değişkenler hem hazne pozisyonunu hem kaplama yüzey alanını hem de baca bağlantı açısını doğrudan etkiler. Bu nedenle Yanar Şömine uygulama yapan şömine markasında katalogdaki görsel bir başlangıç noktasıdır, nihai tasarım değil. Keşif sırasında alınan ölçümler ve mekân değerlendirmesi, modelin mekâna nasıl uyarlanacağını belirleyen temel girdilerdir.\n\n## Kurulum ve Uygulama Süreci\n\nŞömine alımında sık gözden kaçan nokta şudur: tasarım ve üretim ne kadar iyi olursa olsun, uygulama kalitesi sonucu belirler. Hatalı montaj; hem estetik hem teknik hem de güvenlik sorunları doğurur.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım, üretim ve uygulamayı kendi bünyesinde yürütür; iş başka bir uygulayıcıya devredilmez. Bu ayrıntı pratikte ne anlama gelir? Tasarımı yapan ekip, üretimi de yapıyor; uygulamayı da aynı ekip sahada gerçekleştiriyor. Proje bilgisi bir yerden başka bir yere aktarılmıyor, bilgi kaybı yaşanmıyor.\n\nKlasik şöminelerde uygulama süreci; baca bağlantısı, hazne yerleşimi, taş/mermer kaplamanın duvarla bütünleşmesi ve üst detayların tamamlanmasını kapsar. Bu işlemler birbirini takip eden teknik adımlar içerir. Doğalgazlı şöminelerde ise gaz tesisatı bağlantısı, egzoz hattı ve ahşap ya da seçilen kaplama malzemesinin montajı süreç içindedir.\n\nHer iki tipte de süreç şu sırayı izler: ücretsiz keşif → yerinde ölçüm ve öneri → teklif → üretim → uygulama. Keşif randevusu almadan sürece başlamak, gereksiz geri adımlar attırır.\n\n## Kullanım ve Bakım\n\nKlasik şöminede bakım döngüsel ve elle tutulumdur. Baca periyodik olarak temizlenmelidir; birikim hem verim düşürür hem yangın riski yaratır. Kül temizliği kullanımın doğal bir parçasıdır. Hazne zamanla ısıl çevrime maruz kalır; kontrol periyotlarında gözden geçirilmesi önerilir. Odun stoku, ateşleme malzemeleri ve kül kutusu gibi aksesuar ihtiyacı da kullanım alışkanlığının bir parçası hâline gelir.\n\nDoğalgazlı şöminede bakım daha az fiziksel müdahale gerektirir. Gaz tesisatının periyodik kontrolü, brülör ve filtre bakımı temel gereksinimlerdir. Baca varsa baca kontrolü yine geçerlidir. Kullanım açısından bir vana veya kontrol mekanizması yeterlidir; odun taşımak, ateş yakmak ve kül temizlemek yoktur.\n\nKullanım kolaylığı arayan, günlük yoğunluğu nedeniyle şömine bakımına zaman ayıramayacak ya da şömineden esas olarak görsel ve ısıl konfor bekleyen ev sahipleri için doğalgazlı şömine bu eksen üzerinde açık bir avantaj taşır. Buna karşın ateşin fiziksel ritmiyle ilişki kurmak isteyenler için klasik şöminenin bakım döngüsü zahmet değil, deneyimin bir parçasıdır.\n\nKlasik şöminede baca temizliği ihmal edildiğinde iki somut risk ortaya çıkar: birikim yanıcı hâle gelir ve baca çekişi azalır. Çekiş azalınca duman mekâna kaçabilir; bu hem sağlık hem güvenlik sorunudur. Yılda en az bir kez, yoğun kullanım dönemlerinde daha sık baca kontrolü yaptırmak bu riskleri ortadan kaldırır. Doğalgazlı şöminede ise gaz kaçağı kontrolü ve brülör temizliği yetkili servis aracılığıyla düzenli aralıklarla yapılmalıdır. Her iki tipte de bakımı ertelemek kısa vadede zahmet tasarrufu, uzun vadede daha büyük müdahale maliyeti demektir. Bakım döngüsünü kurarken şöminenin kullanım sıklığını ve sezonu göz önünde bulundurun.\n\n## Hangi Ev Tipine Hangisi Uyar\n\nBu iki tipin birbirinden ayrıştığı en belirgin alan, evin fiziksel koşullarıdır. Müstakil ev, villa veya köy evi gibi baca altyapısı mevcut olan ya da baca açılmasının mümkün olduğu yapılarda klasik şömine teknik olarak uygulanabilir. Bu evlerde geniş salonlar, yüksek tavanlar ve odun depolama alanı gibi kullanım kolaylıkları da çoğunlukla mevcuttur.\n\nApartman dairesi, rezidans veya kentsel yapıdaki konutlarda baca açmak çoğunlukla mimari ya da yönetimsel açıdan mümkün değildir. Bu durumda doğalgazlı şömine uygulanabilir tek gerçekçi alternatiflerden biridir. Gaz tesisatının mevcut olduğu her konutta değerlendirilebilir; köşe yerleşimi gibi esnekliği de daha küçük mekânlarda avantaj sağlar.\n\nİkincil konut, yazlık veya sezonluk kullanılan ev söz konusuysa klasik şömine deneyimsel açıdan daha ön plana çıkabilir; ancak bu durumlarda da baca koşulunu önce netleştirmek gerekir. Şöminenin birincil amacı ısıtma mı, atmosfer mi yoksa her ikisi birden mi — bu sorunun cevabı da tipi belirlemeye katkı sağlar. Klasik şömine her ikisini sunarken, doğalgazlı şömine kontrollü ısı ve görsel efekti ön plana koyar.\n\n## Karar: Hangisi, Kime\n\nİki tipi şu iki soruyla ayırt edebilirsiniz. Birinci soru: Evinizde işlevsel bir baca var mı ya da baca açılabilir mi? Cevap hayırsa klasik şömine seçeneğini gündemden çıkarın. İkinci soru: Şömineden beklentiniz gerçek odun ateşinin ritmi ve kokusu mu, yoksa pratik, temiz ve kontrol edilebilir bir ısı ve görsel alev mi? Bu iki beklenti farklı deneyimlere işaret eder ve ikincisini doğalgazlı şömine karşılar.\n\n[Klasik şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/klasik-somine/) kategorisi, baca altyapısı olan evlerde gerçek odun deneyimi arayanlar için üretilmiş modelleri kapsar. [Doğalgazlı şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/dogalgazli-somine-somineler/) kategorisi ise gaz tesisatı mevcut, baca kısıtı olan konutlar için geliştirilmiş çözümleri sunar.\n\nKarar sürecinde göz ardı edilen bir nokta daha var: her iki kategoride de model görseli size genel bir yön verir, ancak mekânınıza uygun son tasarım keşif sonrasında netleşir. Yanar Şömine uygulama yapan şömine markasında hiçbir model standart ölçüde teslim edilmez; her uygulama mekâna özgü üretilir ve yine aynı ekip tarafından yerinde monte edilir. Bu, fiyat listesinin değil teklif sürecinin neden zorunlu olduğunu da açıklar.\n\nYanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana her iki tipte de sabit bir katalog fiyatı yerine ücretsiz keşif ve özel teklif usulüyle çalışılır. Mekânınızı görüp ölçüm yapılmadan önce hiçbir model önerisi net olmaz. Karar sürecinin en sağlıklı başlangıç noktası bu keşif aşamasıdır.\n\nRandevu için (0212) 884 13 49 numaralı hattı arayabilirsiniz; çalışma saatleri Pazartesi–Cumartesi 09:00–19:00. Tüm kategorilere yanarsomine.com.tr adresinden ulaşabilirsiniz."
+}

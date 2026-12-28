@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "title": "Klasik Şömine mi Barbekü Şömine mi? Farklar, Kullanım ve Karar Rehberi",
+  "description": "Klasik şömine ile barbekü şömine arasındaki farkları keşfet: hazne, baca, malzeme, mekân uyumu ve hangisinin sana uygun olduğunu öğren.",
+  "keyPoints": [
+   "Klasik şömine öncelikle ısıtma ve atmosfer için tasarlanırken, barbekü şömine aynı yapı içinde hem şömine deneyimini hem de pişirme işlevini bir arada sunar.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de standart ölçü ve katalog fiyatı yerine yerinde keşif ve projeye özel üretim usulüyle çalışır.",
+   "Klasik şömine için baca zorunludur; barbekü şömine de duman tahliyesi gerektirir — mekânı keşiften önce baca durumu açısından değerlendirmeden model seçme.",
+   "Her iki tipte de uygulama Yanar Şömine ekibi tarafından yerinde yapılır; iş başka bir uygulayıcıya devredilmez."
+  ],
+  "faq": [
+   {
+    "q": "Klasik şömine ile barbekü şömine arasındaki temel fark nedir?",
+    "a": "Klasik şömine yalnızca ısı ve atmosfer üretmek için tasarlanmış bir yapıdır; pişirme işlevi yoktur. Barbekü şömine ise aynı gövde içinde alt kısımda döküm veya ithal bir şömine haznesi, üst kısımda ise barbekü ızgara düzeneği barındırır. Dar ya da çok işlevli alanlar için barbekü şömine kullanışlı bir çözüm sunar; ancak her iki tip de duman tahliyesi için baca bağlantısı gerektirir."
+   },
+   {
+    "q": "Barbekü şömine iç mekânda kullanılabilir mi?",
+    "a": "Barbekü şömine hem iç hem dış mekânda uygulanabilir; ancak iç mekân kullanımında yeterli baca kapasitesi ve havalandırma şarttır. Pişirme sırasında açığa çıkan duman ve yağ buharı dış mekân kullanımında çok daha kolay yönetilir. Projeyi planlamadan önce mekânınızın baca ve havalandırma koşullarını yerinde değerlendirmen gerekir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet gösteren, tasarım, üretim ve uygulamayı kendi bünyesinde yürüten bir Türk şömine üreticisidir. Standart ürün veya sabit fiyat listesi yoktur; her proje ücretsiz keşif sonrasında projeye özel teklif ve üretim süreciyle hayata geçirilir."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Yanar Şömine ekibi, (0212) 884 13 49 numarasını arayarak randevu oluşturduğunuzda mekânınıza gelerek yerinde ölçüm ve öneri hizmeti sunar. Çalışma saatleri Pazartesi–Cumartesi 09:00–19:00 arasındadır. Keşif ücretsizdir; randevu sonrasında projeye özel teklif hazırlanır."
+   },
+   {
+    "q": "Klasik şömine için mutlaka baca gerekli mi?",
+    "a": "Evet. Klasik şömine odun ya da ithal hazne ile çalışır; yanma sonucu oluşan duman ve karbon monoksit dışarıya atılmak zorundadır. Mevcut bir baca yoksa veya mevcut baca uygun değilse, model seçiminden önce baca yapılabilirliğini yerinde tespit ettirmen gerekir. Bacasız bir mekânda klasik şömine uygulanmak isteniyorsa elektrikli veya doğalgazlı seçenekler değerlendirilebilir."
+   },
+   {
+    "q": "Montaj ve kurulum süreci nasıl işliyor?",
+    "a": "Yanar Şömine, tasarım ve üretimin ardından uygulamayı da kendi ekibiyle yerinde gerçekleştirir. İş herhangi bir alt yükleniciye devredilmez. Bu sayede tasarım aşamasında alınan kararlar uygulama sırasında değişmeden hayata geçirilir; olası uyumsuzluklar tek bir muhatap üzerinden çözüme kavuşturulur."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "İthal odun haznesi (90–120 cm arası seçenekler)",
+     "Atina veya döküm ithal hazne + üstte barbekü ızgara düzeneği"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu",
+     "Zorunlu (duman + pişirme buharı tahliyesi)"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Limra taşı, Emprador mermer, Star Galaxy mermer, kültür tuğlası",
+     "Rustik tuğla, patlatma taş, limra taşı, bej/Emprador mermer, küştür taşı"
+    ]
+   },
+   {
+    "label": "Görünen cephe / form",
+    "values": [
+     "Tek cepheli; el oyması detaylı, anıtsal ya da sütunlu kompozisyon",
+     "Alt şömine + üst barbekü set; oturmalı yan kanatlar veya merkezi gövde"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "İç mekân salon, oturma odası, yat ve villa iç alanları",
+     "Dış mekân teras, bahçe; uygun baca ile iç mekân da mümkün"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine ekibi, yerinde; alt yüklenici yok",
+     "Yanar Şömine ekibi, yerinde; alt yüklenici yok"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma ve atmosfer",
+     "Isıtma + pişirme (çok işlevli)"
+    ]
+   },
+   {
+    "label": "Bakım odak noktası",
+    "values": [
+     "Baca temizliği, hazne bakımı, taş/mermer yüzey korunması",
+     "Baca temizliği, barbekü ızgara ve yağ tutucusu temizliği, hazne bakımı"
+    ]
+   },
+   {
+    "label": "Özel ölçü / teklif usulü",
+    "values": [
+     "Evet, keşif sonrası projeye özel",
+     "Evet, keşif sonrası projeye özel"
+    ]
+   }
+  ],
+  "verdict": "Önceliğin iç mekânda derinlikli bir atmosfer ve ısıtma işlevi ise klasik şömine doğru seçimdir; sütunlu mermer işçiliği ve geniş hazne seçenekleriyle mekânın odak noktası haline gelir. Hem şömine deneyimi hem de bahçe-teras ortamında pişirme işlevi istiyorsan barbekü şömine tek yapıda ikisini karşılar. Her iki tipte de Yanar Şömine uygulama yapan şömine markası olarak standart ürün sunmaz; karar öncesinde ücretsiz keşiften yararlanmak süreci doğrudan kolaylaştırır.",
+  "bestForA": "İç mekânda kalıcı, estetik ve ısıtma odaklı bir şömine isteyen, salonuna ya da çalışma odasına anıtsal bir odak noktası eklemek isteyen ev sahipleri için.",
+  "bestForB": "Teraslı veya bahçeli evlerde hem şömine ambiyansı hem de barbekü pişirme işlevini tek bir yapıda birleştirmek isteyen, çok işlevli dış mekân kullanımını ön planda tutan ev sahipleri için.",
+  "heroA": "YS-201",
+  "heroB": "YS-260",
+  "imageSceneA": "A grand classical fireplace with hand-carved limra stone surround and black Star Galaxy marble accents, burning steadily in a warmly lit formal living room; floor-to-ceiling bookshelves in the background, late evening ambient light, no people.",
+  "imageSceneB": "A rustic brick-clad barbecue fireplace with a copper-lidded lift system set above an Atina cast-iron firebox, glowing embers visible through the glass, situated on a stone-paved outdoor terrace at dusk, surrounded by terracotta pots and low landscape lighting, no people.",
+  "imageAlt": "Sol tarafta el oyması limra taşı klasik şömine, sağ tarafta rustik tuğla kaplı barbekü şömine; iki model yan yana, her ikisi de yanıyor."
+ },
+ "body": "İkisi arasındaki fark yalnızca görünüm değil, kullanım amacıdır — ve bu ayrım, doğru modeli seçmeden önce bilmen gereken tek en önemli noktadır.\n\n## Tanım ve Temel Fark: Neden Bu Soru Önemli\n\nKlasik şömine, ısı üretmek ve mekâna atmosfer katmak için tasarlanmış bir yapıdır. İşlevi nettir: yakar, ısıtır, odanın odak noktası olur. Pişirme düzeneği yoktur, pişirme beklentisiyle yaklaşma.\n\nBarbekü şömine ise farklı bir mantıkla çalışır. Alt kısımda bir şömine haznesi, üst kısımda ise barbekü ızgara ve kapak sistemi bulunur. [YS-260](https://www.yanarsomine.com.tr/urun/ys-260/) buna iyi bir örnek: altta Atina ithal döküm hazne, üstte asansör sistemli bakır kapaklı set üstü barbekü. Rustik tuğla dış kaplama ile iki işlev tek bir gövdede birleşiyor.\n\nKarar vermeden önce şu soruyu kendine sor: Bu şömineden ne istiyorum, yalnızca ısı ve görsel bir odak mı, yoksa aynı yapıdan pişirme de mi bekliyorum? Cevabın her şeyi netleştirir. Yanar Şömine uygulama yapan şömine markası olarak iki kategoride de projeye özgü tasarım üretir; bu yüzden \"hangisini seçersem seçeyim, standart bir kutuya sığdırılmam\" diyebilirsin.\n\nKlasik şömine kategorisinde yalnızca ısıtma değil, mekânın mimari kimliğini tamamlayan bir yapı söz konusudur. El oyması taş işçiliği, farklı mermer seçenekleri ve geniş hazne alternatifleri bu kategoriyi tasarım açısından en çok özelleştirilebilir şömine tipi konumuna taşır. Barbekü şömine ise işlevsel genişliğiyle öne çıkar; tek bir yapıdan hem kış aylarında şömine hem de pişirme işlevi bekleyenlere doğrudan hitap eder. İkisi de kalıcı bir yatırım olduğundan, karar öncesinde her iki kategorinin ürünlerini yerinde görmek ve keşif sürecinden geçmek süreci daha sağlıklı yönetmeni sağlar.\n\n## Hazne, Yakıt ve Baca: Teknik Temel\n\nHer iki tip de duman tahliyesi için baca gerektirir. Bunu göz ardı etme; mekânının baca durumunu keşiften önce kontrol et.\n\nKlasik şöminede hazne seçimi, ısı kapasitesini ve görsel kompozisyonu doğrudan etkiler. [YS-201](https://www.yanarsomine.com.tr/urun/ys-201-klasik-somine/) modelinde 100 cm genişliğinde asansör kapaklı ve yan açılımlı ithal hazne kullanılmış; bu ölçek hem ısıtma kapasitesi hem de görsel ağırlık açısından geniş salonlara hitap ediyor. [YS-205](https://www.yanarsomine.com.tr/urun/ys-205/) ise 120 cm genişliğinde çift tarafı camlı hazne içeriyor; iki yönden bakılabilen açık plan mekânlar için düşünülmüş bir seçenek.\n\nBarbekü şöminede ise hazne ve barbekü sistemi birlikte çalışır. Üst kısımdaki ızgara düzeneği pişirme sırasında yağ buharı ve duman üretir; bu nedenle baca kapasitesi klasik şömineden daha kritik hale gelebilir. İç mekânda barbekü şömine kullanmayı planlıyorsan havalandırmayı ayrıca değerlendirmeni öneririm. Dış mekânda bu sorun doğal olarak ortadan kalkar.\n\nYakıt tipi her iki kategoride de projeye göre belirlenir; tek bir seçeneğe mahkûm değilsin. Keşif sırasında hangi yakıt tipinin mekânına uygun olduğunu yerinde netleştir.\n\nHazne genişliği yalnızca ısıtma kapasitesini değil, şömineyi çevreleyen taş veya mermer gövdenin toplam boyutunu da belirler. 90 cm ile 120 cm arasındaki bu fark, ürünün mekânda kapladığı yüzey alanını ciddi biçimde değiştirir. Bu nedenle hazne seçimini mekân ölçüsünden bağımsız düşünme; keşif sırasında hangi genişliğin mekânla orantılı durduğunu yerinde değerlendir. Barbekü şöminede ise alt hazne ve üst ızgara sistemi birbirinden bağımsız çalışmaz; ikisinin baca bağlantısı ve duman tahliyesi birlikte planlanmalıdır. Yanlış baca boyutlandırması hem şömine performansını hem de pişirme konforunu doğrudan etkiler.\n\n## Tasarım ve Malzeme: Görsel Kimlik\n\nKlasik şömine, malzeme çeşitliliği ve el işçiliği açısından oldukça geniş bir yelpaze sunar. [YS-204](https://www.yanarsomine.com.tr/urun/ys-204/)'te el oyması limra taşı gövde, Emprador mermer iç çerçeve ve üzerinde kültür tuğlası kaplama bir arada kullanılmış. Üç farklı malzemenin bir kompozisyonda buluşması, bu modeli tasarım açısından katmanlı ve zengin bir seçenek yapıyor.\n\nYS-201'de ise limra taşı ile Siyah Star Galaxy mermer karışımı görülüyor; daha kontrastlı, daha çarpıcı bir görsel etki arıyorsan bu yönde ilerleyebilirsin. El oyması detaylar bu kategorinin ayırt edici özelliğidir; makine işçiliğiyle elde edilemeyen bir derinlik sunar.\n\nBarbekü şöminede malzeme dili genellikle daha rustik ve sağlam bir görünüme yönelir. [YS-261](https://www.yanarsomine.com.tr/urun/ys-261/)'de bej ve Emprador mermer karışımı sütunlu bir orta şömine, her iki yanda oturmalı kanatlar ve üzerinde patlatma taş kaplama var. [YS-265](https://www.yanarsomine.com.tr/urun/ys-265/)'te limra taşı gövde üzerine siyah boya uygulaması, ahşap küpeşte ve arka duvarda küştür taşı kaplama bir arada bulunuyor; daha mat ve sade bir estetik arayanlar için doğru yönde bir öneri.\n\nMalzeme seçimi yalnızca estetik bir tercih değil; aynı zamanda uzun vadeli bakım kolaylığı ve mekânın genel karakteriyle uyum meselesidir.\n\nMalzeme seçiminin uzun vadeli bir karar olduğunu unutma. Limra taşı, yumuşak dokusu ve işlenebilirliğiyle el oyması detaylara en uygun zemin sunan malzemelerden biridir; zamanla bakımı kolay, görsel olarak kalıcı bir yüzey oluşturur. Emprador ve Star Galaxy gibi koyu tonlu mermerler ise ışık koşullarına bağlı olarak mekânda güçlü bir kontrast etkisi yaratır; geniş ve yüksek tavanlı salonlarda bu etki daha belirgin hale gelir. Barbekü şöminede tercih edilen rustik tuğla, patlatma taş ve küştür taşı, dış mekânın doğal koşullarına karşı daha dayanıklı yüzeylerdir; nem, güneş ve sıcaklık değişimlerine açık alanlarda bu malzemelerin uzun ömürlü olması önemli bir avantaj sunar. Hangi malzemenin mekânına uygun olduğunu belirlerken hem estetik tercihlerin hem de mekânın kullanım koşulları göz önünde bulundurulmalıdır.\n\n## Mekân ve Ölçü Uyumu: Önce Yeri Anla\n\nMekânı ölçmeden model seçme. Bu iki kategori arasındaki en kritik pratik fark, mekânla olan ilişkileridir.\n\nKlasik şömine ağırlıklı olarak iç mekân için tasarlanır: oturma odası, salon, çalışma odası ya da yatak odası. Hazne genişliği 90 cm ile 120 cm arasında değiştiğinde gövde derinliği ve yan genişlikler de buna paralel büyür. Küçük bir odaya geniş hazne seçmek hem orantısız bir görsel yaratır hem de ısı yönetimini zorlaştırır.\n\nBarbekü şömine ise hem iç hem dış mekânda uygulanabilir; ancak doğal ortamı dış mekândır. Teraslı ve bahçeli evlerde, açık alanda kullanılan bir barbekü şömine baca sorununu basitleştirir ve pişirme işlevini rahatça karşılar. Dar dış alanlar için de çözüm üretilebilir; YS-260'ın ürün bilgisinde \"dar alanlar için kullanışlı çözümler\" ifadesi geçiyor.\n\nYanar Şömine uygulama yapan şömine markasının her projede yerinde ölçüm yapması bu yüzden önem taşır: aynı model iki farklı mekânda farklı ölçülerde ve farklı detaylarla üretilir. Katalogdaki görsel bir başlangıç noktasıdır, ölçek kılavuzu değil.\n\nBarbekü şöminede üst kısımdaki ızgara ve asansör kapak mekanizması ek bir kullanım yüksekliği ve derinliği gerektirir. Bu yapı, düşük tavanlı veya sığ duvarlara sahip alanlarda uygulanabilirlik sorunları doğurabilir. Mekânın tavan yüksekliği ve duvar derinliğini keşiften önce kesin olarak ölç; bir ürünün genel görünüşünü beğenmek, o ürünün senin mekânında çalışacağı anlamına gelmez. Klasik şöminede ise hazne yerleşimi daha düzlemsel bir yapı izler; bu nedenle dar ve orta büyüklükteki iç mekânlarda uygulanabilirliği barbekü şömineden görece daha esnektir. Yanar Şömine uygulama yapan şömine markasının keşif hizmetinin temel işlevi de tam olarak budur: standart bir ürünü mekâna sığdırmak değil, mekâna özgü bir ürün tasarlamak.\n\n## Kurulum ve Uygulama Süreci: Sahada Ne Olur\n\nŞömine seçimi kadar kurulum süreci de sonucu belirler. Tasarım ne kadar iyi olursa olsun, uygulama hatalıysa hem işlev hem estetik zarar görür.\n\nYanar Şömine uygulama yapan şömine markası olarak tasarım ve üretimin yanında uygulamayı da kendi ekibiyle yerinde gerçekleştirir. İş herhangi bir alt yükleniciye devredilmez. Bu iki şey demek: birincisi, tasarım aşamasındaki kararlar saha uygulamasına doğrudan aktarılır; ikincisi, ortaya çıkan herhangi bir sorun tek bir muhatap üzerinden çözüme kavuşturulur.\n\nKlasik şömine kurulumunda baca bağlantısı, hazne yerleşimi ve dış kaplama sıralaması belirli bir yapı mantığını izler. Barbekü şömine kurulumunda ise bunlara ek olarak üst kısımdaki ızgara sisteminin montajı ve asansör mekanizması da uygulamaya dahil olur. YS-260 ve YS-261 gibi modellerde asansör kapaklı sistemler, doğru kurulmadığında işlevsiz kalabilir; bu nedenle kurulum deneyimi bu kategoride daha belirleyicidir.\n\nÜcretsiz keşif randevusu almak için (0212) 884 13 49 numarasını ara; Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşabilirsin.\n\n## Kullanım ve Bakım: Uzun Vadeli Gerçekler\n\nİki tipin bakım gereksinimleri benzer ama özdeş değil; bunu işin başında bil.\n\nKlasik şöminede düzenli baca temizliği zorunludur. İs ve kurum birikmesi hem verimi düşürür hem de yangın riskini artırır. Dış yüzeyde kullanılan limra taşı ve mermer, aşındırıcı temizleyicilerden korunmalıdır; nemli bez ve uygun taş bakım ürünleri yeterlidir. Haznenin iç yüzeyi yanma sonrası soğuduktan sonra kül temizliği gerektirir; bu rutin bir kullanıcı işidir.\n\nBarbekü şöminede baca temizliğine ek olarak barbekü ızgarası ve yağ toplayıcının temizliği gelir. Pişirme sonrası ızgara yüzeyinde biriken yağ ve yanmış artıklar, hem hijyen hem de bir sonraki kullanım için temizlenmelidir. Asansör mekanizmalı modellerde kapak sisteminin mekanik kontrolü de periyodik olarak yapılmalıdır.\n\nHer iki tipte de kaplama malzemesi taşın karakterine bağlı olarak zamanla bakım gerektirebilir; patlatma taş veya küştür taşı gibi doğal yüzeyler daha az gözenek içerdiğinden bakımı görece kolaydır. Bakım sıklığı kullanım yoğunluğuna ve mekânın koşullarına göre değişir; kesin bir aralık vermek projeye göre farklılaşır.\n\nKullanım sıklığı bakım gereksinimini doğrudan etkiler. Haftada birden fazla yakılan bir klasik şömine ile yılda yalnızca birkaç kez kullanılan bir şöminede baca temizlik periyodu farklılaşır; bunu kullanım alışkanlığına göre bir profesyonelle konuş. Barbekü şöminede pişirme sonrası ızgara yüzeyini soğumadan önce fırçalamak, bir sonraki kullanımda temizlik yükünü azaltır. Asansör mekanizmalı kapak sistemlerinde yay ve ray bileşenlerinin yıllık kontrolü, uzun vadede mekanik arızaların önüne geçer. Dış mekânda kullanılan barbekü şöminelerde kış aylarında üst ızgara kısmının hava koşullarından korunması için uygun bir örtü kullanılması da mekânın ömrünü uzatır; bu konuda uygulamayı yapan ekipten kullanım talimatı almak yerinde olur.\n\n## Hangi Ev Tipine Hangisi: Somut Senaryolar\n\nŞömine seçimini soyut tercih üzerinden değil, eve ve yaşam biçimine göre yapmak daha sağlıklı bir sonuç verir.\n\nKlasik şömine şu senaryolara uyar: Şehir merkezinde ya da banliyöde, iç mekânda oturma odası veya salonuna odak noktası arayan bir ev sahibisin. Mekânın mimari dili klasik veya geçiş üslubu; dekorasyon mermer ve taş gibi kalıcı malzemelere yatkın. Isıtma işlevi önemli ama asıl beklenti atmosfer. Bacası olan, düzenli kullanım planlanan bir ev için klasik şömine doğal tercih.\n\nBarbekü şömine şu senaryolara uyar: Teraslı ya da bahçeli bir evin sahibisin; yazın dışarıda vakit geçirmeyi, misafir ağırlamayı ve yemek pişirmeyi seviyorsun. Kışın aynı alanda şömine ambiyansı istiyor, yazın ise barbekü kullanmak istiyorsun. Ya da iç mekânda yeterli baca kapasiten var ve çok işlevli bir yapı arıyorsun. Dar dış alanlar için bile barbekü şömine tasarımı üretilebilir; ama bunu keşifle teyit et.\n\nYanar Şömine uygulama yapan şömine markasının 13 ürün kategorisi, farklı mekân ve kullanım senaryolarına göre çeşitlendirilmiştir; hangisinin sana uygun olduğunu görmek için [klasik şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/klasik-somine/) ve [barbekü şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/barbeku-somine/) kategori sayfalarını inceleyebilirsin.\n\nYalnızca iç mekânla sınırlı kalmayan bir düşünme biçimi benimsemeni öneririm: şömine kullanım biçimini de bir senaryo olarak değerlendir. Klasik şömine seçen çoğu ev sahibi onu günlük yaşamın bir parçası olarak çalıştırır; akşam saatlerinde ya da hafta sonları yakarak mekânın havasını değiştirir. Bu kullanım için büyük bir hazne şart değildir; mekânla orantılı, doğru ölçüde bir hazne hem verimi hem de görsel dengeyi sağlar. Barbekü şömine seçen ev sahibi ise onu daha çok etkinlik ve misafir ağırlama bağlamında düşünür; bu nedenle kullanım sıklığı mevsimsel ya da sosyal takvimiyle örtüşür. İki kullanım biçimi de doğrudur ve Yanar Şömine uygulama yapan şömine markasında her iki senaryo için projeye özgü çözüm üretilir.\n\n## Karar: Net Tercih, Net Neden\n\nİkisi arasında kalmak yerine şunu yap: önce işlevi belirle, sonra mekânı değerlendir, ardından keşif randevusu al.\n\nKlasik şömine seç: iç mekânda, ısıtma ve estetik ön plandaysa, el oyması detay ve kaliteli taş işçiliği istiyorsan, mekânın mimari dili bunu taşıyacak ölçek ve yüksekliğe sahipse. YS-201 ve YS-204 gibi modeller, bu kategorinin tasarım kapasitesini görmek için iyi başlangıç noktaları.\n\nBarbekü şömine seç: dış mekânda veya çok işlevli bir alanda, hem yakıt hem ızgara kullanımı bekliyorsan, mekânın baca kapasitesi buna uygunsa. YS-260 ve YS-265 gibi modeller, farklı malzeme dillerinde bu işlevi nasıl karşılayabileceğini gösteriyor.\n\nYanar Şömine uygulama yapan şömine markasında hiçbir ürün standart ölçüde veya sabit fiyatla satılmaz. Ücretsiz keşif hizmetinden yararlanarak mekânının koşullarını, baca durumunu ve kullanım beklentilerini yerinde değerlendirt; teklifini o bilgilere dayanarak al. Keşif randevusu için (0212) 884 13 49 numarasını ara."
+}

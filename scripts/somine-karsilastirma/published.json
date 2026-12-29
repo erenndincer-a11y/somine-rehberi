@@ -3022,5 +3022,61 @@
    }
   ],
   "site_slug": "klasik-mi-barbeku-somine-mi-karsilastirma"
+ },
+ {
+  "pair": "ahsap-mi-dogalgazli-mi",
+  "date": "2026-12-29",
+  "wp_id": 5673,
+  "wp_link": "https://www.yanarsomine.com.tr/ahsap-mi-dogalgazli-mi-somine-karsilastirmasi/",
+  "wp_title": "Ahşap Şömine mi, Doğalgazlı Şömine mi? Kapsamlı Karşılaştırma Rehberi",
+  "products": [
+   "https://www.yanarsomine.com.tr/urun/ys-218/",
+   "https://www.yanarsomine.com.tr/urun/ys-220/",
+   "https://www.yanarsomine.com.tr/urun/ys-219/",
+   "https://www.yanarsomine.com.tr/urun/ys-237/",
+   "https://www.yanarsomine.com.tr/urun/ys-238/",
+   "https://www.yanarsomine.com.tr/urun/ys-236/"
+  ],
+  "products_a": [
+   {
+    "name": "YS-218",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-218/",
+    "aciklama": "odunlu  şömine\n limra taşından odunlu şömine\n limra taşından köşe şömine\n limra taşından alt odunluklu köşe şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-218.jpg"
+   },
+   {
+    "name": "YS-220",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-220/",
+    "aciklama": "odunlu şömine\n limra taşından şömine\n el oyması şömine\n limra tşından alt odunluklu el oyması şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-220.jpg"
+   },
+   {
+    "name": "YS-219",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-219/",
+    "aciklama": "uşak mermerinden şömine\n odunlu şömine\n el oyması uşak mermeri şömine\n el oyması orta şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-219.jpg"
+   }
+  ],
+  "products_b": [
+   {
+    "name": "YS-237",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-237/",
+    "aciklama": "kodunlu şömine\n klasik şömine\n varak detaylı masif sapelli ağacından ahşap sömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-237.jpg"
+   },
+   {
+    "name": "YS-238",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-238/",
+    "aciklama": "klasik şömine\n köşe şömine\n masif sapelli ağacından şömine\n odunlu köşe şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-238.jpg"
+   },
+   {
+    "name": "YS-236",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-236/",
+    "aciklama": "elektrikli şömine\n masif ahşaptan elektrikli şömine\n klasik elektrikli şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-236.jpg"
+   }
+  ],
+  "site_slug": "ahsap-mi-dogalgazli-mi-karsilastirma"
  }
 ]

@@ -147,7 +147,9 @@ def kural(site):
 {liste_metni(site)}
 
 Kurallar:
-- Yazının gerçekten ele aldığı konuyu destekleyen kaynakları seç; en fazla {KAYNAK_MAX} kaynak.
+- Her kaynak, yazının ana konusunu ya da yazıda bir bölüm boyunca anlatılan bir konuyu DOĞRUDAN desteklemeli;
+  yazıda tek cümlede geçen yan konu (ör. hamam yazısında ısıtma seçeneklerinin adı) için kaynak seçme. En fazla {KAYNAK_MAX} kaynak.
+- Yazının kendisi bir kaynak/araştırma ise onu kendine kaynak gösterme.
 - Yazıda o konu yoksa o kaynağı seçme. Hiçbiri uymuyorsa YOK yaz; zorla kaynak ekleme.
 - Yanıt yalnız kimliklerden oluşur, her satıra bir kimlik (ör. yangin-yonetmeligi)."""
 

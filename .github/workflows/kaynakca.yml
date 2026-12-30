@@ -3,9 +3,9 @@ name: Kaynaklar Bölümü (kaynak ataması)
 # Kaynaklar bölümü olmayan yazılara doğrulanmış kütüphaneden (scripts/kaynak.py) frontmatter `sources` ekler (Batch API).
 # Gövde değişmez; önceki hâl git geçmişinde. Uygun kaynağı olmayanlar scripts/kaynakca/kaynak-yok.json'a yazılır.
 on:
-  # Günlük çalışma onaydan sonra açılacak:
-  # schedule:
-  #   - cron: '45 16 * * *'
+  # Günlük: yeni yazılara Kaynaklar (kaynak-yok.json olanlar atlanır)
+  schedule:
+    - cron: '45 16 * * *'
   workflow_dispatch:
     inputs:
       dry_run:

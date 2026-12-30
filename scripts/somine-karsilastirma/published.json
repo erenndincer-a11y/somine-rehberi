@@ -3078,5 +3078,61 @@
    }
   ],
   "site_slug": "ahsap-mi-dogalgazli-mi-karsilastirma"
+ },
+ {
+  "pair": "ahsap-mi-aski-mi",
+  "date": "2026-12-30",
+  "wp_id": 5753,
+  "wp_link": "https://www.yanarsomine.com.tr/ahsap-mi-aski-mi-somine-karsilastirmasi/",
+  "wp_title": "Ahşap Şömine mi Askı Şömine mi? Doğru Seçim İçin Kapsamlı Karşılaştırma",
+  "products": [
+   "https://www.yanarsomine.com.tr/urun/ys-218/",
+   "https://www.yanarsomine.com.tr/urun/ys-220/",
+   "https://www.yanarsomine.com.tr/urun/ys-219/",
+   "https://www.yanarsomine.com.tr/urun/ys-248/",
+   "https://www.yanarsomine.com.tr/urun/ys-247/",
+   "https://www.yanarsomine.com.tr/urun/ys-246/"
+  ],
+  "products_a": [
+   {
+    "name": "YS-218",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-218/",
+    "aciklama": "odunlu  şömine\n limra taşından odunlu şömine\n limra taşından köşe şömine\n limra taşından alt odunluklu köşe şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-218.jpg"
+   },
+   {
+    "name": "YS-220",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-220/",
+    "aciklama": "odunlu şömine\n limra taşından şömine\n el oyması şömine\n limra tşından alt odunluklu el oyması şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-220.jpg"
+   },
+   {
+    "name": "YS-219",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-219/",
+    "aciklama": "uşak mermerinden şömine\n odunlu şömine\n el oyması uşak mermeri şömine\n el oyması orta şömine",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-219.jpg"
+   }
+  ],
+  "products_b": [
+   {
+    "name": "YS-248",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-248/",
+    "aciklama": "",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-248.jpg"
+   },
+   {
+    "name": "YS-247",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-247/",
+    "aciklama": "",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-247.jpg"
+   },
+   {
+    "name": "YS-246",
+    "url": "https://www.yanarsomine.com.tr/urun/ys-246/",
+    "aciklama": "",
+    "gorsel": "https://www.yanarsomine.com.tr/wp-content/uploads/2024/01/YS-246.jpg"
+   }
+  ],
+  "site_slug": "ahsap-mi-aski-mi-karsilastirma"
  }
 ]

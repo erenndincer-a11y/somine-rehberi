@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Ahşap Şömine mi Askı Şömine mi? Doğru Seçim İçin Kapsamlı Karşılaştırma",
+  "description": "Ahşap şömine mi, askı şömine mi? Mekân, baca durumu ve tasarım tercihine göre doğru seçimi yapmak için bu rehberi oku.",
+  "keyPoints": [
+   "Ahşap şömine geleneksel malzeme ve sıcak atmosferiyle öne çıkarken, askı şömine minimal duruşu ve mekân içindeki etkisiyle modern yapılarda tercih edilir.",
+   "Baca durumu her iki tip için de belirleyicidir; keşfe gelmeden model seçme.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tipte de projeye özgü tasarım ve uygulama sunar.",
+   "İki tipin de güçlü olduğu durumlar farklıdır; karar mekândan, bacadan ve kullanım alışkanlığından çıkar."
+  ],
+  "faq": [
+   {
+    "q": "Ahşap şömine ile askı şömine arasındaki temel fark nedir?",
+    "a": "Ahşap şömine, limra taşı veya mermer gibi geleneksel malzemelerle kaplı, tabana oturan bir yapıya sahipken; askı şömine tavandan ya da duvardan asılı biçimde mekânın ortasına veya köşesine konumlandırılır. Bu fark hem görsel dili hem kurulum gereksinimlerini doğrudan etkiler."
+   },
+   {
+    "q": "Her iki tip için de baca zorunlu mu?",
+    "a": "Odunlu yanan ahşap şöminelerde baca zorunludur ve baca durumu projenin temel parametresidir. Askı şömineler de genellikle odunlu veya kapalı hazne sistemleriyle üretilir; dolayısıyla çoğu modelde baca gereksinimi yine vardır. Kesin bilgi için ücretsiz keşif sırasında baca durumunuzu uzmanla değerlendirin."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır. 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da tasarım, üretim ve uygulamayı kendi bünyesinde yürütür; sabit fiyat listesi yoktur, her proje keşif ve teklif usulüyle hayata geçirilir."
+   },
+   {
+    "q": "Fiyat bilgisi alabilir miyim?",
+    "a": "Yanar Şömine uygulama yapan şömine markası olarak çalıştığından sabit bir fiyat listesi bulunmaz. Her proje mekânın ölçüsüne, baca durumuna ve seçilen malzemeye göre şekillenir; teklif almak için ücretsiz keşif randevusu oluşturmanız gerekir."
+   },
+   {
+    "q": "Kurulumu kim yapıyor?",
+    "a": "Yanar Şömine tasarım ve üretimin yanı sıra uygulamayı da kendi ekibiyle yerinde gerçekleştirir. İş başka bir uygulayıcıya devredilmez; keşiften teslimata kadar tek bir ekip projeyi yürütür."
+   },
+   {
+    "q": "Ahşap şömine küçük bir salona uyar mı?",
+    "a": "Ahşap şömineler tabana oturan ve kaplama malzemesiyle belirli bir hacim kaplayan yapılardır. Küçük mekânlarda ölçülendirme kritik hale gelir. Mekânı ölçmeden model seçme; keşif sırasında uzman, mevcut alana uygun hazne ve kaplama boyutunu belirler."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odunlu (açık ya da kapalı hazne)",
+     "Odunlu veya kapalı hazne; projeye göre değişir"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu",
+     "Zorunlu (çoğu modelde)"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi",
+    "values": [
+     "Limra taşı, Uşak mermeri, el oyması ahşap ve taş",
+     "Projeye göre; metal ve sıva gibi yüzeyler yaygın"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Tabana oturan, cepheli yapı",
+     "Tavandan ya da duvardan asılı; 360° veya tek cephe"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Klasik, geleneksel veya karma iç mekânlar",
+     "Modern, minimal, yüksek tavanlı mekânlar"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yanar Şömine ekibi (yerinde montaj)",
+     "Yanar Şömine ekibi (yerinde montaj)"
+    ]
+   },
+   {
+    "label": "Isıtma mı / atmosfer mi",
+    "values": [
+     "Her ikisi; odunlu hazneyle ısıtma işlevi güçlü",
+     "Ağırlıklı olarak atmosfer; ısıtma projeye göre değişir"
+    ]
+   },
+   {
+    "label": "Bakım",
+    "values": [
+     "Baca temizliği + hazne bakımı yıllık önerilir",
+     "Baca temizliği + hazne bakımı; yapıya bağlı"
+    ]
+   }
+  ],
+  "verdict": "Geleneksel malzemelere, tabana oturan sağlam bir görünüme ve odunlu yakıtın ısısına değer veriyorsan ahşap şömine doğru seçimdir. Mekânı görsel olarak dönüştürmek, modern bir dil yakalamak ve şöminenin mekân içinde ayrı bir nesne gibi durmasını istiyorsan askı şömine öne çıkar. İkisinde de baca durumu ve mekân ölçüleri projeyi belirler; karar vermeden önce keşif yaptır.",
+  "bestForA": "Klasik veya karma dekorasyonlu evlerde, odunlu ısının öncelikli olduğu ve geleneksel malzemelerin tercih edildiği mekânlar için ahşap şömine uygundur.",
+  "bestForB": "Yüksek tavanlı, modern ya da minimal iç mekânlarda şöminenin görsel odak noktası olmasını isteyen ev sahipleri için askı şömine uygundur.",
+  "heroA": "YS-220",
+  "heroB": "YS-248",
+  "imageSceneA": "A warm traditional living room with stone fireplace surround in limra stone with hand-carved details, burning wood fire casting amber glow on herringbone oak floor, late afternoon natural light from tall windows, no people.",
+  "imageSceneB": "A minimalist high-ceilinged living room with a suspended pendant fireplace hanging centrally, concrete and white oak surfaces, moody evening light, flames visible through glass, no people.",
+  "imageAlt": "Sol tarafta limra taşından el oymalı ahşap şömine, sağ tarafta tavandan sarkan modern askı şömine; iki tip yan yana karşılaştırma görseli."
+ },
+ "body": "İkisi arasında net bir doğru-yanlış yok; hangisinin doğru olduğu, mekânın, bacanın ve ev sahibinin beklentisinin bileşiminden çıkar.\n\n1986'dan bu yana Yanar Şömine uygulama yapan şömine markası olarak yüzlerce farklı projede bu iki tipi de uyguladık. Aynı soruyu defalarca duyduk: \"Ahşap mı, askı mı?\" Cevap her seferinde farklı çıktı. Bu yazıda o cevabın nasıl şekillendiğini adım adım açıklıyoruz.\n\n## Tanım ve Temel Fark: İki Tip Aslında Neyi Anlatıyor?\n\nAhşap şömine, Türkiye'de onlarca yıldır uygulanan, tabana oturan ve gövdesi doğal taş veya ahşap malzemeyle kaplanan geleneksel şömine tipidir. Söz konusu \"ahşap\" ifadesi çoğunlukla kaplama malzemesini değil genel kategorinin adını karşılar; gerçek ürünlere bakıldığında limra taşı ve mermer gibi malzemelerin kullanıldığı görülür. Yanar Şömine kataloğundaki [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/), el oyması limra taşından üretilmiş, odunluklu bir örnektir.\n\nAskı şömine ise tamamen farklı bir mimari düşünceden doğar. Şömine gövdesi tabana değil, tavana veya duvara bağlıdır; mekân içinde bağımsız bir nesne gibi durur. Bu yaklaşım 2000'li yılların başından itibaren modern iç mimaride güçlü bir yer edindi. Görsel etkisi, geleneksel şöminelerden belirgin biçimde ayrışır.\n\nİki tipin temel farkı yapısal konumdur: biri yere basar, diğeri havada durur. Bu fark tasarımdan kuruluma, malzeme seçiminden mekân planlamasına kadar her karara yansır. Hangisinin \"daha iyi\" olduğu sorusu yanlış sorudur; doğru soru hangisinin o mekâna, o yaşam biçimine uyduğudur.\n\nAhşap şömine kategorisi kendi içinde de çeşitlenir. Köşe konumlu modeller odanın iki duvarını birleştiren noktalara yerleştirilebilir; bu durum özellikle dikdörtgen planlı salonlarda alan verimliliği açısından avantaj sağlar. El oyması detaylar ise her modeli biricik kılar; seri üretimde bulunamayacak bir özgünlük sunar. Yanar Şömine uygulama yapan şömine markası olarak bu kategoride üretilen her ürün standart bir kalıba değil, projenin gereksinimlerine göre biçimlenir.\n\n## Hazne ve Yakıt: Gerçekten Ne Yakıyorsunuz?\n\nHer iki tip de odunlu yakıt üzerine kurgulanabilir. Ahşap şömineler açık ya da kapalı hazneyle üretilir; Yanar Şömine kataloğundaki modellerde odunlu hazne standarttır. [YS-218](https://www.yanarsomine.com.tr/urun/ys-218/), limra taşından köşe konumlu bir şöminedir ve alt odunluğuyla birlikte hem işlevsel hem dekoratif bir çözüm sunar. Kapalı hazne seçildiğinde yanma verimi artar, kıvılcım riski azalır.\n\nAskı şömineler de büyük ölçüde odunlu sistemlerle çalışır. Hazneler genellikle görünür camla çevrilmiştir; alevin her açıdan izlenebilmesi tasarımın ayrılmaz parçasıdır. Bazı modellerde biyoetanol tercih edilebilir; ancak bu doğrudan projeye ve ürün seçimine bağlıdır.\n\nYakıt tercihi performansı doğrudan etkiler. Odunlu sistemlerde ısıtma kapasitesi belirgindir; mekânı gerçekten ısıtmak istiyorsan odunlu kapalı hazne mantıklıdır. Yalnızca atmosfer yaratmak, estetik bir odak noktası oluşturmak istiyorsan yakıt tipi ikincil plana düşer. Önce bu soruyu kendine sor: şömineni yakarken ne hissettirmesini bekliyorsun?\n\nHazne boyutu da önemli bir değişkendir. Büyük bir odun haznesi uzun süre ısı tutarken küçük hazne daha sık odun yüklenmesini gerektirir. Bu tercih hem kullanım alışkanlığına hem de ısıtılacak alanın büyüklüğüne bağlıdır. Askı şöminelerde hazneler çoğunlukla cam yüzeylerle çevrelendiğinden alevin görsel etkisi ön plana çıkar; ısıtma ikincil konuma düşebilir. Hangi ihtiyacın öncelikli olduğuna göre hazne seçimi de netleşir.\n\n## Baca Durumu: Proje Başlamadan Önce Bilinmesi Gereken\n\nBaca, şömine projesinin en belirleyici teknik parametresidir. Ahşap şöminelerde baca zorunludur; baca yoksa ya mevcut yapıya baca eklenmesi gerekir ya da farklı bir yakıt sistemi değerlendirilir.\n\nAskı şömineler de çoğunlukla baca gerektirir. Havada duran bir gövde bacanın gereksiz olduğu anlamına gelmez; duman tahliyesi her odunlu sistemde çözülmesi gereken bir mühendislik sorunudur. Baca bağlantısının nasıl yapılacağı, borunun mekândan nasıl geçirileceği ve tasarımla nasıl bütünleştirileceği askı şömine projelerinde özellikle dikkat gerektiren noktalardır.\n\nBacayı önce kontrol et. Mevcut bir baca varsa durumu, ölçüsü ve çekişi yerinde değerlendir. Baca yoksa ek bir inşaat süreci gerekip gerekmediğini öğren. Yanar Şömine uygulama yapan şömine markasının sunduğu ücretsiz keşif hizmetinde bu değerlendirme yerinde yapılır; keşfe gelmeden model seçme.\n\nApartman dairelerinde baca durumu daha karmaşık bir hal alabilir. Mevcut bir baca şaftı varsa kullanılabilir; yoksa alternatif tahliye çözümlerinin mühendislik açısından değerlendirilmesi gerekir. Müstakil yapılarda ise yeni baca eklenmesi teknik olarak daha yönetilebilir bir süreçtir. Her iki tipte de bu sorun çözülmeden proje ilerleyemez; bu yüzden keşif randevusu gerçek anlamda tasarruf sağlar.\n\n## Tasarım ve Malzeme: Hangi Dil Evinize Konuşuyor?\n\nAhşap şömineler malzeme zenginliğiyle öne çıkar. Limra taşı, Uşak mermeri, el oyması detaylar bu kategorinin temel unsurlarıdır. [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/), Uşak mermerinden el oyması detaylarla üretilmiş bir modeldir; tek başına bir mimari öge gibi durur. Bu malzemeler yıllar içinde olgunlaşır, doğal patina kazanır ve ev sahibine hem işlevsel hem koleksiyoner değeri taşıyan bir nesne sunar.\n\nAskı şöminelerde tasarım dili daha akışkandır. Metal yüzeyler, sıva, cam ve minimal detaylar öne çıkar. Mekânın renk paletine ve mobilya seçimine göre biçimlendirilebilir. Askı kategorisindeki [YS-247](https://www.yanarsomine.com.tr/urun/ys-247/) ve [YS-246](https://www.yanarsomine.com.tr/urun/ys-246/) gibi modeller bu anlayışın somut örnekleridir.\n\nŞunu sormak gerekir: evinizin iç mimarisi hangi dili konuşuyor? Klasik, geçiş tarzı ya da karma bir dekorasyonda ahşap şömineyi doğal bir parça olarak yerleştirmek kolayken, tam anlamıyla minimal bir mekânda aynı nesne yabancı durabilir. Tersine, modern bir evin oturma odasına tabana oturan büyük bir limra taşı şömine de aynı gerilimi yaratır. Malzeme seçimi mekândan bağımsız değerlendirilemez.\n\nLimra taşının gözenekli ve açık renkli dokusu, mekâna doğal ve kırsal bir sıcaklık katarken Uşak mermeri daha parlak ve resmi bir ifade taşır. Bu iki malzeme aynı kategoride birbirinden farklı atmosferler yaratır. Hangisini seçeceğini belirlemek için mekânın zemin kaplamasına, duvar rengine ve mobilya tonlarına bakman yeterli olacaktır. Askı şöminelerde ise yüzey seçimi çoğunlukla yapının görünür metal aksamı veya boru detaylarıyla ilişkilendirilir; bu da mekânın genel renk paletine uyum sağlamayı kolaylaştırır.\n\n## Mekân ve Ölçü Uyumu: Küçük Hesaplama Hataları Büyük Sorun Üretir\n\nAhşap şömineler tabana oturur ve gövdesiyle belirli bir alan kaplar. Küçük ya da dar mekânlarda oran sorunu yaşanabilir; şömine, oturma grubunun önünde baskın bir kitle oluşturabilir. Öte yandan büyük, yüksek tavanlı klasik salonlarda ahşap şömine mekânı tamamlayan bir merkez öge hâline gelir.\n\nAskı şöminelerin tavan yüksekliğiyle ilişkisi doğrudandır. Yüksek tavanlar bu tipin en doğal ortamıdır; askı elemanları ve baca borusu görsel bir kompozisyon oluşturur. Alçak tavanlı mekânlarda ise boru geçişleri daha kısıtlı hâle gelir, tasarım baskı altında kalabilir.\n\nMekânı ölçmeden model seçme. Bu uyarı her proje için geçerlidir ama özellikle iki tip arasında kararsız kalındığında kritik öneme taşır. Tavan yüksekliği, oda genişliği, duvar boşlukları ve mobilya yerleşimi şömine tipini doğrudan belirler. Yanar Şömine uygulama yapan şömine markası olarak çalıştığımız için bu ölçülendirme süreci projenin başlangıç noktasıdır.\n\nAçık planlı mekânlarda askı şömine ek bir avantaj sunar: tabanda yer kaplamadığı için yürüyüş aksları ve mobilya yerleşimi üzerinde daha az kısıt yaratır. Bu özellik özellikle mutfak-salon geçişinin sürekli kullanıldığı modern yaşam alanlarında pratikte hissedilir. Ahşap şöminelerin kaplama gövdesi ise bazen oturma grubunun bir parçası gibi planlara dahil edilir; sehpanın ya da köşe koltuğun konumu şömine gövdesine göre belirlenir. Bu iki yerleşim mantığı mobilya seçimini de etkiler.\n\n## Kurulum ve Uygulama Süreci: Sahada Neler Oluyor?\n\nİki tipin kurulum süreci teknik açıdan farklı gereksinimler doğurur. Ahşap şöminelerde zemin taşıma kapasitesi, ocak tabanı hazırlığı ve baca bağlantısı ana başlıklardır. Özellikle mermer veya taş kaplamalı modellerde ağırlık yönetimi projenin bir parçasıdır.\n\nAskı şöminelerde tavan veya duvar taşıma kapasitesi kritik hâle gelir. Montaj noktaları doğru belirlenmezse yapısal sorunlar uzun vadede gün yüzüne çıkabilir. Baca borusunun mekândan nasıl geçirildiği ve nasıl gizlendiği ya da görünür bırakıldığı da ayrı bir tasarım kararıdır.\n\nYanar Şömine tasarım ve üretimin yanında kurulumu da kendi ekibiyle yerinde gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu, keşiften teslimata kadar tek bir ekibin projeyi yönettiği anlamına gelir. Sahada beklenmedik bir durumla karşılaşıldığında karar aynı ekipten çıkar; koordinasyon kaybı yaşanmaz.\n\n## Kullanım ve Bakım: Uzun Vadede Ne Beklenmeli?\n\nOdunlu ahşap şöminelerde yıllık baca temizliği zorunludur. Kurum birikimi hem verimi düşürür hem güvenlik riski oluşturur. Hazne içindeki kül ve yanma artıkları düzenli aralıklarla temizlenmelidir. Limra taşı veya mermer yüzeyler kaplama türüne göre farklı temizlik gereksinimleri ortaya koyabilir; sert kimyasallardan kaçınmak gerekir.\n\nAskı şöminelerde bakım gereksinimleri büyük ölçüde odunlu ahşap şöminelerle örtüşür: baca temizliği ve hazne bakımı yine geçerlidir. Ek olarak askı elemanlarının ve bağlantı noktalarının periyodik kontrolü önerilir. Görünür metal yüzeyler varsa bunların bakımı da mekânın genel temizlik rutinine dahil edilmelidir.\n\nHer iki tip için de şu alışkanlık edinilebilir: sezonu kapatırken bacayı ve hazneyi kontrol et, bir sonraki sezonu temiz ve güvenli ekipmanla aç. Bu basit disiplin şöminenin ömrünü ve verimini doğrudan uzatır.\n\nAhşap şöminelerde taş ve mermer yüzeyler zamanla kararma ya da leke tutma riski taşıyabilir. Bu durum özellikle yoğun kullanımda ve yetersiz havalandırmada gündeme gelir; düzenli, hafif temizlik rutini bu riski minimize eder. Askı şöminelerde görünür metal yüzeyler ve cam paneller daha sık görsel kontrole ihtiyaç duyar; cam yüzeylerde is birikimi alevin görünürlüğünü doğrudan etkiler ve temizlik bu tip için daha belirgin bir bakım kalemi hâline gelir. Her iki tipte de sezonu kapatmadan önce bir uzman gözüyle kontrol yaptırmak uzun vadede daha az sorun demektir.\n\n## Hangi Ev Tipine Hangisi Daha Uygun?\n\nSomut durumlar üzerinden gidelim. Villanın ana oturma odası geniş, tavan yüksekliği normal ve dekorasyon klasik ya da karma bir çizgideyse ahşap şömine güçlü adaydır. Özellikle taş veya mermer zemin ve klasik mobilyaların bulunduğu mekânlarda bu tip mekânla bütünleşir, yapay durmaz.\n\nModern bir daire ya da müstakil evin oturma odası yüksek tavanıyla öne çıkıyorsa, mobilyalar sade ve düşük profiiliyse ve mekânın odak noktasına görsel olarak güçlü bir eleman konulmak isteniyorsa askı şömine işe yarar. Özellikle açık planlı mekânlarda askı şömine hem mutfak-salon geçişini vurgulayabilir hem de mekânı tanımlayıcı bir rol üstlenebilir.\n\nYazlık veya kış evi gibi mevsimsel kullanım söz konusuysa ısıtma kapasitesi öne çıkar. Odunlu kapalı hazneyle çalışan ahşap şömine bu senaryoda pratik bir tercih olabilir. Yalnızca özel günlerde, misafir ağırlama anlarında yakılacak bir şömine düşünülüyorsa atmosfer öncelikli olur ve iki tip de bu ihtiyacı karşılar.\n\nYanar Şömine uygulama yapan şömine markasının 13 kategorisi arasında bu iki tipin dışında da seçenekler mevcut: çift taraflı, L tipi modern, rustik ve daha fazlası. Bir kategoriye karar vermeden önce kataloğa göz atmak, farklı alternatifleri değerlendirmek için zaman ayırmak mantıklıdır.\n\nKarma kullanımlı evlerde, yani hem misafir ağırlanan hem de aile ile gündelik hayatın sürdüğü mekânlarda iki tipin ihtiyaçları çakışabilir. Bu durumda öncelik sırasını netleştirmek gerekir: gündelik ısıtma mı, özel anlara yönelik atmosfer mi? Gündelik kullanım baskınsa odunlu kapalı hazneli ahşap şömine güçlü bir seçenektir. Mekânın kimliğini tanımlamak, ziyaretçilerin dikkatini çeken bir mimari öge yaratmak öncelikliyse askı şömine bu işlevi daha doğrudan yerine getirir. Yanar Şömine uygulama yapan şömine markasının keşif sürecinde bu öncelikler konuşulur ve projeye yansıtılır.\n\n## Karar: Hangisi Senin Şöminendir?\n\nAhşap şömine doğal malzemeye, el işçiliğine ve köklü bir sıcaklığa değer veren ev sahipleri için doğru seçimdir. Mekânda kalıcı, olgun ve hem ısıtma hem atmosfer yaratan bir nesne istiyorsan bu tip güvenli limandır.\n\nAskı şömine ise mekânı yeniden tanımlamak isteyen, şöminenin bir dekoratif öge olmaktan çıkıp mimari bir ifadeye dönüşmesini bekleyen ev sahipleri için biçilmiş kaftandır. Modern dili ve mekânla kurduğu dinamik ilişki bu tipin en güçlü yanıdır.\n\nYanar Şömine uygulama yapan şömine markası olarak şunu söyleyebiliriz: en doğru kararlar keşif sırasında verilir. Mekânı yerinde görmeden, bacayı değerlendirmeden, oturma düzenini konuşmadan yapılan seçimler çoğu zaman revizyon gerektirir. Ücretsiz keşif randevusu oluşturmak için (0212) 884 13 49 numarasını arayabilirsin; çalışma saatleri Pazartesi–Cumartesi, 09:00–19:00. Ahşap şömine kategorisinin tamamına [buradan](https://www.yanarsomine.com.tr/urun-kategori/somineler/ahsap-somine/), askı şömine kategorisine ise [buradan](https://www.yanarsomine.com.tr/urun-kategori/somineler/aski-somine/) ulaşabilirsin."
+}

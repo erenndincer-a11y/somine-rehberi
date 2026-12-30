@@ -30,6 +30,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Tasarım, üretim ve montajı kendi ekibiyle gerçekleştirir; işi başka bir uygulayıcıya devretmez. 13 farklı ürün kategorisinde çalışan marka, her projeye ücretsiz keşifle başlar ve mekânı yerinde ölçerek özel tasarım hazırlar."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 > **Özetle:** Şömine yakmak öğrenilebilir bir alışkanlıktır; doğru hazırlık, kuru odun ve açık damper bu alışkanlığın üç sabit koşuludur. Teknik sırayı bir kez kavradıktan sonra her yakma daha az müdahale, daha az duman ve daha uzun süren ateş anlamına gelir. Yeni bir şömine planlanıyorsa mekân ölçüsünü ve kullanım biçimini baştan belirlemek, sonradan pişmanlık yaşatmaz.
 

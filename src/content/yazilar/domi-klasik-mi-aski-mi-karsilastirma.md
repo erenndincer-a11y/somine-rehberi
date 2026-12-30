@@ -74,6 +74,15 @@ faq:
     a: "Her iki tip de projeye özel üretildiğinden, keşif ve teklif aşamasında kaplama malzemesi, renk, hazne genişliği ve boyutlar üzerinde değişiklik yapılabilir. Üretim başladıktan sonra yapısal değişiklik mümkün olmayabilir; bu yüzden keşif randevusunda tüm tercihlerinizi paylaşın."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 Evinizin bacası varsa ve klasik bir iç mimariye yöneliyorsanız dömi klasik şömine; baca sorununuz varsa ve modern bir mekân yaratmak istiyorsanız askı şömine doğal seçiminizdir.
 

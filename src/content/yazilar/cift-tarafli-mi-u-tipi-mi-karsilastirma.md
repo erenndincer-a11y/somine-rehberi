@@ -70,6 +70,15 @@ faq:
     a: "Her model özel ölçü ve tasarım olduğundan kaplama malzemesi projeye göre şekillenir. Mevcut ürünlerde kültür taşı, beyaz Muğla mermer, Cream Dor, Emprador ve Alexander Black mermer gibi seçenekler görülür; tercih mekânın renk paleti ve kullanıcının talebiyle belirlenir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 İki şöminenin de baca gerektirdiğini ve özel ölçüde üretildiğini biliyorsanız, aralarındaki gerçek fark mekânınızın koşullarında gizlidir.
 

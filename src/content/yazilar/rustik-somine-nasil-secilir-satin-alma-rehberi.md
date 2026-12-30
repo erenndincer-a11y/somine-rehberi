@@ -39,6 +39,19 @@ faq:
     a: "Yanar Şömine tasarım ve üretimin yanında montaj ve kurulumu da kendi ekibiyle yerinde gerçekleştirir. İşi başka bir uygulayıcıya devretmez. Bu durum, ölçü hatasını ve malzeme uyumsuzluğunu büyük ölçüde azaltır."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Rustik şömine seçmek; önce mekânı, sonra malzemeyi, en son modeli değerlendirmekten ibarettir.
 

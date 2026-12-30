@@ -68,6 +68,15 @@ faq:
     a: "Odun yakıtlı her iki tipte de baca temizliği periyodik olarak yapılmalıdır. Klasik şöminenin taş ve mermer kaplamaları dayanıklıdır ancak hazneye erişim mekânsal konumuna göre farklılık gösterir. Askı şöminenin tüm cepheleri görünür ve ulaşılabilir olduğundan rutin temizlik genellikle daha kolaydır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Klasik şömine ve askı şömine arasındaki seçim çoğunlukla zevk meselesi değil, evinizin izin verdiği şeyin meselesidir.
 

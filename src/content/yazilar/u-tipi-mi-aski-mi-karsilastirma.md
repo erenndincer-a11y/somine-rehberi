@@ -70,6 +70,15 @@ faq:
     a: "Yanar Şömine, (0212) 884 13 49 numaralı telefondan Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşılabilir. Ekip, randevu sonrası evinize gelerek ölçü alır ve mekânınıza uygun model önerisini yerinde sunar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 İki model arasındaki seçim çoğu zaman zevk meselesi değil, evinizin fiziksel kısıtları meselesidir.
 

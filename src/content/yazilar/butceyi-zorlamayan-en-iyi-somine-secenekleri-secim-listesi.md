@@ -49,6 +49,15 @@ faq:
     a: "Kaplama seçimini üç faktör belirler: iç mekânın genel stili, bütçenin ne kadarının kaplamayla karşılanacağı ve bakım pratiği. Tek tip mermer veya doğal taş, işçilik açısından en sade çözümdür; kültür taşı rustik bir doku sunarken uygulama süresi kısadır. El oyması veya çok bileşenli karışık kompozisyonlar ise daha uzun işçilik süresi gerektirir."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Evinize uygun şömine, estetik beğeniden önce evinizin fiziksel koşullarıyla örtüşen seçenektir.
 

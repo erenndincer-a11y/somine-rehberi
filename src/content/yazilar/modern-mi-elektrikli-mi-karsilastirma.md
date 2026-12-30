@@ -72,6 +72,15 @@ faq:
     a: "Hayır. Elektrikli şöminelerdeki alev görüntüsü LED ya da optik teknolojisiyle üretilen bir simülasyondur; gerçek yanma yoktur. Bu nedenle duman, kül ve baca ihtiyacı da ortaya çıkmaz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Evinizin baca durumu bu soruyu büyük ölçüde sizin yerinize yanıtlar.
 

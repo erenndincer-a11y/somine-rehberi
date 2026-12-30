@@ -32,6 +32,19 @@ faq:
     a: "Yanar Şömine ekibi yerinde gelir, mekânı ve mevcut baca durumunu ölçer, kullanım ihtiyacını dinler ve uygun şömine-baca uyumunu değerlendirir. Keşif ücretsizdir; ardından sana projeye özgü bir teklif sunulur. Randevu için (0212) 884 13 49 numarasını arayabilirsin, çalışma saatleri Pazartesi–Cumartesi 09:00–19:00."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 > **Güvenlik notu:** Bacada yoğun katran birikimi baca yangını ve dumanın iç mekâna geri tepmesi yoluyla ciddi karbonmonoksit riski oluşturur. Şömineden alışılmadık çatırtı, keskin kimyasal koku veya belirgin ısınma fark edersen ateşi hemen söndür, mekânı havalandır ve baca içine kesinlikle kendin müdahale etmeden yetkili bir uzmana başvur.
 

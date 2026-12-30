@@ -68,6 +68,15 @@ faq:
     a: "Her iki tipte de hazne ve üst konstrüksiyon yüksekliği projeye göre belirlenir; ancak çift taraflı modellerde baca kanalının geçişi için yeterli tavan boşluğu şarttır. Doğalgazlı modeller baca gerektirmediğinden tavan kısıtlamasına daha az duyarlıdır. Kesin bilgiyi yerinde keşifle teyit et."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Hangi şömineni seçeceğini baca durumun, yakıt erişimin ve mekân planın belirler; geri kalan her şey bu üç değişkenden türer.
 

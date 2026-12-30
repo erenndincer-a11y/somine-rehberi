@@ -70,6 +70,19 @@ faq:
     a: "Hayır. Yanar Şömine, tasarım ve üretimin yanında kurulum ve montajı da kendi ekibiyle yerinde gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu durum hem doğalgazlı hem modern şömine projeleri için geçerlidir."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Doğalgazlı şömine ile modern şömine arasındaki fark yalnızca görünümde değil, evin teknik altyapısında başlar.
 

@@ -39,6 +39,15 @@ faq:
     a: "Aktif kullanım sezonunda ayda bir kez baca kontrolü ve kül temizliği önerilir. Sezon sonu genel temizlikte hazne içi, ızgara yüzeyi ve baca ağzı ayrı ayrı gözden geçirilmelidir. Kullanılan malzemeye (döküm, granit, mermer) göre temizlik yöntemi değişebilir; üretici talimatlarına uymak ömrü doğrudan etkiler."
 featured: false
 draft: false
+sources:
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 Barbekü şömine; kapalı teras, veranda, kış bahçesi ve bahçe köşesi gibi yarı açık ya da tam kapalı mekânlara kurulabilir.
 

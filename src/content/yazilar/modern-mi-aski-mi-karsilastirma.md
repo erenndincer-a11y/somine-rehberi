@@ -72,6 +72,11 @@ faq:
     a: "Her iki tip de özel ölçü tasarım olduğundan sabit fiyat listesi yoktur. Yanar Şömine ücretsiz keşif hizmetiyle yerinde ölçüm ve öneri sunar. (0212) 884 13 49 numarasını arayarak veya yanarsomine.com.tr adresinden randevu alarak süreci başlatabilirsiniz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 İki şömine tipi arasındaki gerçek fark estetik değil, yapısaldır: biri zemine oturur ve evin baca düzenine entegre olur, diğeri havaya asılır ve mekânın taşıyıcı yapısına bağlanır.
 

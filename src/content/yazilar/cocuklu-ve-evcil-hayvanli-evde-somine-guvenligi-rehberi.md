@@ -34,6 +34,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece'de faaliyet göstermektedir. Tüm şömineler özel ölçü ve özel tasarım olarak üretilir, tasarımdan montaja kadar her aşama markanın kendi ekibi tarafından yürütülür. Ücretsiz yerinde keşif hizmeti için (0212) 884 13 49 numaralı hattan hafta içi ve cumartesi 09:00–19:00 saatleri arasında ulaşılabilir."
 featured: false
 draft: false
+sources:
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 > **Özetle:** Çocuklu ve evcil hayvanlı evlerde şömine güvenliği tek seferlik bir kurulumdan ibaret değildir; fiziksel bariyer, doğru depolama ve sürekli gözetim birlikte işlediğinde ateşin konforu riske dönüşmez. Tasarım aşamasında güvenlik ihtiyacını paylaşmak, sonradan yapılan eklemelerden çok daha etkili bir koruma sağlar.
 

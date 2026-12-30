@@ -30,6 +30,23 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet gösterir. Her şömine, mekânın ölçüsüne ve kullanıcının talebine özel olarak tasarlanır ve üretilir; standart, raftan satın alınan bir ürün yoktur. Üretimin yanı sıra kurulum da markanın kendi ekibi tarafından yerinde yapılır. Ücretsiz keşif için (0212) 884 13 49 numaralı hattan hafta içi ve cumartesi 09:00–19:00 arasında ulaşabilirsin."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Güvenlik notu:** Şömine yanarken oda sürekli ve yoğun duman doluyorsa karbonmonoksit birikimi riski vardır; ateşi hemen söndür, kapı ve pencereleri açarak mekânı havalandır, içeride kalmaya devam etme.
 

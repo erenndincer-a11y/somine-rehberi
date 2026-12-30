@@ -72,6 +72,19 @@ faq:
     a: "Askı şömine, zemin alanı kaplamadan tavandan sarkarak konumlandığı için küçük-orta ölçekli tek mekânlarda daha az yer kaplıyor gibi hissettirse de tavan ve çevre boşluğu gereksinimi fazladır. Çift taraflı şömine duvar bölümünü kullanır ve iki oda arasındaki geçiş aksına yerleştirildiğinden, kullanılabilir zemin alanına etkisi minimumdur. Hangisinin mekânla daha uyumlu olacağı yerinde keşifle netleşir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Çift taraflı şömine ile askı şömine arasındaki doğru seçim, zevkten önce evinizin fiziksel koşullarına bağlıdır.
 

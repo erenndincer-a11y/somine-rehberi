@@ -70,6 +70,11 @@ faq:
     a: "Her iki tip de odun yakıtlı kullanımda benzer baca temizliği ve cam silme rutini gerektirir. Çift taraflı modelde iki ayrı cam yüzeyi olduğundan temizlik süresi biraz daha uzar. Hazneler asansör kapaklı ve yan açılımlı modellerde kül temizliği kolaylaşır; hangisini seçerseniz seçin yılda en az bir kez baca kontrolü yaptırın."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 Hangi şöminenin sana uygun olduğu, büyük ölçüde evin planına ve mevcut baca durumuna bağlıdır.
 

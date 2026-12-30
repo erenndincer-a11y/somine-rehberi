@@ -39,6 +39,15 @@ faq:
     a: "Evet. Özellikle baca tesisatı yapılmasının mümkün olmadığı durumlarda ya da bütçe planlamasında esnek olmak isteyenler için elektrikli ve buhar efektli modeller iyi bir alternatif sunar. Gerçek alev görünümü veren 3 boyutlu buhar efektli hazne teknolojisi, mekânda şömine atmosferi yaratırken kurulum yükü de çok daha azdır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Dubleks ve çatı katı için modern şömine seçimi, her şeyden önce dikey hacimle orantı meselesidir; yanlış boyutta bir şömine, yüksek tavanın tüm etkisini öldürür.
 

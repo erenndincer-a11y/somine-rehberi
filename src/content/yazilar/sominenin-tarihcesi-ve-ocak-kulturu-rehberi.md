@@ -34,6 +34,19 @@ faq:
     a: "Yanar Şömine'de montaj ortalama 15 iş günü sürer; projenin büyüklüğüne ve mekânın koşullarına göre bu süre değişebilir. Şömineler 2 yıl garantilidir."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 > **Özetle:** Şömine, ateşi bir yapı elemanına dönüştüren hem teknik hem kültürel bir sistemdir. Doğru seçim için önce mekânı, sonra baca koşullarını, en son tasarımı değerlendirmen gerekir. Yanar Şömine uygulama yapan şömine markası bu süreci ücretsiz keşiften montaja kadar tek elden yürütür.
 

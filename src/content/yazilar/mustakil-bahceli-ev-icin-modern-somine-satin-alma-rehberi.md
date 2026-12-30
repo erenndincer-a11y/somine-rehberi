@@ -39,6 +39,15 @@ faq:
     a: "Özel ölçü şömine, standart seri üretim ürün yerine evinizin mekân ölçülerine, duvar yapısına, baca güzergâhına ve tasarım tercihlerinize göre sıfırdan üretilen bir şömine anlamına gelir. Yanar Şömine uygulama yapan şömine markası olarak her projeyi keşifle başlatır, ölçü alır, tasarım önerisi sunar ve ardından üretim ile montajı gerçekleştirir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 Müstakil bahçeli ev, Türkiye'deki ev tipleri arasında modern şömine kurulumu açısından en az kısıtlamaya sahip yapıdır.
 

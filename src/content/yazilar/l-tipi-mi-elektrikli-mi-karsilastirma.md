@@ -68,6 +68,15 @@ faq:
     a: "Elektrikli şömine yapıya kalıcı müdahale gerektirmediği için kiracılar için uygulanabilir bir seçenektir. Ancak her durumda ev sahibinin onayını almak ve mülk devri sırasındaki koşulları netleştirmek gerekir. Yanar Şömine uygulama yapan şömine markası olduğundan yapılan tasarım, mekânla birlikte değer üretir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Hangi şöminenin size uyduğunu çoğunlukla bina durumunuz, baca varlığınız ve kullanım beklentiniz önceden belirler.
 

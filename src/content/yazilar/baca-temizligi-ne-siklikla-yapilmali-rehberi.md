@@ -36,6 +36,23 @@ faq:
     a: "Çok katlı binalarda ya da paylaşımlı baca sistemlerinde hem bina yönetimiyle iletişim kurmak hem de yerel yönetmelikleri teyit etmek önemlidir. Paylaşımlı bacalarda bir dairenin bakımını aksatması diğer kullanıcıları da etkileyebilir. Bu tür yapılarda baca kontrolünü bireysel bir tercih olarak değil, ortak bir sorumluluk olarak değerlendirin."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 > **Özetle:** Baca sağlığı; kullanılan yakıta, yanma kalitesine ve bacanın yapısına göre değişen dinamik bir denge meselesidir. Erken belirti tanımak ve uzman desteğini zamanında almak, en pahalı onarımların önüne geçer. Şömine seçim aşamasında baca yapısını doğru tasarlamak ise bakım kolaylığının temelini atar.
 

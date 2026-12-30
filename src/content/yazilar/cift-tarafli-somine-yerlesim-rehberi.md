@@ -35,6 +35,15 @@ faq:
     a: "Hazne genişliği öncelikle iki mekân arasındaki bölme duvarının kalınlığına ve her iki odanın tavan yüksekliğine göre belirlenir. Geniş hazneler (örneğin 120 cm) büyük, açık planlı mekânlarda dengeli görünürken dar hazneler daha kompakt alanlara uygundur. Kesin ölçüyü yerinde keşif olmadan belirlemek doğru olmaz; keşif randevusu alarak başla."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Çift taraflı şömine, iki ayrı mekânı tek bir ısı ve görsel odak noktasıyla birleştiren; bu nedenle kurulum yerinin, hazne boyutunun ve duvar konstrüksiyonunun en başta doğru belirlenmesi gereken bir şömine türüdür.
 

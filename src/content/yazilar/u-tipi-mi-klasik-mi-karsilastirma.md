@@ -72,6 +72,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markası olarak kurulumu dış firmaya devretmez; kendi uygulama ekibi işi baştan sona tamamlar. Süre projenin kapsamına göre değişir; kesin takvimi teklif aşamasında öğrenebilirsiniz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Hangi şömine tipinin evinize gireceğini belirleyen şey öncelikle stil tercihiniz değil, evinizin fiziksel koşulları ve günlük alışkanlıklarınızdır.
 

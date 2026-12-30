@@ -70,6 +70,15 @@ faq:
     a: "Mekânının fotoğraflarını ve ön fikrlerini hazırlayarak (0212) 884 13 49 numaralı hattan Yanar Şömine ile iletişime geçebilirsin. Ekip yerinde ölçü alır, baca durumunu ve tavan koşullarını değerlendirir, ardından hem L tipi hem askı seçeneği için tasarım önerisi sunar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 Hangi şöminenin sana uyduğu büyük ölçüde evin mevcut altyapısıyla — özellikle baca durumu ve tavan yüksekliğiyle — belirlenir.
 

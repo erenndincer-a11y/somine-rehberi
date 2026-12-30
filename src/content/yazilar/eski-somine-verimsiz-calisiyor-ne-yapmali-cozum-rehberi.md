@@ -36,6 +36,19 @@ faq:
     a: "Hayır. Yanma odasında, kapak çevresinde veya şömine gövdesinde görünür bir çatlak fark ettiğinde şömineyi hemen kullanmayı bırak. Çatlaklar hem yanma gazlarının mekâna sızmasına hem de yapısal bütünlüğün daha hızlı bozulmasına yol açabilir. Yetkili bir uzmanı çağırarak yerinde inceleme yaptır, kendi başına onarım deneme."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 > **Güvenlik notu:** Duman geri tepmesi, is kokusu veya baş ağrısı karbon monoksit birikimine işaret edebilir; bu belirtilerin herhangi birini fark edersen şömineyi hemen söndür, mekânı havalandır ve yetkili bir uzmana başvur. Doğalgazlı şöminede koku veya anormal davranış varsa cihazı kullanmayı bırak ve yetkili gaz servisini ara.
 

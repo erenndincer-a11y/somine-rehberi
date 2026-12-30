@@ -47,6 +47,15 @@ faq:
     a: "Fiyat tabii ki göz ardı edilmez, ancak küçük salonlarda asıl risk bütçeyi aşmak değil, mekâna uymayan bir model seçmektir. Yanlış tip şömine hem kullanışsız kalır hem de değiştirmesi maliyetli olur. Önce mekânın gereksinimine uy, sonra bu gereksinimleri karşılayan seçenekler arasında bütçeyi değerlendir."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Küçük bir salonun varsa doğru şömine seçimi mekânı daraltmak yerine açabilir — ama bunun için hangi seçeneğin hangi eve uyduğunu bilmen gerekir.
 

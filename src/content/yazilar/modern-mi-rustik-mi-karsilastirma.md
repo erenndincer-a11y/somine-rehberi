@@ -68,6 +68,15 @@ faq:
     a: "Önce baca durumunu ve mekânın genel tasarım dilini netleştir. Baca yoksa seçenekler daralır. Baca varsa mekânınızdaki hakim malzemelere bak: cilalı yüzeyler, beton veya cam varsa modern şömine daha uyumlu oturur; ahşap, ham taş veya toprak tonları baskınsa rustik şömine dili daha tutarlıdır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Evinizin hangi şömineyi hak ettiğini baca durumunuz, mekânınızın malzeme dili ve günlük kullanım alışkanlıklarınız birlikte belirler.
 

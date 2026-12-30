@@ -39,6 +39,15 @@ faq:
     a: "Biyoetanol yakıcılar, yanma sonrasında çok az artık bırakır; ancak her yakma döngüsünden sonra yakıcı haznesinin soğumasını bekleyip içini kuru bir bezle silmek gerekir. Yanlış yakıt kullanımı (denature alkol veya düşük saflıkta etanol) hazneyi tahrip edebileceğinden üreticinin önerdiği biyoetanol yakıtı kullanmak zorunludur."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "EN 16647: Sıvı yakıtlı (alkol bazlı) dekoratif şömineler standardı"
+    url: "https://knowledge.bsigroup.com/products/fireplaces-for-liquid-fuels-decorative-appliances-producing-a-flame-using-alcohol-based-or-gelatinous-fuel-use-in-private-households/standard"
+    publisher: "BSI"
+    year: "2015"
 ---
 Apartman dairesinde modern şömine kurmak hem mümkün hem de doğru planlandığında oldukça pratiktir; ancak müstakil ev ya da villadaki kadar serbestçe değil, binanın teknik ve idari koşullarına sıkı sıkıya bağlı kalarak ilerlemen gerekir.
 

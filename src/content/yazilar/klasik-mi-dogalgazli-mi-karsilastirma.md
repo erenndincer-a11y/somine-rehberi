@@ -70,6 +70,19 @@ faq:
     a: "Klasik şömineye en çok yakışan malzemeler arasında limra taşı, mermer ve kültür tuğlası yer alır; bunlar hem ısıya dayanıklıdır hem de görseli tamamlar. Meselâ YS-204 modelinde dış yüzey el oyması limra taşı, iç çerçeve Emprador mermeri ve üst bölüm kültür tuğlasıyla kaplanmıştır. Malzeme seçimini mekânın genel stiline ve zeminine göre yapmak, sonuçta tutarlı bir görünüm elde etmenizi sağlar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Hangi şömineyi seçeceğinizi belirleyen şey zevkiniz değil, evinizin yapısal durumudur.
 

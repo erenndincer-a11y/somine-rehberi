@@ -32,6 +32,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan beri İstanbul Kumburgaz'da faaliyet gösterir. Tüm ürünler özel ölçü ve özel tasarım olarak üretilir, fiyat teklifi yerinde keşifle belirlenir ve montaj kendi ekibiyle yapılır."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Özetle:** Baca çekişi tek bir değişkene bağlı değildir; yükseklik, güzergah, yalıtım ve oda havası bir arada işler. Bu dört unsuru anlamadan yapılan şömine kurulumu erken sorunlarla karşılaşır.
 

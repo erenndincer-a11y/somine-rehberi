@@ -74,6 +74,15 @@ faq:
     a: "Evet; çift taraflı şömine genellikle iki mekânı birbirinden görsel olarak ayıran bir eleman olarak tasarlanır ve serbest duran bölme işlevi üstlenebilir. Ancak bu konumlandırma, gövde derinliği ve ağırlığı nedeniyle zemin yüküyle ilgili ön hesap yapılmasını zorunlu kılar. YS-155 modelindeki 120 cm genişliğindeki hazne bu tür bir bölme çözümüne örnek gösterilebilir; kesin karar mimar veya statik uzmanının onayıyla verilmelidir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 Hangi şöminenin evinize uygun olduğu, büyük ölçüde evinizin fiziksel koşullarına — baca durumuna, mekân düzenine ve zemin kapasitesine — bağlıdır; tasarım tercihi ancak bu koşullar netleştikten sonra anlamlı hale gelir.
 

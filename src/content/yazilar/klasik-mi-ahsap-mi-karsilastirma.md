@@ -72,6 +72,15 @@ faq:
     a: "Hayır. Ahşap şömine serisinde köşe yerleşimli modeller de dahil olmak üzere farklı biçimler mevcuttur; özel ölçü üretim sayesinde dar mekânlara da uyarlanabilir. Belirleyici olan tavan yüksekliği, baca hattı ve mekânın genel oranıdır, evin büyüklüğü tek başına karar vermez."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 İki tip arasındaki fark yalnızca görünüşle ilgili değil; baca durumunuz, yakıt alışkanlığınız ve mekânınızın oranları hangisinin sizin için işe yarayacağını büyük ölçüde belirler.
 

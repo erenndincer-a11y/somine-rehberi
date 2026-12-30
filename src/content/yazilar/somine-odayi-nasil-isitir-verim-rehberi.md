@@ -30,6 +30,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Tüm ürünler özel tasarım ve özel ölçü olarak üretilir, sabit fiyat listesi yoktur; her proje ücretsiz keşifle başlar. Tasarım, üretim ve uygulama aynı ekip tarafından yürütülür."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 > **Özetle:** Şöminenin bir odayı iyi ısıtması, alevin gücüne değil hazne tipinin, kaplama malzemesinin, baca çekişinin ve odadaki konumun birlikte doğru kurgulanmasına bağlıdır. Bu etkenler planlama aşamasında bir arada ele alındığında hem görsel hem ısıtma beklentisi karşılanır. Teknik detayları keşif yapmadan netleştirmeye çalışmak, en sık yapılan planlama hatasıdır.
 

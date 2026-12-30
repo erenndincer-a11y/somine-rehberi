@@ -72,6 +72,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markası olarak tasarım, üretim ve uygulama aşamalarını kendi bünyesinde yürütür; işi başka bir uygulayıcıya devretmez. Süre projenin karmaşıklığına göre değişir; keşif aşamasında tahmini takvim paylaşılır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Hangi şöminenin evinize uygun olduğu büyük ölçüde evinizin mevcut koşullarına — baca durumuna, tavan yüksekliğine, duvar alanına ve iç mimarisine — bağlıdır; tercih meselesi ancak bu koşullar netleştikten sonra devreye girer.
 

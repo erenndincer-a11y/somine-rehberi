@@ -41,6 +41,11 @@ faq:
     a: "Yanar Şömine ile çalışıyorsanız hayır. Marka tasarım ve üretimin yanında kurulumu da kendi ekibiyle yerinde gerçekleştirir."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Evinize en uygun elektrikli şömine, salonunuzun planına, duvar yapısına ve dekorasyon tarzına göre değişir; tek bir doğru cevap yok.
 

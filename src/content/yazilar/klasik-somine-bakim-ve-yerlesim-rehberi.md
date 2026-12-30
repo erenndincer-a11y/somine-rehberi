@@ -39,6 +39,19 @@ faq:
     a: "Yanar Şömine, (0212) 884 13 49 numaralı telefondan hafta içi ve Cumartesi günleri 09:00–19:00 saatleri arasında ulaşabileceğiniz ekibiyle ücretsiz keşif randevusu ayarlamaktadır. Keşif sırasında baca durumu, mekân ölçüleri ve tasarım tercihleri yerinde değerlendirilir; ardından size özel bir teklif hazırlanır."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Klasik şömine satın almak, duvar önüne bir nesne koymaktan çok daha kapsamlı bir karardır; baca uyumu, mekân ölçüsü ve malzeme bakımı bu kararı doğrudan şekillendirir.
 

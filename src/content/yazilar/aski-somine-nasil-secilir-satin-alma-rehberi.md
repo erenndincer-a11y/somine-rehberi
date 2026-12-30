@@ -37,6 +37,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markası olduğu için sabit fiyat listesi yoktur. Her proje mekânın ölçüsüne, yakıt tipine ve tasarım tercihine göre ayrı değerlendirilir; teklif için ücretsiz keşif randevusu oluşturulur."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Askı şömine seçimi; model kataloğuna bakmadan önce tavanınızın ne taşıyabileceğini anlamakla başlar.
 

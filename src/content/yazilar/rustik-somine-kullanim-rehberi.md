@@ -39,6 +39,19 @@ faq:
     a: "Bahçe evi veya veranda gibi yarı açık mekânlar rustik şömine için ideal kullanım alanlarından biridir. Bu tür mekânlarda rüzgâr ve nem faktörü daha fazla olduğundan malzeme seçimine dikkat etmek, bacayı doğru konumlandırmak ve yüzeyleri düzenli korumak gerekir. Yetkili bir ekiple yerinde keşif yaptırmak, bu özel koşulları baştan doğru değerlendirmenin en güvenilir yoludur."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Rustik şömine; yazlık evler, bahçe yapıları, dağ evleri ve kır tarzı iç mekânlar için en doğal seçimdir.
 

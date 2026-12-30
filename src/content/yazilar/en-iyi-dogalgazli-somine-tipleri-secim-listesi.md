@@ -39,6 +39,11 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Her proje sabit katalog ölçüsünde değil, mekâna özel ölçümlenerek tasarlanır ve üretilir; montaj da markanın kendi ekibi tarafından yerinde yapılır."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Doğalgazlı şöminede doğru tip, en güzel modeli seçmekten çok evinizin planını ve mevcut altyapısını tanımakla bulunur.
 

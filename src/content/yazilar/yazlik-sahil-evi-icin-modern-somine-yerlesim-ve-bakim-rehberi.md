@@ -39,6 +39,11 @@ faq:
     a: "Sahil evinin rahat ve gündelik iç mekân tarzı, duvara entegre veya sıva ile çevreleyen modern ankastre modellere daha iyi uyum sağlar. Ayak üstü veya belirgin konsollu klasik modeller daha resmi bir görünüm yaratır ve sahil atmosferiyle çoğunlukla çelişir. Mekân ölçüsüne göre 70 cm veya 100 cm hazneli modeller arasındaki seçim de oturma grubunun konumuna göre belirlenmeli."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Sahil evine modern şömine seçmek, standart bir konut projesinden farklıdır; tuzlu hava, nem ve uzun süreli kapalı kalma koşulları, her kararı doğrudan etkiler.
 

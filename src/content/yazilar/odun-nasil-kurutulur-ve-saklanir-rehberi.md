@@ -32,6 +32,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermektedir. Marka, tasarım ve üretimin yanı sıra kurulum aşamasını da kendi ekibiyle yürütür; projeyi başka bir uygulayıcıya devretmez. Modern, klasik, rustik, ahşap, çift taraflı ve doğalgazlı dahil 13 kategoride ürün sunar; tüm projeler özel ölçü ve özel tasarım esasıyla yürütülür, sabit fiyat listesi yoktur."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Özetle:** Şömine odunu mevsimlendirilmeden yakıldığında ısı verimi düşer, bacada birikim oluşur ve kullanım konforu azalır. Doğru kurutma, uygun depolama ve nem kontrolü alışkanlığı bu sorunların büyük bölümünü önler. Şömine projesi planlanırken odun saklama alanını da tasarımın bir parçası olarak ele almak uzun vadede fark yaratır.
 

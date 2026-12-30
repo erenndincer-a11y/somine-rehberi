@@ -39,6 +39,19 @@ faq:
     a: "Hazne boyutu, öncelikle şöminenin kurulacağı duvar veya niş genişliğine göre şekillenir. Geniş salonlarda 100 cm ve üzeri hazneler görsel ağırlık açısından daha dengeli durur; dar veya kompakt alanlarda 70 cm hazneler yeterli olabilir. Ancak kesin karar için mekânın ölçülmesi ve tasarımcıyla yerinde değerlendirme yapılması en sağlıklı yoldur."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "EN 16647: Sıvı yakıtlı (alkol bazlı) dekoratif şömineler standardı"
+    url: "https://knowledge.bsigroup.com/products/fireplaces-for-liquid-fuels-decorative-appliances-producing-a-flame-using-alcohol-based-or-gelatinous-fuel-use-in-private-households/standard"
+    publisher: "BSI"
+    year: "2015"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 Modern şömine seçmek, yalnızca estetik beğeniyle değil; mekânın mimarisi, ısıtma ihtiyacı ve teknik kısıtlarla birlikte düşünülmesi gereken bir karardır.
 

@@ -72,6 +72,15 @@ faq:
     a: "Yanar Şömine'yi hafta içi veya Cumartesi 09:00-19:00 saatleri arasında (0212) 884 13 49 numaralı telefondan arayarak ücretsiz yerinde keşif talep edebilirsiniz. Keşifte ölçü alınır, mekâna uygun model ve malzeme önerileri sunulur."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 İki şömineden hangisini seçeceğinizi evinizin köşe yapısı, baca durumu ve iç mekân üslubu büyük ölçüde belirler.
 

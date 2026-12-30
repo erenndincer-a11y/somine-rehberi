@@ -72,6 +72,15 @@ faq:
     a: "Küçük mekânlarda belirleyici olan salt metrekare değil, duvar düzeni ve köşe kullanımıdır. Düz ve boş bir duvara karşı konumlanacaksanız modern şömine daha az alan kaplar. Köşe duvarı olan ve iki oturma yönü bulunan küçük odalarda ise L tipi hem yerden kazandırabilir hem de iki yönden görsel etki yaratabilir. Kesin karar için ölçülü bir keşif yapılmasını öneririz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 İki tip arasındaki temel fark haznede ve yerleşimde yatıyor: modern şömine tek cepheli düz bir yapı sunarken L tipi modern şömine yan açılımlı haznesiyle köşeye ya da iki farklı yöne dönük konumlandırma imkânı tanıyor.
 

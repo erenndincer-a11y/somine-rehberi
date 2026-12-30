@@ -39,6 +39,11 @@ faq:
     a: "Salon alanını metrekare olarak ölçtükten sonra şöminenin ısıtma kapasitesiyle karşılaştır. Dar ve küçük alanlarda duvar önüne ya da köşeye konumlandırılan ince profilli modeller hem yer kazandırır hem de mekânla orantılı görünür. Kesin öneri için yerinde ölçüm şart; Yanar Şömine'nin ücretsiz keşif hizmetini kullanabilirsin."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Elektrikli şömine, baca zorunluluğu olmadan apartman dairesine gerçek şömine atmosferi katmanın en pratik yoludur.
 

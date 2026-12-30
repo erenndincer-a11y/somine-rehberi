@@ -22,6 +22,15 @@ faq:
     a: "Doğalgazlı şömine iç tesisata bağlandığı için projesinin sertifikalı firma tarafından hazırlanması ve gaz dağıtım şirketince onaylanması gerekir."
   - q: "Tablo ne sıklıkla güncellenecek?"
     a: "İl kararları genellikle eylül-aralık arasında yayımlanıyor. Tabloyu her kış sezonu başında yeniden tarayıp güncellemeyi planlıyoruz."
+sources:
+  - title: "Katı Yakıtların Kontrolü Yönetmeliği"
+    url: "https://www.resmigazete.gov.tr/eskiler/2026/09/20260916-1.htm"
+    publisher: "Resmî Gazete (sayı 33372)"
+    year: "16 Eylül 2026"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 > **Önemli not:** Mevzuat ve il kararları güncellenebilir. Bu tablo 4 Aralık 2026 tarihindeki resmî kaynaklara göre hazırlanmıştır; şömine yaptırmadan ya da yakıt almadan önce ilinizdeki Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünden ve doğalgaz dağıtım şirketinizden teyit edin.
 

@@ -72,6 +72,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markası olarak çalıştığından kataloğundaki her model okurun mekânına göre yeniden tasarlanır ve üretilir; standart boyutlu hazır ürün satışı yapılmaz, her proje ücretsiz keşif ve ardından teklif aşamasıyla başlar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Hangi şöminenin sana uygun olduğu, büyük ölçüde evin fiziksel yapısına ve şömineyi nasıl kullanmak istediğine bağlıdır.
 

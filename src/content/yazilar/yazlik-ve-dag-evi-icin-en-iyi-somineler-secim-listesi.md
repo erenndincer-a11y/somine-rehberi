@@ -47,6 +47,15 @@ faq:
     a: "Yanar Şömine sabit fiyat listesiyle çalışmaz; mekânınızın ölçüsüne, seçilen modele ve kurulum koşullarına göre teklif hazırlanır. Ücretsiz keşif randevusu almak için (0212) 884 13 49 numaralı hattı arayabilirsiniz."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Yazlık veya dağ evinize uygun şömine tipi, öncelikle mekânın büyüklüğüne, bacasının olup olmadığına ve evi yılın kaç ayı kullandığınıza göre belirlenir.
 

@@ -39,6 +39,19 @@ faq:
     a: "Limra taşından üretilmiş modeller (YS-218, YS-220) ve el oyması mermer kaplamalı modeller (YS-219, YS-221) rustik ve doğal dekorla güçlü bir uyum sağlar. Kaba dokulu taş yüzeyler, ahşap kirişler ve toprak tonlarıyla birleştiğinde mekâna özgün bir köy evi sıcaklığı katar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Ahşap şömine seçimi; malzeme, güvenlik ve mekân uyumunu aynı anda doğru kurmanızı gerektiren bir karardır.
 

@@ -70,6 +70,19 @@ faq:
     a: "Evet, önemli bir fark vardır. Barbekü şömine iç mekânda kalıcı bir yapı gerektirir: baca, kaplama ve hazne entegrasyonu aynı ekip tarafından tamamlanır. Bahçe barbeküsü ise açık alanda konumlandırılır; baca veya bina müdahalesi gerektirmez, bu da kurulum sürecini görece daha kısa ve bağımsız kılar. Her iki ürünü de Yanar Şömine kendi uygulama ekibiyle teslim eder."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Barbekü şömine iç mekânda kurulan, hem ısıtma hem pişirme işlevini üstlenen kalıcı bir yapıdır; bahçe barbeküsü ise dış mekânda çalışan, baca veya bina müdahalesi gerektirmeyen bağımsız bir ünitedir.
 

@@ -66,6 +66,19 @@ faq:
     a: "Yanar Şömine ile (0212) 884 13 49 numaralı telefonu arayarak hafta içi ve cumartesi 09:00–19:00 saatleri arasında randevu alabilirsiniz. Ekip yerinde ölçüm yaparak mekânınıza uygun model ve tasarım önerisi sunar."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 İki tip arasındaki gerçek belirleyici estetiğin değil, evinizin altyapısının ta kendisidir.
 

@@ -68,6 +68,15 @@ faq:
     a: "Mümkündür. Örneğin zemin kattaki oturma odası ile üst kattaki yatak odası ayrı tiplerle çözülebilir. Yanar Şömine, çok katlı ve çok mekânlı projelerde farklı kategorileri bir arada değerlendirerek bütünleşik bir tasarım sunar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 İki şömineyi ayıran en belirleyici etken ateşin yakıtı değil, evinizin fiziksel koşullarıdır.
 

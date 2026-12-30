@@ -70,6 +70,15 @@ faq:
     a: "L tipi modern şömine, baca bağlantısı ve kagir işçilik içerdiğinden doğalgazlı şömineye kıyasla genellikle daha uzun bir kurulum sürecine sahiptir. Doğalgazlı şöminede baca yerine bağlantı hattı ve gaz tesisatı öne çıkar. Her iki tipte de Yanar Şömine kurulumu kendi ekibiyle tamamlar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 İkisi arasındaki gerçek belirleyici baca değil, binadaki baca açma olanağıdır.
 

@@ -30,6 +30,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markası olarak 1986'dan bu yana Büyükçekmece/Kumburgaz, İstanbul'da faaliyet göstermektedir. Tasarım, üretim ve kurulumu kendi ekibiyle gerçekleştirir; Türkiye'nin her yerine proje ve montaj hizmeti sunar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 > **Özetle:** Fanlı sistem anlık ve yerel ısı dağıtımı için pratik bir çözüm sunarken, sulu sistem evin geneline yayılan bir ısıtma katkısı hedefler. İki sistem de hazne tipi, baca yapısı ve ısıtma altyapısıyla doğrudan ilişkilidir; karar, proje aşamasında teknik keşifle netleşmelidir.
 

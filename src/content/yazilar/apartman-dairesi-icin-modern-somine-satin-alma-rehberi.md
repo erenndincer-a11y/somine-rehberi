@@ -39,6 +39,19 @@ faq:
     a: "Sığar; ancak bunun için mekânı önce doğru ölçmeniz, şöminenin derinliğinin ve ağırlığının zemin ve duvar kapasitesiyle uyumlu olduğunu teyit etmeniz gerekir. Dar ve kompakt dairelerde duvar yüzeyine monte edilen elektrikli modeller ya da yerden alçak profilli modern tasarımlar en sık tercih edilen çözümlerdir."
 featured: false
 draft: false
+sources:
+  - title: "EN 16647: Sıvı yakıtlı (alkol bazlı) dekoratif şömineler standardı"
+    url: "https://knowledge.bsigroup.com/products/fireplaces-for-liquid-fuels-decorative-appliances-producing-a-flame-using-alcohol-based-or-gelatinous-fuel-use-in-private-households/standard"
+    publisher: "BSI"
+    year: "2015"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Apartman dairesinde modern şömine sahibi olmak mümkündür; yeter ki doğru hazne türünü seçin, bina yönetimiyle ilişkinizi erkenden netleştirin ve mekânınızın gerçek ölçülerine göre hareket edin.
 

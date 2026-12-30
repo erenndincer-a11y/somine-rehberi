@@ -68,6 +68,23 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasına (0212) 884 13 49 numaralı telefondan Pazartesi–Cumartesi 09:00–19:00 saatleri arasında ulaşabilir, ücretsiz keşif randevusu alabilirsiniz. Online katalog için yanarsomine.com.tr adresini ziyaret edebilirsiniz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Ahşap şömine ile doğalgazlı şömine arasındaki seçimi çoğunlukla bütçe değil, binanın altyapısı ve kullanım alışkanlığı belirler.
 

@@ -39,6 +39,19 @@ faq:
     a: "Odun yakan şöminelerde baca yılda en az bir kez, tercihen yoğun kullanım döneminin başında temizlenmelidir. Çatı katlarında baca çıkışı daha kısa olmakla birlikte kıl çatlak, baca başlığı hasarı veya kuş yuvası gibi sorunlar için dış kontrol de yapılmalıdır. Elektrikli ve gaz haznelerinde mekanik bileşenler üretici önerisine göre servis görmelidir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Dubleks ve çatı katı mekânlarında modern şömine, doğru konumlandırıldığında hem ısıtma hem de tasarım sorununun tek bir hamlede çözümüdür.
 

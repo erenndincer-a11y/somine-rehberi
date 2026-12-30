@@ -72,6 +72,15 @@ faq:
     a: "Hafta içi ve Cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefonu arayarak veya yanarsomine.com.tr üzerinden talep bırakarak randevu oluşturabilirsiniz. Ekip yerinde ölçüm ve öneri sunar; keşif için herhangi bir ücret alınmaz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Eviniz için şömine seçerken L tipi modern şömine ile ahşap şömine arasında kalmak, aslında iki farklı yaşam biçimi arasında kalmaktır.
 

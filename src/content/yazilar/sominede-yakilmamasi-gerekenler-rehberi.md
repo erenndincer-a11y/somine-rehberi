@@ -34,6 +34,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markası olup 1986'dan bu yana Büyükçekmece (Kumburgaz), İstanbul'da faaliyet göstermektedir. Modern, klasik, rustik, çift taraflı ve doğalgazlı dahil 13 farklı kategoride şömine üretir; sabit fiyat listesi yerine teklif ve keşif usulüyle çalışır. Tasarım, üretim ve uygulama süreçlerinin tamamını kendi ekibiyle yürütür."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Özetle:** Şöminede yakılan malzeme, sadece ısı değil bacanın ve haznenin uzun vadeli sağlığını doğrudan belirler. Doğal, kuru ve işlenmemiş odun dışındaki malzemeleri şömineden uzak tutmak, hem temizlik ihtiyacını azaltır hem de hazneyi korur. Şömine planlamak ya da mevcut kullanımınızı gözden geçirmek istiyorsanız yerinde keşifle başlamak en sağlam adımdır.
 

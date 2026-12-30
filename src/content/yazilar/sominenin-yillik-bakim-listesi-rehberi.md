@@ -40,6 +40,23 @@ faq:
     a: "Mekânı ölçmeden ve kullanım amacını netleştirmeden model seçmeyin. Yakıt tercihi, duvarın taşıma kapasitesi, baca çıkış noktası ve kaplama malzemesi birlikte değerlendirilmesi gereken detaylardır. Ücretsiz keşif hizmetinden yararlanarak bu kararları yerinde alabilirsiniz."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 > **Özetle:** Şömine, ilk yaktığınız günden yıllar sonrasına kadar güvenli çalışması için düzenli bir gözden geçirme ister. Baca ve gaz hattı gibi yapısal konular her zaman uzmana bırakılmalı; hazne, cam ve dış kaplama ise ev sahibinin kendi yapabileceği basit bir rutin içinde tutulabilir. Doğru alışkanlık edinildiğinde bu kontrol ne zaman alıcı ne de karmaşık bir iştir.
 

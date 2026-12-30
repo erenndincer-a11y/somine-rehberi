@@ -68,6 +68,19 @@ faq:
     a: "U tipi modern şöminede baca temizliği, kül alma ve hazne kontrolü düzenli aralıklarla yapılmalıdır; bu yük kullanım sıklığına göre değişir. Elektrikli şöminede baca bakımı yoktur; hazne filtresi ve ısıtıcı elemanın periyodik kontrolü yeterlidir. Uzun vadede bakım kolaylığı elektrikli tarafı öne çıkaran bir etkendir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Evinizde baca varsa ya da baca yapabiliyorsanız U tipi modern şömine; baca mümkün değilse elektrikli şömine sorunuzu yanıtlar.
 

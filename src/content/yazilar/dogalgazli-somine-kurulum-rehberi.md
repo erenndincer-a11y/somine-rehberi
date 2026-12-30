@@ -39,6 +39,19 @@ faq:
     a: "Havalandırması yetersiz, gazın birikmesine neden olabilecek bodrum katı veya tamamen kapalı küçük hacimlere doğalgazlı şömine kurmak risklidir. Bunun yanında yasal olarak doğalgaz tesisatı bulunmayan binalarda bu modeli tercih etmek mümkün değildir. Mekânın uygunluğunu keşif aşamasında yetkili ekibe sorarak netleştir."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 Doğalgazlı şömine, yakıt taşıma derdi olmadan gerçek alev deneyimi sunan, kurulum ve bakım süreçleri doğru yönetildiğinde uzun yıllar sorunsuz çalışan bir ısıtma ve dekorasyon çözümüdür.
 

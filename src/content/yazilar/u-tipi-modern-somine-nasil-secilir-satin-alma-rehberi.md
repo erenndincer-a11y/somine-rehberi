@@ -39,6 +39,19 @@ faq:
     a: "Yanar Şömine tasarım ve üretimin yanında uygulamayı da kendi ekibiyle yerinde gerçekleştirir; işi başka bir uygulayıcıya devretmez. Süreç ücretsiz yerinde keşifle başlar, ölçü alınır, tasarım onaylanır, üretim tamamlanır ve Yanar Şömine ekibi kurulumu yerinde yapar."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 U tipi modern şömine, tek bir yapıda hem panoramik alev seyri hem de işlevsel mekân bölücü olmak isteyen ev sahipleri için tasarlanmış en kapsamlı şömine çözümüdür.
 

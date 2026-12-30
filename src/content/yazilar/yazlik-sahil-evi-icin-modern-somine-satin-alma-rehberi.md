@@ -39,6 +39,19 @@ faq:
     a: "Sezonu kapanış döneminde baca ağzını kapatarak nem ve haşere girişini engelleyin, hazneyi ve ızgarayı temizleyerek kül bırakmayın, dış kaplama yüzeyini uygun temizlik ürünüyle silin. Bir sonraki sezonda açmadan önce kısa bir baca kontrolü yaptırmak, özellikle tuzlu hava bölgelerinde gereklidir."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Sahil evi için modern şömine seçmek, oturma odası duvarına şık bir nesne koymaktan çok daha fazlasını gerektirir; nem, tuzlu hava, mevsimsel boş kalma süreleri ve çoğu zaman kısıtlı baca koşulları bu seçimi bambaşka bir mühendislik ve estetik denkleme dönüştürür.
 

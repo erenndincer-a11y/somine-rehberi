@@ -32,6 +32,15 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarımdan üretime ve sahaya uygulamaya kadar tüm süreci kendi ekibiyle yönetmektedir. Sabit fiyat listesi yoktur; her proje ücretsiz yerinde keşifle başlar ve mekâna özel planlanır."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 > **Özetle:** Açık hazne duyusal deneyimi, kapalı hazne ise ısı kontrolünü ve güvenliği ön plana taşır. Doğru seçim mekânın amacına, kullanıcının alışkanlığına ve bacanın durumuna göre şekillenir. Her iki tipte de montaj kalitesi ve baca yapısı performansın temelini oluşturur.
 

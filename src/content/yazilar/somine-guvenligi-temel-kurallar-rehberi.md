@@ -30,6 +30,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece'de tasarım, üretim ve uygulama hizmetleri sunar. Tüm projeler ücretsiz keşifle başlar ve mekânın koşullarına göre özel olarak üretilir; standart raf fiyatı yerine teklif usulü çalışılır."
 featured: false
 draft: false
+sources:
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Özetle:** Şömine güvenliği tek seferlik bir kontrol değil, kurulum öncesinde ve sonrasında sürdürülen bir alışkanlıktır. Yanıcı malzeme mesafesi, zemin koruması ve baca çekişi birlikte ele alındığında hem estetik hem işlevsel bir şömine alanı oluşturmak mümkündür.
 

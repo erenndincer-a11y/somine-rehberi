@@ -70,6 +70,15 @@ faq:
     a: "Kaplama malzemesi seçimi, şömine tipinden bağımsız olarak büyük ölçüde tasarım tercihine ve mekânın koşullarına bağlıdır. U tipi modern şömine örneklerinde Sultan Grey mermer, Star Galaxy Granit ve Traverten kullanıldığı görülmektedir. Doğalgazlı şöminelerde de farklı çerçeve ve kaplama seçenekleri uygulanabilir; somut tercihler keşif aşamasında belirlenir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Evinizin baca durumu ve yakıt erişimi, bu iki şömine tipi arasındaki kararı büyük ölçüde kendiniz vermeden önce belirler.
 

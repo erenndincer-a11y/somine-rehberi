@@ -70,6 +70,15 @@ faq:
     a: "Mevcut modellere göre kaplama malzemesi değişiklik gösterir. YS-155 ve YS-156'da tamamı kültür taşıyla kaplı gövde tercih edilmişken YS-154'te beyaz Muğla mermer kullanılmıştır. Her iki malzeme de özel ölçü projesine göre uyarlanabilir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Çift taraflı ve rustik şömine arasındaki doğru seçim büyük ölçüde evin fiziksel koşullarına — özellikle baca durumuna, mekân düzenine ve tavan yüksekliğine — bağlıdır; estetik tercih ancak bu kısıtlar netleştikten sonra devreye girer.
 

@@ -34,6 +34,11 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece'de faaliyet gösterir, tasarım ve üretimin yanında montajı da kendi ekibiyle yerinde gerçekleştirir. Türkiye'nin her yerine proje hizmeti sunar."
 featured: false
 draft: false
+sources:
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 > **Özetle:** Şöminede odun seçimi; yanma süresi, ısı yoğunluğu ve atmosfer beklentisine göre değişir. Ancak hangi türü seçerseniz seçin, iyi kurutulmuş odun temel koşuldur. Hazne büyüklüğü ve kullanım amacı da odun tercihini doğrudan etkiler.
 

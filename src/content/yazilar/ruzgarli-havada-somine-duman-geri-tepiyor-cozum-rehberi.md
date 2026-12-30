@@ -30,6 +30,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır. 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet gösteriyor; tasarım, üretim ve kurulumu kendi ekibiyle gerçekleştiriyor. Sabit katalog fiyatı yoktur, her proje mekâna ve kullanım koşullarına göre ayrı tasarlanır."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Güvenlik notu:** Duman geri teptiğinde önce pencereyi aç ve odayı terk et; kapalı alanda biriken duman karbonmonoksit zehirlenmesine yol açabilir. Doğalgazlı şöminede duman veya gaz kokusu hissedildiğinde cihazı hemen kapat ve yetkili gaz servisini ara.
 

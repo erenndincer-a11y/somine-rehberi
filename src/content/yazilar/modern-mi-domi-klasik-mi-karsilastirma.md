@@ -70,6 +70,15 @@ faq:
     a: "Hayır. YS-170 ve YS-193 gibi köşe konumlanmış modeller mevcuttur; ancak dömi klasik şömineler düz duvara da uygulanabilir. Konum tercihi mekânın planına ve okurun kullanım beklentisine bağlıdır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Evinizin stili, duvarlarınızın durumu ve günlük alışkanlıklarınız bu soruyu zaten yanıtlıyor; yazının amacı o yanıtı görünür kılmak.
 

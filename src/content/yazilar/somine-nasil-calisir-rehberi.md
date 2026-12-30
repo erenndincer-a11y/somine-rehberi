@@ -30,6 +30,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece'de tasarım, üretim ve uygulama hizmetini kendi bünyesinde yürütmektedir. Sabit bir fiyat listesi yoktur; her proje ücretsiz keşifle başlar, ölçü ve tasarım yerinde belirlenir. Montaj da markanın kendi ekibi tarafından gerçekleştirilir."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 > **Özetle:** Şömine yalnızca bir ateş yeri değil; hazne, baca ve hava akışının birlikte çalıştığı bir sistemdir. Bu üçünü doğru anlamak hem planlama hem kullanım hatalarını önler. Yakıt türünden kaplama seçimine kadar her karar bu sistem mantığına göre şekillenmelidir.
 

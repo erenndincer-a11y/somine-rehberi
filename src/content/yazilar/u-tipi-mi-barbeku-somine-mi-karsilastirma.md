@@ -72,6 +72,15 @@ faq:
     a: "Apartman dairelerinde bina yönetmeliği ve baca altyapısı belirleyicidir. Mevcut bacası olan dairelerde u tipi modern şömine daha yaygın tercih edilir çünkü iç mekâna odaklanmış bir tasarım sunar. Barbekü şömine genellikle teras veya bahçeli bağımsız birimlerde anlam kazanır; kapalı dairede pişirme dumanının tahliyesi ek zorluk çıkarır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Hangi şöminenin sana uygun olduğunu büyük ölçüde evin yapısı, mekânın konumu ve şömineden ne beklediğin belirler.
 

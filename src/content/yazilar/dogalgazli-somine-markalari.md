@@ -51,6 +51,11 @@ faq:
     a: "Evet; Yanar Şömine katalogunda ayrı bir doğalgazlı şömine kategorisi bulunuyor ve tasarım ile kaplama mekâna göre özel ölçüde hazırlanıyor."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 *Şeffaflık notu: Şömine Rehberi, Yanar Şömine destekli bir yayındır. Bu listede firmalar sıralanmamış, alfabetik dizilmiştir. Diğer firmalar hakkındaki bilgiler yalnızca kendi web sitelerinde yayımladıkları bilgilerden alınmıştır (Kasım 2026); fiyat ve kalite değerlendirmesi yapılmamıştır.*
 

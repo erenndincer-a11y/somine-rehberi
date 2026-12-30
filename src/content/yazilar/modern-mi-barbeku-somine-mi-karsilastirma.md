@@ -72,6 +72,15 @@ faq:
     a: "Yanar Şömine'yi hafta içi ve cumartesi günleri 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefondan arayarak keşif randevusu alabilirsiniz. Ekip yerinde ölçü alır, mekânınıza ve kullanım alışkanlığınıza uygun model önerir; bu görüşme ücretsizidir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 İki şömine tipi arasındaki fark yalnızca görünüşle ilgili değil; mekân tipi, baca durumu ve günlük kullanım alışkanlığınız bu kararın asıl belirleyicileridir.
 

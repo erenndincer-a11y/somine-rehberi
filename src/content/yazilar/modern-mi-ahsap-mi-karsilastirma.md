@@ -72,6 +72,15 @@ faq:
     a: "Yanar Şömine ürettiği şömineyi kendi ekibiyle kurar; işi dışarıya devretmez. Bu, tasarım bütünlüğünün ve uygulama kalitesinin tek elden takip edilmesi anlamına gelir."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
 ---
 Evin stili, bacasının durumu ve günlük kullanım alışkanlığın, modern şömine ile ahşap şömine arasındaki seçimi büyük ölçüde kendi başına yapar.
 

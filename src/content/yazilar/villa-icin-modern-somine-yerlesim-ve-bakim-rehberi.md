@@ -39,6 +39,15 @@ faq:
     a: "Elektrikli modeller baca gerektirmediğinden daire veya tadilat yapmak istemeyenler için pratiktir; ancak villada mekân büyüklüğü ve ısıtma ihtiyacı dikkate alındığında gerçek hazneli modeller daha çok tercih edilir. Buhar efektli 3 boyutlu hazne teknolojisi, görsel deneyimi üst seviyeye taşır."
 featured: false
 draft: false
+sources:
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
 ---
 ## Villada Modern Şömine Neden Farklı Bir Karar Gerektirir?
 

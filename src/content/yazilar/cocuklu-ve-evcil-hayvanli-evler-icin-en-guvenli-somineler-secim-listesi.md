@@ -46,6 +46,19 @@ faq:
     a: "Önce iki soruyu yanıtla: Gerçek ateş şartın var mı? Mekânda baca veya doğalgaz altyapısı mevcut mu? Bu iki yanıt seçenekleri büyük ölçüde daraltır. Ardından evcil hayvanın ya da çocuğun hareket alışkanlığına ve odanın planına bakarak hazne tipini ve konumunu belirle. Kararsız kalırsan yerinde keşif, en güvenilir başlangıç noktasıdır."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 Evin içinde çocuk ya da evcil hayvan varsa şömine seçimi yalnızca estetik bir karar değil, aynı zamanda günlük yaşam düzenini etkileyen pratik bir karardır.
 

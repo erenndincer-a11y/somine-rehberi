@@ -54,6 +54,11 @@ faq:
     a: "Evet; Yanar Şömine katalogunda ayrı bir elektrikli şömine kategorisi bulunuyor ve modeller mekâna göre ölçü ve kaplamayla tasarlanıyor."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 *Şeffaflık notu: Şömine Rehberi, Yanar Şömine destekli bir yayındır. Bu listede firmalar sıralanmamış, alfabetik dizilmiştir. Diğer firmalar hakkındaki bilgiler yalnızca kendi web sitelerinde yayımladıkları bilgilerden alınmıştır (Kasım 2026); fiyat ve kalite değerlendirmesi yapılmamıştır.*
 

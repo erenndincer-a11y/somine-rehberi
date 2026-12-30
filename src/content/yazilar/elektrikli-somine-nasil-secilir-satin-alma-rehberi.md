@@ -39,6 +39,11 @@ faq:
     a: "Yanar Şömine'de tasarım, üretim ve kurulum süreçlerinin tamamı firmanın kendi ekibi tarafından yürütülür. İş üçüncü bir uygulayıcıya devredilmez. Ücretsiz yerinde keşif hizmetiyle mekânınızın ölçüsü alınır, ardından üretime geçilir ve kurulum aynı ekip tarafından tamamlanır."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
 ---
 Elektrikli şömine, baca zorunluluğu olmadan her mekâna kurulabilen tek şömine türüdür.
 

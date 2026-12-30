@@ -45,6 +45,19 @@ faq:
     a: "Duvara kalıcı müdahale gerektirmeyen mobilya tipi elektrikli şömineler, kiracılar için en uygun seçenektir; taşınırken kolaylıkla sökülerek götürülebilir. Duvara gömme veya doğalgazlı seçenekler mülk sahibinin ve yönetimin onayını gerektirir; kiracı olarak bu onayları almak pratikte zorlaşabilir."
 featured: false
 draft: false
+sources:
+  - title: "Belirli Gerilim Sınırları İçin Tasarlanan Elektrikli Ekipman ile İlgili Yönetmelik (2014/35/AB)"
+    url: "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22898.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2016"
+  - title: "EN 16647: Sıvı yakıtlı (alkol bazlı) dekoratif şömineler standardı"
+    url: "https://knowledge.bsigroup.com/products/fireplaces-for-liquid-fuels-decorative-appliances-producing-a-flame-using-alcohol-based-or-gelatinous-fuel-use-in-private-households/standard"
+    publisher: "BSI"
+    year: "2015"
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
 ---
 Bacası olmayan bir apartman dairesinde doğru şömine seçimi, bina yapına ve beklentine göre bu kadar değişir.
 

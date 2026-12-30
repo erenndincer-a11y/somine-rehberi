@@ -39,6 +39,19 @@ faq:
     a: "Kurulum süresi mekânın yapısına ve baca durumuna göre değişir; bu yüzden kesin süre vermek doğru olmaz. Yanar Şömine, kurulumu başka bir uygulayıcıya devretmez; tasarım, üretim ve montajı kendi ekibi gerçekleştirir."
 featured: false
 draft: false
+sources:
+  - title: "Gaz Yakan Cihazlara Dair Yönetmelik (2016/426/AB)"
+    url: "https://resmigazete.gov.tr/eskiler/2018/05/20180505-1.htm"
+    publisher: "Resmî Gazete"
+    year: "5 Mayıs 2018"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 Doğalgazlı şömine seçimi; yakıt kaynağı, baca altyapısı, mekân ölçüsü ve güvenlik donanımı gibi birbirini doğrudan etkileyen dört değişkeni aynı anda değerlendirmeyi gerektirir.
 

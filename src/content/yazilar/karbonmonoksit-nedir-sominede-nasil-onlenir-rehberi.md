@@ -30,6 +30,23 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece-Kumburgaz'da tasarım, üretim ve kurulum hizmetlerini kendi bünyesinde yürütür. Tüm projeler özel ölçüye göre üretilir, sabit fiyat listesi yoktur; keşif ve teklif usulüyle çalışılır."
 featured: false
 draft: false
+sources:
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Binaların Yangından Korunması Hakkında Yönetmelik (Madde 58: sobalar ve bacalar)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/21.5.200712937.htm"
+    publisher: "Mevzuat Bilgi Sistemi"
+    year: "2007, güncel metin"
 ---
 > **Özetle:** Karbonmonoksit, şömineyi yanlış yakan ya da yanlış tasarlayan herkes için gerçek bir risktir. CO dedektörü, iyi kurutulmuş yakıt ve düzgün çalışan baca bu riski büyük ölçüde kontrol altına alır. Şömine planlanıyorsa tasarım aşamasında bu üç unsurun birlikte ele alınması, sonradan alınacak önlemlerin önüne geçer.
 

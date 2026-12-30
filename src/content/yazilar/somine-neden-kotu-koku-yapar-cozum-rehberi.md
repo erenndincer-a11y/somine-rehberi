@@ -30,6 +30,19 @@ faq:
     a: "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarımdan üretime ve sahaya kuruluma kadar tüm süreci kendi bünyesinde yönetmektedir. Tüm projeler mekânın ölçüsüne ve kullanım koşullarına göre ayrı ayrı planlanır; sabit katalog fiyatı yoktur, keşif ve teklif usulüyle çalışılır."
 featured: false
 draft: false
+sources:
+  - title: "Öldüren Bacalar ve Çözümleri"
+    url: "https://webdosya.csb.gov.tr/db/karabuk/editordosya/file/OldurenBacalar.pdf"
+    publisher: "T.C. Çevre ve Şehircilik Bakanlığı"
+    year: "2017"
+  - title: "Best Wood-Burning Practices (Burn Wise)"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+    publisher: "ABD Çevre Koruma Ajansı (EPA)"
+    year: "arşiv"
+  - title: "Soru ve Yanıtlarla Karbonmonoksit Zehirlenmeleri"
+    url: "https://halksagligi.hacettepe.edu.tr/duyurular/halkayonelik/cobilginotu2026.pdf"
+    publisher: "Hacettepe Üniversitesi Tıp Fakültesi Halk Sağlığı Anabilim Dalı"
+    year: "2026"
 ---
 > **Güvenlik notu:** Doğalgazlı şömineden gaz kokusu geliyorsa veya duman her kullanımda odaya doluyorsa şömineyi hemen kullanmayı bırakın, mekânı havalandırın ve yetkili gaz servisi ya da uzman bir şömineci ile iletişime geçin; baca içine, gaz hattına veya elektrik aksamına kendiniz müdahale etmeyin.
 

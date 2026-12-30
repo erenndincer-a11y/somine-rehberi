@@ -22,6 +22,10 @@ const yazilar = defineCollection({
     keyPoints: z.array(z.string()).default([]),
     // Sık sorulan sorular: sayfada gösterilir + FAQPage şeması olarak işaretlenir
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    // Kaynaklar: doğrulanmış kütüphaneden (scripts/kaynak.py) — sayfada liste + BlogPosting citation
+    sources: z
+      .array(z.object({ title: z.string(), url: z.string().url(), publisher: z.string(), year: z.string().optional() }))
+      .default([]),
     // Yazıda geçen ürünler: "Yazıdaki ürün" kutusunda gösterilir
     products: z.array(z.object({ name: z.string(), url: z.string().url(), price: z.string().optional() })).default([]),
     // Karşılaştırma yazıları: yan yana ürün kartları, özellik tablosu ve karar kutusu

@@ -49,6 +49,16 @@ const jsonLd = [
     inLanguage: 'tr',
     keywords: data.tags.join(', '),
     ...(data.keyPoints.length ? { abstract: data.keyPoints.join(' ') } : {}),
+    ...(data.sources.length
+      ? {
+          citation: data.sources.map((s) => ({
+            '@type': 'CreativeWork',
+            name: s.title,
+            url: s.url,
+            publisher: { '@type': 'Organization', name: s.publisher },
+          })),
+        }
+      : {}),
     ...(data.comparison.length
       ? { about: data.comparison.map((c) => ({ '@type': 'Product', name: c.name, url: c.url })) }
       : {}),
@@ -193,6 +203,24 @@ const jsonLd = [
             <h2 id="karar" class="!mt-0 !mb-2">Karar</h2>
             <p class="!mb-0">{data.verdict}</p>
           </aside>
+        )
+      }
+      {
+        data.sources.length > 0 && (
+          <section aria-labelledby="kaynaklar">
+            <h2 id="kaynaklar">Kaynaklar</h2>
+            <ul>
+              {data.sources.map((s) => (
+                <li>
+                  <a href={s.url} target="_blank" rel="noopener">
+                    {s.title}
+                  </a>{' '}
+                  — {s.publisher}
+                  {s.year && `, ${s.year}`}
+                </li>
+              ))}
+            </ul>
+          </section>
         )
       }
       {

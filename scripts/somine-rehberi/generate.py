@@ -99,10 +99,23 @@ def load_env_file(path):
 
 
 def http_get(url, binary=False):
+    """GET; site ara ara yavaşladığı için zaman aşımı / 429 / 5xx'te 4 kez artan beklemeyle tekrar dener."""
+    import time
+    import urllib.error
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = r.read()
-    return data if binary else data.decode("utf-8")
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+            return data if binary else data.decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 3:
+                raise
+        print(f"  Bağlantı sorunu ({url[:80]}), {30 * (attempt + 1)} sn sonra tekrar", file=sys.stderr)
+        time.sleep(30 * (attempt + 1))
 
 
 def strip_html(h):

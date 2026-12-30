@@ -28,6 +28,7 @@ import io
 import json
 import os
 import re
+import time
 import sys
 import urllib.error
 import urllib.request
@@ -400,6 +401,21 @@ def wp_headers(extra=None):
 
 
 def wp_json(url, data=None, method="GET"):
+    if method == "GET":  # site ara ara yavaşlıyor: okumada zaman aşımı / 429 / 5xx'te artan beklemeyle tekrar dene
+        for attempt in range(3):
+            try:
+                return _wp_json(url, data, method)
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 500, 502, 503, 504):
+                    raise
+            except (urllib.error.URLError, TimeoutError):
+                pass
+            print(f"  WP bağlantı sorunu, {30 * (attempt + 1)} sn sonra tekrar: {url[:90]}", file=sys.stderr)
+            time.sleep(30 * (attempt + 1))
+    return _wp_json(url, data, method)
+
+
+def _wp_json(url, data=None, method="GET"):
     req = urllib.request.Request(url, method=method, headers=wp_headers({"Content-Type": "application/json"}))
     if data is not None:
         req.data = json.dumps(data).encode("utf-8")

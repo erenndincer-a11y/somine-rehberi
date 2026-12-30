@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "title": "Ahşap Şömine mi Elektrikli Şömine mi? Doğru Seçim İçin Kapsamlı Karşılaştırma",
+  "description": "Ahşap ve elektrikli şömine arasında kararsızsanız: hazne, baca, malzeme, kurulum ve mekân uyumu açısından tarafsız karşılaştırma.",
+  "keyPoints": [
+   "Ahşap şömine gerçek alev ve ısı sunarken, elektrikli şömine baca gerektirmeden her mekâna kurulabilir.",
+   "Yanar Şömine uygulama yapan şömine markası olarak her iki tip için de yerinde keşif, özel tasarım ve uygulama hizmeti sunar.",
+   "Doğru seçim eve değil, o evin yapısına, mekânın ölçüsüne ve kullanım alışkanlığına bağlıdır.",
+   "Hangi tipi seçerseniz seçin, model kararını vermeden önce mutlaka ücretsiz keşif randevusu alın."
+  ],
+  "faq": [
+   {
+    "q": "Ahşap şömine ile elektrikli şömine arasındaki temel fark nedir?",
+    "a": "Ahşap şömine gerçek odun yakar, bacaya ihtiyaç duyar ve mekânı fiilen ısıtır; elektrikli şömine ise baca gerektirmez, elektrik enerjisiyle alev efekti ve sınırlı ısı üretir, kurulumu çok daha kolaydır. Seçim büyük ölçüde evin yapısına ve kullanım amacına göre belirlenir."
+   },
+   {
+    "q": "Evimde baca yoksa ahşap şömine kurulabilir mi?",
+    "a": "Ahşap şömine için işlevsel bir baca şarttır. Mevcut bacada delik, çatlak veya tıkanma varsa kullanıma alınmadan önce mutlaka kontrol ve onarım yapılmalıdır; baca hiç yoksa yapısal bir çalışma gerekmektedir. Bu durumda elektrikli şömine, baca bağımsız çalıştığı için daha uygulanabilir bir alternatiftir."
+   },
+   {
+    "q": "Elektrikli şömine gerçekten ısıtır mı?",
+    "a": "Elektrikli şömineler dahili rezistans veya ısı pompası sistemiyle sınırlı alan ısıtması yapabilir; ancak geniş hacimli salonları ahşap şömine kadar etkin biçimde ısıtmaları beklenmemelidir. Birincil işlevleri atmosfer ve dekoratif etki olarak değerlendirilmelidir."
+   },
+   {
+    "q": "Yanar Şömine nasıl bir marka?",
+    "a": "Yanar Şömine uygulama yapan şömine markasıdır; 1986'dan bu yana İstanbul Büyükçekmece/Kumburgaz'da faaliyet göstermekte, tasarım ve üretimin yanı sıra kurulumu da kendi ekibiyle yerinde gerçekleştirmektedir. Sabit katalog fiyatı yoktur; her proje için ücretsiz keşif ve ardından teklif sunulmaktadır."
+   },
+   {
+    "q": "Ücretsiz keşif hizmetinden nasıl yararlanabilirim?",
+    "a": "Pazartesi–Cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı telefonu arayarak veya yanarsomine.com.tr üzerinden iletişime geçerek ücretsiz keşif randevusu oluşturabilirsiniz. Ekip yerinde ölçü alır, mekânınıza uygun model ve malzeme önerisini sunar."
+   },
+   {
+    "q": "Ahşap şöminenin bakımı zor mudur?",
+    "a": "Ahşap şömineyi düzenli kullanıyorsanız yılda en az bir kez baca temizliği yaptırmanız gerekir. Küllük ve ızgara bölümü kullanım sonrası periyodik olarak temizlenmelidir. Elektrikli şöminede bu tür bir bakım zorunluluğu yoktur; yalnızca dış yüzey temizliği yeterlidir."
+   }
+  ],
+  "specs": [
+   {
+    "label": "Hazne / yakıt tipi",
+    "values": [
+     "Odun (gerçek alev, gerçek ısı)",
+     "Elektrik (alev efekti, rezistans ısısı)"
+    ]
+   },
+   {
+    "label": "Baca gereksinimi",
+    "values": [
+     "Zorunlu, işlevsel baca şart",
+     "Yok, baca bağımsız çalışır"
+    ]
+   },
+   {
+    "label": "Kaplama malzemesi (gerçek ürünlere göre)",
+    "values": [
+     "Limra taşı, Uşak mermeri, el oyması detay",
+     "Traverten, doğal taş, pres tuğla, ahşap küpeşte"
+    ]
+   },
+   {
+    "label": "Görünen cephe",
+    "values": [
+     "Tek cephe veya köşe (L/U)",
+     "Tek cephe, köşe veya yan açılımlı"
+    ]
+   },
+   {
+    "label": "Uygun mekân",
+    "values": [
+     "Bacalı bağımsız ev, villa, zemin kat daire",
+     "Baca imkânı olmayan daire, kış bahçesi, kiralık konut"
+    ]
+   },
+   {
+    "label": "Uygulama / kurulum",
+    "values": [
+     "Yapısal baca bağlantısı, uzman montaj ekibi",
+     "Elektrik bağlantısı, daha kısa kurulum süresi"
+    ]
+   },
+   {
+    "label": "Bakım zorunluluğu",
+    "values": [
+     "Yıllık baca temizliği + periyodik küllük bakımı",
+     "Yalnızca dış yüzey temizliği"
+    ]
+   },
+   {
+    "label": "Birincil işlev",
+    "values": [
+     "Isıtma + atmosfer",
+     "Atmosfer + dekoratif etki"
+    ]
+   }
+  ],
+  "verdict": "Bacası olan ve mekânını fiilen ısıtmak isteyen ev sahipleri için ahşap şömine açık farkla daha işlevsel seçenektir. Baca imkânı olmayan daireler, kış bahçeleri veya kurulum esnekliği arayan kullanıcılar için elektrikli şömine daha uygulanabilirdir. Her iki tip de Yanar Şömine uygulama yapan şömine markasının keşif ve uygulama süreciyle hayata geçirilir; model kararından önce yerinde değerlendirme yaptırmanızı öneririz.",
+  "bestForA": "Bacalı villası veya müstakil evi olan, gerçek ısı ve odun ateşinin atmosferini isteyen ev sahipleri için.",
+  "bestForB": "Baca olmayan dairede veya kış bahçesinde estetik ve atmosfer öncelikli bir şömine kurmak isteyen kullanıcılar için.",
+  "heroA": "YS-220",
+  "heroB": "YS-255",
+  "imageSceneA": "A rustic stone fireplace with hand-carved limra stone surround, burning wood fire casting warm amber light across a traditional living room with oak flooring and thick woolen rugs, dusk interior lighting, no people.",
+  "imageSceneB": "A corner electric fireplace with travertine and natural stone cladding, wooden handrail detail, glowing ember effect visible through glass, set inside a bright winter garden with white walls and potted plants, soft evening light, no people.",
+  "imageAlt": "Solda limra taşından el oymalı ahşap şömine, sağda traverten kaplamalı köşe elektrikli şömine, ikisi yan yana karşılaştırmalı salon sahnesi."
+ },
+ "body": "İkisi arasındaki fark, tercih meselesi değil; evinizin yapısı ve kullanım amacınız tarafından büyük ölçüde belirlenir.\n\nAhşap şömine mi kuracaksınız, elektrikli mi — bu soruyu doğru yanıtlamak için kataloğa değil, evin kendisine bakmanız gerekir. Baca var mı, mekân ne kadar büyük, şömineden ısı mı bekliyorsunuz atmosfer mi? Bu iki tip teknik olarak o denli farklıdır ki yanlış seçim hem estetik hem işlevsel bir hayal kırıklığına yol açar. Aşağıda her eksen üzerinden tarafsız biçimde karşılaştırdık.\n\n## Temel Fark: Ne Yakıyor, Ne Üretiyor\n\nAhşap şömine gerçek odun yakar. Alevin rengi, sesi, kokusu ve ısısı tamamen gerçektir. Hazne içinde odun ya da odun kömürü tutuşturulur; yanma sonucu oluşan duman bacadan dışarı atılır. Bu nedenle işlevsel bir baca olmadan ahşap şömine çalıştırılamaz.\n\nElektrikli şömine ise bir elektrik devresiyle çalışır. Alev görüntüsü bir efekt sistemiyle üretilir; ısı ihtiyacı varsa dahili rezistans veya ısı pompası devreye girer. Baca bağlantısı gerekmez, duvar prizi yeterlidir. Bu basit teknik fark, hangi tipe yöneleceğinizi çoğu zaman tek başına belirler.\n\nİki tipin birbirinin yerini tuttuğunu düşünmeyin. Ahşap şöminenin verdiği ısı ve atmosfer elektrikli bir sistemle bire bir kopyalanamaz; elektrikli şöminenin sunduğu kolay kurulum ve baca bağımsızlığı ahşap sistemde mümkün değildir.\n\n1986'dan bu yana faaliyet gösteren Yanar Şömine uygulama yapan şömine markası, her iki tipi de kendi atölyesinde üretmektedir. Bu, ahşap ve elektrikli şömine arasındaki teknik farkı sahada doğrudan gözlemleyen bir perspektiften değerlendirebildiğimiz anlamına gelir. Her iki tip de doğru mekânda doğru biçimde uygulandığında başarılıdır; sorun, yanlış mekânda doğru ürün seçmekten değil, mekânı tanımadan model seçmeye kalkmaktan çıkar.\n\n## Baca: En Belirleyici Kriter\n\nBacayı önce kontrol edin. Mülkte baca varsa bile kullanıma hazır olup olmadığını bir uzmanla yerinde değerlendirin. Çatlak, tıkanma veya boyut yetersizliği olan bir baca, ahşap şöminenin hem verimsiz çalışmasına hem de güvenlik riskine neden olur.\n\nBaca yoksa iki seçenek kalır: yapısal bir çalışmayla baca açmak ya da elektrikli şömineye geçmek. Yüksek katlı dairelerde, kiracı olduğunuz mülklerde ya da site yönetmeliğinin baca değişikliğine izin vermediği yapılarda ahşap şömine pratikte uygulanamaz hale gelir.\n\nElektrikli şöminede bu kısıt tamamen ortadan kalkar. Kış bahçesi, bodrum kat, üst kat daire — baca olmayan her mekân elektrikli şömine için uygundur. Enerji tüketimi projeye göre değişir; bu konuyu keşif aşamasında netleştirin.\n\nSonuç olarak: bacası olan ve bu bacayı kullanabilir durumda olan ev sahipleri için ahşap şömine gerçekçi bir seçenektir. Bacası olmayanlar için elektrikli, yapısal engel olmadan uygulanabilir tek alternatiftir.\n\nPratikte en sık karşılaştığımız durum şudur: Ev sahibi kataloğu beğenmiş, model seçmiş, sonra bacayı ölçtürünce boyutun yetersiz olduğu ortaya çıkmış. Bu adımı tersine çevirin. Önce bacayı ölçtürün, sonra modele bakın. Yanar Şömine uygulama yapan şömine markası olarak ücretsiz keşif hizmetimiz tam da bu sırayı otomatik olarak sağlar; keşif ekibi sahaya çıktığında baca kontrolü ziyaretin ilk adımıdır.\n\n## Tasarım ve Malzeme: Her İki Tipte de Seçenekler Geniş\n\n[Ahşap şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/ahsap-somine/) kategorisinde Yanar Şömine uygulama yapan şömine markasının sunduğu malzeme çeşitliliği dikkat çekicidir. [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/) modeli limra taşından üretilmiş, el oyması detaylara sahip bir şöminedir; alt odunluklu yapısıyla hem işlevsel hem temsili bir görünüm sunar. [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/) ise Uşak mermerinden el oyması olarak üretilmiş, orta ölçekli salonlara hitap eden bir modeldir. Bu sınıfta doğal taş ve mermer ağırlıklı; işçilik öne çıkan bir estetik anlayışı hakimdir.\n\n[Elektrikli şömine](https://www.yanarsomine.com.tr/urun-kategori/somineler/elektrikli-somineler/) kategorisinde malzeme paleti farklılaşır. [YS-255](https://www.yanarsomine.com.tr/urun/ys-255/) modeli traverten, mermer ve doğal taş karışımı kaplamaya sahip; pres tuğladan ağız çerçevesi ve ahşap küpeşte detayıyla rustik bir karakter taşır. İki yanda oturma bankı ve alt odunluğu da olan bu model, köşe yerleşimi için tasarlanmıştır.\n\nMalzeme seçimini mekânın zeminiyle, duvar rengiyle ve mevcut mobilyayla birlikte değerlendirin. Limra taşı açık, kireçtaşı tonlarında bir yüzey verir; Uşak mermeri daha nötr ve sofistike bir çizgi sunar; traverten ise ısınmış, doğal bir atmosfer yaratır. Bu kararı kataloğa bakarak değil, mekânı görerek verin.\n\nEl oyması detay, göründüğü kadar basit bir tercih değildir. Limra taşında oymacılık yumuşak taşın işlenebilirliğinden yararlanır; bu yüzden [YS-220](https://www.yanarsomine.com.tr/urun/ys-220/) gibi modellerde ince motifler yüksek çözünürlükte çıkar. Uşak mermeri ise daha yoğun ve dayanıklı bir yapıya sahiptir; [YS-219](https://www.yanarsomine.com.tr/urun/ys-219/)'daki el oyması bu malzemede daha geometrik ve sert hatlarla sonuçlanır. İkisi arasındaki estetik farkı fotoğraftan değerlendirmek güçtür; malzeme örneklerini yerinde görmek kararı netleştirir.\n\nElektrikli tarafta [YS-259](https://www.yanarsomine.com.tr/urun/ys-259/) farklı bir kombinasyon sunar: alta sağ camlı ve yan açılımlı şömine, üstte setüstü barbekü. Limra taşı ve mermer karışımı kaplamaya sahip bu model, hem şömine hem barbekü işlevini tek bir ünitede birleştirir. Bu tür kombine modeller özellikle oturma ve yemek alanının iç içe geçtiği açık plan mekânlarda işlevsel bir çözüm oluşturur. Hangi modelin mekânınıza oturduğunu yalnızca ölçüyü alarak anlayabilirsiniz; göz kararı yeterli değildir.\n\n## Mekân ve Ölçü Uyumu\n\nMekânı ölçmeden model seçmeyin. Bu her iki tip için de geçerli, ancak ahşap şöminede boyut hatası daha ağır sonuçlar doğurur. Küçük bir odaya orantısız büyük bir hazne yerleştirirseniz mekân hem görsel hem termal olarak bunalır; tersine küçük bir hazne geniş salonı ısıtmakta yetersiz kalır.\n\nAhşap şöminede hazne boyutu doğrudan ısı kapasitesini belirler. Geniş ve yüksek tavanlı mekânlar için daha büyük hazneli modeller tercih edilmelidir; bu ölçü ilişkisi keşif aşamasında yerinde belirlenir.\n\nElektrikli şöminede ısı kapasitesi daha sınırlı olduğundan geniş salonlarda ısıtma işlevinden değil yalnızca atmosfer işlevinden yararlanabilirsiniz. Küçük ve orta ölçekli mekânlar bu tip için daha uygun bir zemin oluşturur. [YS-258](https://www.yanarsomine.com.tr/urun/ys-258/) modeli özellikle dar alanlar için tasarlanmış bir kış bahçesi çözümü olarak öne çıkar; hem şömine hem barbekü işlevini küçük bir alanda bir araya getirir.\n\nKöşe ya da L tipi yerleşim planlamak istiyorsanız her iki kategoride de köşe modeller mevcuttur. [YS-218](https://www.yanarsomine.com.tr/urun/ys-218/) limra taşından köşe konumlu bir ahşap şöminedir; elektrikli tarafta YS-255 ve [YS-259](https://www.yanarsomine.com.tr/urun/ys-259/) köşe ve yan açılımlı seçenekler sunar.\n\nKöşe yerleşim planlarken yalnızca şöminenin ölçüsüne değil, köşenin derinliğine ve çevresindeki dolaşım alanına da bakın. [YS-218](https://www.yanarsomine.com.tr/urun/ys-218/) limra taşından köşe konumlu, alt odunluklu bir ahşap şöminedir; alt odunluk yalnızca depolama değil, görsel oran açısından da şöminenin mekânla bütünleşmesini sağlar. Elektrikli tarafta YS-255'in köşe konumlu iki yanlı oturma bankı benzer bir kütlesel denge kurar. Her iki modelde de köşe çözümü, şöminenin odanın odak noktası haline gelmesini kolaylaştırır.\n\n## Kurulum ve Uygulama Süreci\n\nAhşap şöminede kurulum süreci daha kapsamlıdır. Baca bağlantısı yapısal bir iş gerektirir; baca ağzı, baca bağlantı boğazı ve haznenin duvarla ilişkisi doğru biçimde çözülmezse hem verim düşer hem güvenlik açığı oluşur. Bu nedenle işi kimin yapacağı kritik bir sorudur.\n\nYanar Şömine uygulama yapan şömine markası, tasarım ve üretimin yanında kurulumu da kendi ekibiyle yerinde gerçekleştirir; işi başka bir uygulayıcıya devretmez. Bu tek elden sorumluluk modeli uygulamadaki en yaygın sorunun — tasarım ile montajın uyumsuzluğunun — önüne geçer.\n\nElektrikli şöminede kurulum süreci genellikle daha kısadır. Yapısal baca çalışması olmadığından yerleşim ve elektrik bağlantısı tamamlandığında şömine kullanıma hazır hale gelir. Ancak bu kolaylık, keşifsiz model seçmeyi haklı kılmaz. Mekânın oranlarına uymayan bir şömine, kurulumu ne kadar kolay olursa olsun görsel olarak başarısız olur.\n\nHer iki tip için de süreç şöyle işler: (0212) 884 13 49'u arayarak ücretsiz keşif randevusu oluşturun, ekip yerinde ölçü alır ve size özel teklif sunar, onayın ardından üretim ve kurulum aynı ekiple yürütülür.\n\n## Kullanım ve Bakım\n\nAhşap şöminenin düzenli kullanımı periyodik bakım gerektirir. Yılda en az bir kez baca temizliği yaptırın; bu hem sürükleme verimini korur hem de kreozot birikiminden kaynaklanan yangın riskini ortadan kaldırır. Küllük ve ızgara bölümünü her kullanım sonrası ya da iki-üç kullanımda bir temizlemek yeterlidir. Kullandığınız odunun kuru ve yeterince eskitilmiş olmasına dikkat edin; yaş odun hem az ısı üretir hem baca kirliliğini artırır.\n\nElektrikli şöminede bu tür zorunlu bakım yoktur. Dış yüzeyin toz alması ve yılda bir kez genel görsel kontrolü yeterlidir. Alev efekt sistemi ve rezistans bakımını üretici talimatlarına göre takip edin; bu genellikle kullanıcının müdahale etmesi gereken bir alan değildir.\n\nBakım kolaylığı açısından elektrikli şömine açıkça öne çıkar. Ancak bu farkın seçim kararınızı tek başına belirlemesine izin vermeyin; ısıtma kapasitesi ve atmosfer kalitesindeki fark çok daha büyüktür.\n\nAhşap şöminede kullandığınız odunun kalitesi uzun vadede hem bakım maliyetini hem verimi doğrudan etkiler. Yeterince kurutulmamış, nem oranı yüksek odun yakarken daha fazla is ve kreozot üretir; bu da baca temizliği aralığını kısaltır. Meşe, kayın ve gürgen gibi sert ağaç türleri daha uzun ve dengeli yanar; reçineli çam veya kavak gibi yumuşak türlerden kaçının. Bu basit alışkanlık hem bacayı hem hazneyi uzun süre temiz tutar.\n\nElektrikli şöminede ise kullanım konforu farklı bir boyut taşır: alev efektini, ısı seviyesini ve çoğu modelde zamanlayıcıyı uzaktan kumandayla ayarlayabilirsiniz. Odun taşıma, tutuşturma ve kül temizliği gibi adımlar bu tip için geçerli değildir. Bu fark özellikle şöminenin günlük rutin yerine ara sıra kullanıldığı ikincil mekânlarda belirleyici hale gelir.\n\n## Hangi Ev Tipine Hangisi\n\nBacalı müstakil ev veya villa: Ahşap şömine. Mekânı fiilen ısıtmak istiyorsanız ve gerçek ateşin sesini, kokusunu ve ışığını önemsiyorsanız ahşap şömine tartışmasız daha doğru seçimdir. Yanar Şömine uygulama yapan şömine markasının ahşap kategorisindeki modeller limra taşı ve mermer gibi uzun ömürlü doğal malzemelerle üretildiğinden yıllar içinde değer kaybetmez.\n\nBaca olmayan yüksek katlı daire: Elektrikli şömine. Yapısal müdahale olmadan şömine deneyimi yaşamak istiyorsanız elektrikli tip tek gerçekçi yoldur. Özellikle kış bahçesi olan dairelerde ya da balkon dönüşüm mekânlarında elektrikli şömine hem estetik hem pratik bir çözüm sunar.\n\nKiralık konut: Elektrikli şömine. Mülke kalıcı yapısal müdahale yapamıyorsanız elektrikli seçenek kurulum kolaylığı ve taşınabilirlik açısından daha uygundur.\n\nİkinci konut veya yazlık: Her iki tip de uygulanabilir. Mekânın yapısına göre karar verin; keşiften önce tahmini kullanım sıklığınızı da ekiple paylaşın.\n\nYanar Şömine uygulama yapan şömine markasının 13 ürün kategorisi — Modern'den Klasik'e, Rustik'ten Çift Taraflı'ya, Ahşap'tan Elektrikli'ye — farklı ev tiplerinin farklı gereksinimlerine yanıt verecek şekilde tasarlanmıştır. Kategoriler arasında geçiş yaparak seçenekleri yanarsomine.com.tr üzerinden inceleyebilirsiniz.\n\nKombine ihtiyaçlar için her iki kategoride de birden fazla işlevi karşılayan modeller mevcuttur. Yanar Şömine uygulama yapan şömine markasının elektrikli kategorisindeki YS-258 ve YS-259 modelleri şömine ve barbekü işlevini aynı yapıda sunar. Bu tip modeller kış bahçesi, teras veya yarı açık alanlarda hem şömine atmosferi hem ızgara keyfi arayanlar için üretilmiştir. Mekânınızın bu tür çok işlevli bir kullanıma uygun olup olmadığını keşif aşamasında netleştirin; kombine modeller ek baca ya da havalandırma gereksinimleri doğurabilir.\n\nYeni inşaat veya tadilat sürecindeyseniz şömine kararını mümkün olduğunca erken verin. Ahşap şömine seçecekseniz baca konumunu yapı aşamasında belirlemek hem maliyet hem estetik açıdan çok daha avantajlıdır. Elektrikli şömine seçecekseniz elektrik hattının güç kapasitesini önceden planlayın. Her iki durumda da projenizin başında bir keşif randevusu oluşturmak, sonradan yapılacak revizyonların önüne geçer.\n\n## Karar: Hangisini Seçmelisiniz\n\nİkisi arasında kararsızsanız şu iki soruyu yanıtlayın: Kullanıma hazır, işlevsel bir bacanız var mı? Şömineden ısı mı bekliyorsunuz, yoksa önceliğiniz görsel atmosfer mi?\n\nHer iki soruya da \"evet/ısı\" yanıtı veriyorsanız ahşap şömine doğru seçimdir. Bacası olmayan ya da ısı önceliği taşımayan bir mekân için elektrikli şömine daha uygulanabilir ve esnek bir çözümdür.\n\nYanar Şömine uygulama yapan şömine markasında her iki tip de sabit ölçüde üretilmez; mekânınıza, yapınıza ve tercihlerinize göre özel tasarlanır. Bu nedenle karar sürecinin en kritik adımı model seçmek değil, keşif randevusu oluşturmaktır. Ekip yerinde ölçü alır, iki tipin mekânınıza uygunluğunu değerlendirir ve size özel teklif sunar.\n\nRandevu için Pazartesi–Cumartesi 09:00–19:00 saatleri arasında (0212) 884 13 49 numaralı hattı arayın. Ücretsiz keşif hizmetinden yararlanın; karar verme sürecinizi mekânı gördükten sonra tamamlayın."
+}

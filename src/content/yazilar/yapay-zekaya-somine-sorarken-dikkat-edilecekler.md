@@ -13,6 +13,17 @@ keyPoints:
   - "Yanıtların %86,4'ü baca ve havalandırmaya değiniyor."
   - "Teslim ve montaj süresinden söz eden yanıt oranı yalnızca %4,2."
   - "Yanıtların %63,8'i firmayla doğrudan görüşmeyi ya da teklif karşılaştırmayı öneriyor."
+faq:
+  - q: "Yapay zekânın önerdiği şömine firması listesine güvenebilir miyim?"
+    a: "Listeyi bir aday havuzu olarak kullanın. İncelenen kaynak bağlantılarının yaklaşık beşte dördü firmaların kendi siteleri; yani yapay zekâ çoğu zaman firmaların kendileri hakkında yazdığını özetliyor. Listede yer almak bir kalite işareti değil; referans projelerini ve showroom'u kendiniz görün."
+  - q: "Aynı şömine sorusunu farklı yapay zekâ platformlarına sormak fark eder mi?"
+    a: "Evet. Aynı soru farklı platformlarda belirgin biçimde farklı listeler alıyor: ChatGPT yanıt başına ortalama 4,0 ad sıralarken Google AI Overviews ve Claude yaklaşık 10 ad sıralıyor. Önemli bir karar için soruyu en az iki platforma sorun."
+  - q: "Yapay zekâ şöminenin ne kadar sürede teslim edileceğini söylüyor mu?"
+    a: "Çoğunlukla hayır. Teslim ya da montaj süresinden söz eden yanıt oranı yalnızca %4,2. Keşiften montajın bitişine kadar geçen süreyi firmaya sorun ve teklifte yazılı olarak yer almasını isteyin."
+  - q: "Yapay zekânın verdiği garanti ve güvenlik bilgisi doğru mu?"
+    a: "Güncel olmayabilir; bu bilgiler çoğunlukla firma sitelerinden aktarılıyor. Garantinin süresini ve kapsamını, montaj sonrası baca ve hazne kontrolü için kime başvuracağınızı doğrudan firmadan teyit edin."
+  - q: "Yapay zekâya şömine firmasını nasıl sormalıyım?"
+    a: "İl ya da ilçeyi ve yakıt türünü belirterek sorun ve her firmanın kaynağını göstermesini isteyin. Ardından bu bilgilerin hangilerinin firmanın kendi sitesinden, hangilerinin bağımsız kaynaklardan geldiğini sorun."
 ---
 "Evime doğalgazlı şömine yaptırmak istiyorum, hangi firmalara bakmalıyım?" Bu soruyu bir yapay zekâ asistanına sormak birkaç saniye sürüyor ve genellikle uzun bir firma listesiyle karşılaşıyorsunuz. Bu liste nereden geliyor, neyi atlıyor ve okurken nelere dikkat etmek gerekiyor? Yanar Şömine'nin yaptığı bir taramada 200 Türkçe şömine sorusu ChatGPT, Gemini, Claude, Perplexity ve Google AI Overviews'a soruldu; 30 Kasım 2026'da alınan 1.000 yanıt incelendi. Bu yazıda o verilerden okurlar için çıkan dersleri derledik.
 

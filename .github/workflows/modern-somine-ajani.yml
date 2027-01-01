@@ -14,6 +14,15 @@ concurrency:
   group: somine-rehberi-yayin  # Şömine Rehberi Blog Otomasyonu ile aynı kuyruk: aynı anda iki push çakışmasın
   cancel-in-progress: false
 
+env:
+  # Claude maliyeti Marka AI Harcamaları'na yazılır, çağrılar Batch API ile gider (%50) — scripts/_ai
+  PYTHONPATH: ${{ github.workspace }}/scripts/_ai
+  AI_FIRMA: Yanar Şömine
+  AI_IS: ${{ github.workflow }}
+  CLAUDE_BATCH: "1"
+  AI_BATCH_BEKLE_DK: "20"
+  INTERNAL_API_SECRET: ${{ secrets.INTERNAL_API_SECRET }}
+
 jobs:
   generate:
     runs-on: ubuntu-latest

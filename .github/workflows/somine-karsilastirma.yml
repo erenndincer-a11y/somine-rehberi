@@ -20,10 +20,19 @@ concurrency:
   group: somine-rehberi-yayin  # diğer şömine otomasyonlarıyla aynı kuyruk: push'lar çakışmasın
   cancel-in-progress: false
 
+env:
+  # Claude maliyeti Marka AI Harcamaları'na yazılır, çağrılar Batch API ile gider (%50) — scripts/_ai
+  PYTHONPATH: ${{ github.workspace }}/scripts/_ai
+  AI_FIRMA: Yanar Şömine
+  AI_IS: ${{ github.workflow }}
+  CLAUDE_BATCH: "1"
+  AI_BATCH_BEKLE_DK: "20"
+  INTERNAL_API_SECRET: ${{ secrets.INTERNAL_API_SECRET }}
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v5
